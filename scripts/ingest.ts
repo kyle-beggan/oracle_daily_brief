@@ -122,16 +122,18 @@ async function fetchRss(source: Source): Promise<Partial<Article>[]> {
   return [];
 }
 
-// Fetch SAM.gov API (Uses SAM.gov public SGS search endpoint for DHS so it works without a 90-day expiring API key and includes full description text + sub-agency hierarchy)
+// Fetch SAM.gov API (Uses SAM.gov public SGS search endpoint for DHS, HHS, and SSA so it works without a 90-day expiring API key and includes full description text + sub-agency hierarchy)
 async function fetchSamGovApi(source: Source): Promise<Partial<Article>[]> {
-  console.log(`Fetching SAM.gov DHS opportunities for ${source.name}...`);
+  console.log(`Fetching SAM.gov DHS, HHS, and SSA opportunities for ${source.name}...`);
 
-  // Query SAM.gov public SGS search endpoints for active DHS Sources Sought/RFIs and component opportunities (including acronyms like FEMA, CISA, CBP, USCIS, ICE, TSA, USCG, DHS)
+  // Query SAM.gov public SGS search endpoints for active DHS, HHS, and SSA Sources Sought/RFIs and component opportunities
   const sgsUrls = [
     'https://sam.gov/api/prod/sgs/v1/search/?index=opp&page=0&mode=search&size=100&is_active=true&sort=-modifiedDate&q=FEMA',
     'https://sam.gov/api/prod/sgs/v1/search/?index=opp&page=0&mode=search&size=100&is_active=true&sort=-modifiedDate&q=DHS+OR+CISA+OR+CBP+OR+USCIS',
     'https://sam.gov/api/prod/sgs/v1/search/?index=opp&page=0&mode=search&size=100&is_active=true&sort=-modifiedDate&q=ICE+OR+TSA+OR+USCG+OR+%22Secret+Service%22',
-    'https://sam.gov/api/prod/sgs/v1/search/?index=opp&page=0&mode=search&size=100&is_active=true&sort=-modifiedDate&q=%22HOMELAND+SECURITY%22'
+    'https://sam.gov/api/prod/sgs/v1/search/?index=opp&page=0&mode=search&size=100&is_active=true&sort=-modifiedDate&q=%22HOMELAND+SECURITY%22',
+    'https://sam.gov/api/prod/sgs/v1/search/?index=opp&page=0&mode=search&size=100&is_active=true&sort=-modifiedDate&q=HHS+OR+CMS+OR+FDA+OR+CDC',
+    'https://sam.gov/api/prod/sgs/v1/search/?index=opp&page=0&mode=search&size=100&is_active=true&sort=-modifiedDate&q=NIH+OR+%22Indian+Health%22+OR+%22Social+Security%22'
   ];
 
   const cutoff = new Date();
@@ -182,10 +184,15 @@ async function fetchSamGovApi(source: Source): Promise<Partial<Article>[]> {
       const hierarchy: Array<{ level?: number; name?: string }> = Array.isArray(opp.organizationHierarchy)
         ? opp.organizationHierarchy
         : [];
-      const isDhs = hierarchy.some((h) =>
-        String(h.name || '').toUpperCase().includes('HOMELAND SECURITY')
-      );
-      if (!isDhs) continue;
+      const isTargetAgency = hierarchy.some((h) => {
+        const upper = String(h.name || '').toUpperCase();
+        return (
+          upper.includes('HOMELAND SECURITY') ||
+          upper.includes('HEALTH AND HUMAN SERVICES') ||
+          upper.includes('SOCIAL SECURITY ADMINISTRATION')
+        );
+      });
+      if (!isTargetAgency) continue;
 
       const typeCode = String(opp.type?.code || '').toLowerCase();
       const typeLabel = String(opp.type?.value || 'Opportunity');
@@ -197,8 +204,8 @@ async function fetchSamGovApi(source: Source): Promise<Partial<Article>[]> {
 
       const subAgency =
         hierarchy.find((h) => h.level === 2)?.name ||
-        hierarchy[hierarchy.length - 1]?.name ||
-        'Department of Homeland Security';
+        hierarchy[0]?.name ||
+        'Federal Agency';
       const orgPath = hierarchy.map((h) => h.name).filter(Boolean).join(' > ');
 
       const rawDescHtml =

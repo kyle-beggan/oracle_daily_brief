@@ -380,7 +380,7 @@ export default function Home() {
         .from('oracle_daily_briefs')
         .select('*')
         .order('date', { ascending: false })
-        .limit(20);
+        .limit(40);
 
       if (briefsError) {
         console.error("Could not load briefs data", briefsError);

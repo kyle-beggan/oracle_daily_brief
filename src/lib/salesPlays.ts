@@ -490,6 +490,313 @@ export const FALLBACK_SALES_PLAYS_BY_TERRITORY: Record<string, SalesPlayItem[]> 
       target_contact_role: "Deputy CIO",
       target_contact_sales_nav_url: makeSalesNavUrl("Lytwaive Hutchinson", "CISA")
     }
+  ],
+
+  "Centers for Medicare & Medicaid Services (CMS)": [
+    {
+      title: "Medicare & Medicaid Claims Fraud Detection via Converged Graph + AI",
+      source_type: "Current Event",
+      problem_or_focus_area:
+        "CMS processes over a billion Medicare and Medicaid claims annually through the Integrated Data Repository (IDR) and faces intense Congressional and executive pressure to detect improper payments and organized billing fraud rings before funds are disbursed.",
+      oracle_solution:
+        "Oracle Database 26ai Property Graph & AI Vector Search on OCI FedRAMP High",
+      value_proposition:
+        "Allows CMS fraud analytics teams to run multi-hop provider-beneficiary graph analysis and semantic clinical note search directly inside a converged database without copying sensitive PHI/PII across third-party point tools.",
+      target_contact_name: "Mark Plaugher",
+      target_contact_role: "Acting CIO",
+      target_contact_sales_nav_url: makeSalesNavUrl("Mark Plaugher", "Centers for Medicare and Medicaid Services")
+    },
+    {
+      title: "Multi-Cloud Claims Modernization & Egress Cost Elimination",
+      source_type: "Technology Roadmap",
+      problem_or_focus_area:
+        "CMS operates one of the largest multi-cloud footprints in federal government across AWS, Azure, and legacy mainframe systems supporting Healthcare.gov and MAC claims processing, driving high cross-cloud data transfer and database licensing costs.",
+      oracle_solution:
+        "Oracle Exadata Cloud Infrastructure & Oracle Interconnect for AWS / Azure",
+      value_proposition:
+        "Consolidates high-concurrency claims and enrollment databases onto OCI Exadata with zero network egress fees to existing CMS AWS/Azure application tiers, delivering superior IOPS and up to 40% lower total cloud cost.",
+      target_contact_name: "George Hoffmann",
+      target_contact_role: "Deputy CIO",
+      target_contact_sales_nav_url: makeSalesNavUrl("George Hoffmann", "Centers for Medicare and Medicaid Services")
+    },
+    {
+      title: "Zero-Trust PHI/PII Data Protection & Continuous FISMA Compliance",
+      source_type: "Technology Roadmap",
+      problem_or_focus_area:
+        "Securing sensitive beneficiary health records across CMS hybrid cloud enclaves and Medicare Administrative Contractors (MACs) requires automated encryption, privileged user isolation, and continuous compliance auditing.",
+      oracle_solution:
+        "Oracle Data Safe, Database Vault & OCI Maximum Security Zones",
+      value_proposition:
+        "Enforces strict separation of duties at the database kernel so privileged operators cannot view raw beneficiary health records, while automating HIPAA and FISMA High security posture assessments.",
+      target_contact_name: "Keith Busby",
+      target_contact_role: "CISO",
+      target_contact_sales_nav_url: makeSalesNavUrl("Keith Busby", "Centers for Medicare and Medicaid Services")
+    }
+  ],
+
+  "Food and Drug Administration (FDA)": [
+    {
+      title: "AI-Accelerated Drug, Biologic & Medical Device Submission Review",
+      source_type: "Current Event",
+      problem_or_focus_area:
+        "FDA's new Office of Technology and AI is focused on accelerating scientific review timelines across CDER, CBER, and CDRH, where reviewers must synthesize thousands of pages of unstructured clinical trial and adverse event submissions.",
+      oracle_solution:
+        "Oracle Database 26ai AI Vector Search & OCI Generative AI Service (FedRAMP High)",
+      value_proposition:
+        "Enables secure retrieval-augmented generation (RAG) over proprietary sponsor dossiers and historical FDA regulatory precedents directly inside accredited cloud boundaries without exposing confidential commercial data to public LLMs.",
+      target_contact_name: "Jared Seehafer",
+      target_contact_role: "Deputy Commissioner for Technology and AI",
+      target_contact_sales_nav_url: makeSalesNavUrl("Jared Seehafer", "Food and Drug Administration")
+    },
+    {
+      title: "Enterprise Data Modernization & Adverse Event Surveillance (FAERS / Sentinel)",
+      source_type: "Technology Roadmap",
+      problem_or_focus_area:
+        "FDA's Office of Data, Analytics, and Research (ODAR) is unifying post-market pharmacovigilance, food safety recall tracking, and import screening data across fragmented center-specific databases.",
+      oracle_solution:
+        "Oracle Autonomous Data Warehouse & Oracle GoldenGate Stream Analytics",
+      value_proposition:
+        "Delivers real-time change data capture from center operational systems into an Autonomous Data Warehouse with built-in machine learning and JSON Relational Duality, enabling near-real-time safety signal detection.",
+      target_contact_name: "Ram C. Iyer",
+      target_contact_role: "Chief Data Officer (ODAR)",
+      target_contact_sales_nav_url: makeSalesNavUrl("Ram Iyer", "Food and Drug Administration")
+    },
+    {
+      title: "Office of Digital Transformation (ODT) Cloud Consolidation",
+      source_type: "Technology Roadmap",
+      problem_or_focus_area:
+        "FDA's Technology Modernization Action Plan (TMAP) seeks to retire legacy on-premises databases and consolidate shared IT infrastructure across scientific centers to reduce O&M overhead.",
+      oracle_solution:
+        "Oracle Autonomous Database & OCI Government Cloud",
+      value_proposition:
+        "Automates patching, tuning, and elastic scaling across FDA's shared services data tier, freeing ODT engineering staff from routine database maintenance to focus on mission-critical digital transformation.",
+      target_contact_name: "Sanjay Sahoo",
+      target_contact_role: "Acting CIO",
+      target_contact_sales_nav_url: makeSalesNavUrl("Sanjay Sahoo", "Food and Drug Administration")
+    }
+  ],
+
+  "Centers for Disease Control and Prevention (CDC)": [
+    {
+      title: "Public Health Data Modernization Initiative (DMI) & Real-Time Disease Surveillance",
+      source_type: "Current Event",
+      problem_or_focus_area:
+        "CDC's Office of Public Health Data, Surveillance, and Technology (OPHDST) is modernizing electronic case reporting (eCR) and syndromic surveillance pipelines ingesting millions of real-time records from state, local, and hospital systems.",
+      oracle_solution:
+        "Oracle Autonomous Data Warehouse, OCI Streaming & Oracle Database 26ai JSON Relational Duality",
+      value_proposition:
+        "Ingests HL7/FHIR JSON payloads natively while exposing them as normalized relational tables for instant epidemiological SQL analytics, eliminating fragile ETL bottlenecks during outbreak surges.",
+      target_contact_name: "Matthew Ritchey",
+      target_contact_role: "OPHDST Data & Surveillance Lead",
+      target_contact_sales_nav_url: makeSalesNavUrl("Matthew Ritchey", "Centers for Disease Control")
+    },
+    {
+      title: "Elastic Surge Cloud Architecture & Multi-Cloud Cost Governance",
+      source_type: "Technology Roadmap",
+      problem_or_focus_area:
+        "CDC requires cloud infrastructure capable of handling sudden nationwide public health emergencies and high-volume laboratory genomic sequencing workloads without maintaining expensive idle capacity year-round.",
+      oracle_solution:
+        "Oracle Cloud Infrastructure (OCI) Autonomous Database & Bare Metal HPC / GPU Clusters",
+      value_proposition:
+        "Provides online auto-scaling for surveillance databases and high-throughput RDMA bare-metal compute for genomic sequencing and outbreak forecasting at significantly lower price-performance than legacy hyperscalers.",
+      target_contact_name: "Steve Warren",
+      target_contact_role: "CTO / Acting CIO",
+      target_contact_sales_nav_url: makeSalesNavUrl("Steve Warren", "Centers for Disease Control")
+    },
+    {
+      title: "AI-Driven Outbreak Forecasting & Interagency Public Health Intelligence",
+      source_type: "Technology Roadmap",
+      problem_or_focus_area:
+        "CDC leadership is prioritizing faster national threat detection by fusing clinical lab feeds, wastewater telemetry, and global epidemiological literature into actionable public health briefings.",
+      oracle_solution:
+        "Oracle Database 26ai AI Vector Search & Oracle Spatial Analytics",
+      value_proposition:
+        "Combines geospatial outbreak mapping with semantic vector search over unstructured epidemiological bulletins in a single FedRAMP High database, giving public health analysts unified situational awareness.",
+      target_contact_name: "Dr. Erica Schwartz",
+      target_contact_role: "Director",
+      target_contact_sales_nav_url: makeSalesNavUrl("Erica Schwartz", "Centers for Disease Control")
+    }
+  ],
+
+  "National Institutes of Health (NIH)": [
+    {
+      title: "High-Performance Biomedical AI & Genomic Research Compute (STRIDES)",
+      source_type: "Current Event",
+      problem_or_focus_area:
+        "Across NIH's 27 Institutes and Centers, biomedical researchers training large protein-folding, imaging, and multi-omics AI models face GPU bottlenecks and steep cloud data egress charges when collaborating across academic institutions.",
+      oracle_solution:
+        "OCI Supercluster Bare Metal GPU Clusters & Zero-Egress Research Object Storage",
+      value_proposition:
+        "OCI delivers non-oversubscribed RDMA GPU cluster networking and generous free data egress for federated biomedical datasets, allowing NIH grant budgets to fund far more scientific compute per dollar.",
+      target_contact_name: "Dr. Sean Mooney",
+      target_contact_role: "Director, Center for Information Technology (CIT)",
+      target_contact_sales_nav_url: makeSalesNavUrl("Sean Mooney", "National Institutes of Health")
+    },
+    {
+      title: "Enterprise IT Consolidation & Zero-Trust Governance Across 27 Institutes",
+      source_type: "Technology Roadmap",
+      problem_or_focus_area:
+        "NIH's OCIO oversees a ~$1.9B IT portfolio spanning 27 decentralized Institutes and Centers, seeking standardized zero-trust security controls, database consolidation, and automated compliance monitoring.",
+      oracle_solution:
+        "Oracle Autonomous Database, Oracle Data Safe & OCI Landing Zones",
+      value_proposition:
+        "Provides centrally governed, hardware-isolated cloud compartments and self-securing databases that enforce uniform FISMA/Zero-Trust policies while preserving scientific agility for individual Institutes.",
+      target_contact_name: "Maureen Falvella",
+      target_contact_role: "CIO",
+      target_contact_sales_nav_url: makeSalesNavUrl("Maureen Falvella", "National Institutes of Health")
+    },
+    {
+      title: "AI-Powered Clinical Research & Grant Portfolio Analytics",
+      source_type: "Technology Roadmap",
+      problem_or_focus_area:
+        "NIH leadership is focused on increasing research transparency, reproducibility, and cross-institute grant overlap analysis across hundreds of thousands of funded biomedical proposals and clinical trials.",
+      oracle_solution:
+        "Oracle Database 26ai AI Vector Search & Oracle Analytics Cloud",
+      value_proposition:
+        "Enables semantic similarity search across grant abstracts, clinical protocols, and published outcomes directly inside the enterprise database to rapidly identify research gaps and eliminate duplication.",
+      target_contact_name: "Dr. Jay Bhattacharya",
+      target_contact_role: "Director",
+      target_contact_sales_nav_url: makeSalesNavUrl("Jay Bhattacharya", "National Institutes of Health")
+    }
+  ],
+
+  "Indian Health Service (IHS)": [
+    {
+      title: "Enterprise EHR Modernization (PATH EHR) Cloud Resilience & Analytics",
+      source_type: "Current Event",
+      problem_or_focus_area:
+        "IHS is actively deploying its multi-billion-dollar Health IT Modernization Program (PATH EHR, powered by Oracle Health) across tribal and federal clinics nationwide to replace the 40-year-old legacy RPMS system.",
+      oracle_solution:
+        "Oracle Cloud Infrastructure (OCI) FedRAMP High & Oracle Health Data Intelligence",
+      value_proposition:
+        "Pairs the PATH EHR rollout with native OCI cloud infrastructure, automated disaster recovery, and population health analytics to give clinicians seamless patient records across federal, tribal, and urban Indian health facilities.",
+      target_contact_name: "Mitchell Thornbrugh",
+      target_contact_role: "CIO & Director of OIT",
+      target_contact_sales_nav_url: makeSalesNavUrl("Mitchell Thornbrugh", "Indian Health Service")
+    },
+    {
+      title: "Disconnected & Low-Bandwidth Rural Clinic Edge Resilience",
+      source_type: "Technology Roadmap",
+      problem_or_focus_area:
+        "Many IHS clinics and hospitals serve remote rural and tribal reservations with unreliable commercial WAN connectivity, requiring resilient local clinical operations and secure cloud synchronization.",
+      oracle_solution:
+        "OCI Roving Edge Infrastructure & Oracle GoldenGate Replication",
+      value_proposition:
+        "Delivers ruggedized local compute and database continuity at remote clinical sites that seamlessly synchronize encrypted patient and billing updates back to central OCI enclaves whenever network connectivity is restored.",
+      target_contact_name: "Jeanette Kompkoff",
+      target_contact_role: "Director, Health IT Modernization & Operations (DHITMO)",
+      target_contact_sales_nav_url: makeSalesNavUrl("Jeanette Kompkoff", "Indian Health Service")
+    },
+    {
+      title: "Legacy RPMS Data Migration & Tribal Interoperability Hub",
+      source_type: "Technology Roadmap",
+      problem_or_focus_area:
+        "Migrating decades of historical clinical, pharmacy, and billing data from legacy RPMS instances into modern FHIR-compliant cloud platforms requires zero-data-loss transformation and strong tribal data sovereignty.",
+      oracle_solution:
+        "Oracle Database 26ai JSON Relational Duality & Oracle Data Integrator",
+      value_proposition:
+        "Streamlines legacy clinical schema conversion into standardized FHIR JSON and relational analytics views with row-level sovereignty controls, accelerating site-by-site clinic go-lives.",
+      target_contact_name: "Andrea J. Scott",
+      target_contact_role: "Deputy CIO & Deputy Director of OIT",
+      target_contact_sales_nav_url: makeSalesNavUrl("Andrea Scott", "Indian Health Service")
+    }
+  ],
+
+  "U.S. Department of Health and Human Services (HHS)": [
+    {
+      title: "Unified OCIO Enterprise AI, Data & Cloud Governance Realignment",
+      source_type: "Current Event",
+      problem_or_focus_area:
+        "Following HHS's 2026 reorganization placing the CTO, CDO, and Chief AI Officer functions back under the enterprise OCIO, HHS HQ is consolidating redundant department-wide cloud contracts, data lakes, and AI platforms across all Operating Divisions.",
+      oracle_solution:
+        "Oracle Database 26ai Converged Platform & OCI Generative AI (FedRAMP High)",
+      value_proposition:
+        "Gives HHS OCIO a single enterprise data and AI foundation that eliminates redundant vector, JSON, and analytics point solutions across OpDivs while providing unified zero-trust governance and predictable government pricing.",
+      target_contact_name: "David Hong",
+      target_contact_role: "Acting CIO & Principal Deputy CIO",
+      target_contact_sales_nav_url: makeSalesNavUrl("David Hong", "Department of Health and Human Services")
+    },
+    {
+      title: "Department-Wide Grants, Financial & Acquisition Data Consolidation",
+      source_type: "Technology Roadmap",
+      problem_or_focus_area:
+        "HHS administers over $1.7 trillion annually across Medicare, Medicaid, and biomedical/public health grants, requiring real-time enterprise visibility into grant obligations, improper payment risk, and contractor performance.",
+      oracle_solution:
+        "Oracle Autonomous Data Warehouse & Oracle Fusion Cloud ERP / Analytics",
+      value_proposition:
+        "Unifies cross-division grant and financial telemetry into an AI-ready enterprise analytics warehouse, enabling real-time oversight, automated audit readiness, and fraud anomaly detection.",
+      target_contact_name: "David Hong",
+      target_contact_role: "Acting CIO & Principal Deputy CIO",
+      target_contact_sales_nav_url: makeSalesNavUrl("David Hong", "Department of Health and Human Services")
+    },
+    {
+      title: "Healthcare Sector Cyber Defense & Zero-Trust Data Layer Hardening",
+      source_type: "Current Event",
+      problem_or_focus_area:
+        "As healthcare remains the top target for federal and critical-infrastructure ransomware attacks, HHS's Office of Information Security (OIS) is mandating zero-trust data encryption, continuous threat telemetry, and rapid incident containment.",
+      oracle_solution:
+        "Oracle Data Safe, Database Vault & OCI Cloud Guard / Maximum Security Zones",
+      value_proposition:
+        "Protects sensitive health and human services data directly inside the database engine with immutable auditing, automated vulnerability remediation, and hardware-enforced cloud security zones.",
+      target_contact_name: "Chris Serviss",
+      target_contact_role: "Acting CISO",
+      target_contact_sales_nav_url: makeSalesNavUrl("Chris Serviss", "Department of Health and Human Services")
+    }
+  ],
+
+  "Social Security Administration (SSA)": [
+    {
+      title: "Core Mainframe & COBOL Benefit Systems Modernization Without Disruption",
+      source_type: "Current Event",
+      problem_or_focus_area:
+        "SSA is accelerating modernization of its decades-old core COBOL/mainframe retirement, survivor, and disability payment databases serving over 70 million Americans while maintaining zero-downtime monthly benefit accuracy.",
+      oracle_solution:
+        "Oracle Exadata Cloud Infrastructure & Oracle GoldenGate Zero-Downtime Migration",
+      value_proposition:
+        "GoldenGate replicates live mainframe and legacy database transactions in real time into OCI Exadata, allowing SSA to incrementally modernize benefit and earnings microservices without risking payment interruptions.",
+      target_contact_name: "Michael L. Russo",
+      target_contact_role: "Co-CIO (Core Business Solutions & IT Operations)",
+      target_contact_sales_nav_url: makeSalesNavUrl("Michael Russo", "Social Security Administration")
+    },
+    {
+      title: "AI-Assisted Disability Claim Adjudication & Customer Experience",
+      source_type: "Current Event",
+      problem_or_focus_area:
+        "SSA faces persistent disability determination backlogs and surging beneficiary call volumes, needing secure generative AI and intelligent medical-record summarization to accelerate case reviews and improve digital self-service.",
+      oracle_solution:
+        "Oracle Database 26ai AI Vector Search & OCI Generative AI Agents (FedRAMP High)",
+      value_proposition:
+        "Enables examiners to semantically search and summarize dense medical evidence records alongside structured beneficiary histories inside one accredited database, dramatically reducing claim processing times while protecting PII.",
+      target_contact_name: "Aram Moghaddassi",
+      target_contact_role: "Co-CIO (Technology & Customer Products)",
+      target_contact_sales_nav_url: makeSalesNavUrl("Aram Moghaddassi", "Social Security Administration")
+    },
+    {
+      title: "Improper Payment Prevention & Identity Fraud Graph Analytics",
+      source_type: "Technology Roadmap",
+      problem_or_focus_area:
+        "SSA's AI and IT strategy prioritizes stopping synthetic identity theft, direct-deposit hijacking, and death-record improper payments across high-volume online and field-office transactions.",
+      oracle_solution:
+        "Oracle Database 26ai Property Graph & Oracle Machine Learning",
+      value_proposition:
+        "Evaluates anomalous account changes, shared banking routes, and identity verification graphs directly on live transactional data in milliseconds to block fraudulent disbursements before funds leave Treasury.",
+      target_contact_name: "Brian Peltier",
+      target_contact_role: "Deputy CIO (Strategy) & Chief AI Officer",
+      target_contact_sales_nav_url: makeSalesNavUrl("Brian Peltier", "Social Security Administration")
+    },
+    {
+      title: "Hybrid Cloud Infrastructure Modernization & Data Center Optimization",
+      source_type: "Technology Roadmap",
+      problem_or_focus_area:
+        "Modernizing SSA's National Support Center (NSC) and enterprise infrastructure requires predictable government cloud economics, automated disaster recovery, and high-throughput networking.",
+      oracle_solution:
+        "Oracle Cloud Infrastructure (OCI) Government Cloud & Exadata Cloud@Customer",
+      value_proposition:
+        "Brings autonomous cloud database automation both in OCI FedRAMP High regions and on-premises at SSA data centers, lowering infrastructure TCO while achieving five-nines operational availability.",
+      target_contact_name: "Wayne Lemon",
+      target_contact_role: "Deputy CIO (Infrastructure)",
+      target_contact_sales_nav_url: makeSalesNavUrl("Wayne Lemon", "Social Security Administration")
+    }
   ]
 };
 

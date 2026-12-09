@@ -48,6 +48,9 @@ const RELEVANT_KEYWORDS = [
   'dhs', 'homeland security', 'fema', 'cisa', 'customs', 'cbp',
   'immigration', 'ice', 'secret service', 'usss', 'tsa', 'transportation security',
   'coast guard', 'uscg', 'uscis', 'hsoac', 'hssedi', 'intelligence & analysis',
+  'hhs', 'health and human services', 'cms', 'medicare', 'medicaid',
+  'fda', 'food and drug', 'cdc', 'disease control', 'nih', 'national institutes of health',
+  'ihs', 'indian health', 'ssa', 'social security', 'electronic health record', 'ehr', 'health it',
   'oracle', 'cloud', 'fedramp', 'cyber', 'cybersecurity', 'artificial intelligence',
   'procurement', 'contract award', 'rfi', 'rfp'
 ];

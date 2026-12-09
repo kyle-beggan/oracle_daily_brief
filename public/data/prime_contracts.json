@@ -1066,5 +1066,635 @@
         "end_date": "May 2028"
       }
     ]
+  },
+  "Centers for Medicare & Medicaid Services (CMS)": {
+    "General Dynamics Information Technology (GDIT)": [
+      {
+        "contract_name": "CMS Beneficiaries and Family Centered Care & Contact Center Operations (CCO)",
+        "description": "Operates CMS's nationwide multi-channel beneficiary contact center and cloud telephony infrastructure supporting 1-800-MEDICARE and the Federal Health Insurance Marketplace. GDIT manages high-volume peak open-enrollment scaling, AI-assisted routing, and CRM database modernization.",
+        "start_date": "Jun 2022",
+        "end_date": "Jun 2029"
+      },
+      {
+        "contract_name": "CMS Enterprise Portal & Identity Management (IDM) Modernization",
+        "description": "Engineers and sustains CMS's centralized identity federation, role-based access control, and single sign-on portal serving hundreds of thousands of healthcare providers, states, and Medicare Advantage partners.",
+        "start_date": "Sep 2022",
+        "end_date": "Sep 2027"
+      },
+      {
+        "contract_name": "CMS Virtual Data Center (VDC) & Hybrid Cloud Infrastructure Hosting",
+        "description": "Provides mission-critical claims processing infrastructure, mainframe-to-cloud migration engineering, and high-availability database administration supporting Medicare Fee-for-Service workloads.",
+        "start_date": "Jan 2022",
+        "end_date": "Dec 2026"
+      },
+      {
+        "contract_name": "General Dynamics Information Technology (GDIT) — HHS Award 75FCMC20F0080",
+        "description": "Cloud products&tools (cpt). Awarded by Centers for Medicare and Medicaid Services under federal contract vehicle 75FCMC20F0080 supporting agency operational and technology requirements.",
+        "start_date": "Sep 2020",
+        "end_date": "Jun 2025"
+      },
+      {
+        "contract_name": "General Dynamics Information Technology (GDIT) — HHS Award 75FCMC25FJ022",
+        "description": "The cloud products and tools (cpt) contract is used to provide cloud-based infrastructure from commercial cloud service providers (csp) such as microsoft azure government (mag) and amazon web services (aws), as well as software, hardware, tools, prof. Awarded by Centers for Medicare and Medicaid Services under federal contract vehicle 75FCMC25FJ022 supporting agency operational and technology requirements.",
+        "start_date": "Feb 2025",
+        "end_date": "Jun 2027"
+      }
+    ],
+    "Accenture Federal Services": [
+      {
+        "contract_name": "CMS Federally Facilitated Exchange (FFE) / HealthCare.gov Platform Delivery",
+        "description": "Serves as a lead systems integrator for HealthCare.gov, delivering cloud-native microservices, eligibility verification APIs, and surge-ready enrollment databases handling millions of concurrent Open Enrollment transactions.",
+        "start_date": "Oct 2021",
+        "end_date": "Sep 2026"
+      },
+      {
+        "contract_name": "CMS Integrated Data Repository (IDR) Cloud Data Warehouse Modernization",
+        "description": "Modernizes CMS's flagship enterprise data warehouse storing billions of Medicare and Medicaid claims, provider registries, and beneficiary clinical datasets in scalable FedRAMP High cloud environments.",
+        "start_date": "Aug 2022",
+        "end_date": "Aug 2027"
+      },
+      {
+        "contract_name": "CMS Quality Payment Program (QPP) & Clinical Data Analytics",
+        "description": "Provides Agile software delivery, FHIR API engineering, and automated scoring analytics supporting value-based care reporting for over a million clinicians nationwide.",
+        "start_date": "Apr 2023",
+        "end_date": "Apr 2028"
+      },
+      {
+        "contract_name": "Accenture Federal Services — HHS Award HHSM500201500246C",
+        "description": "Ffm. Awarded by Centers for Medicare and Medicaid Services under federal contract vehicle HHSM500201500246C supporting agency operational and technology requirements.",
+        "start_date": "Dec 2014",
+        "end_date": "Jan 2021"
+      },
+      {
+        "contract_name": "Accenture Federal Services — HHS Award 75FCMC21F0002",
+        "description": "Federally facilitated exchange (ffe). Awarded by Centers for Medicare and Medicaid Services under federal contract vehicle 75FCMC21F0002 supporting agency operational and technology requirements.",
+        "start_date": "Jul 2021",
+        "end_date": "Jan 2027"
+      }
+    ],
+    "Deloitte": [
+      {
+        "contract_name": "CMS Center for Program Integrity (CPI) Fraud Prevention System (FPS) Analytics",
+        "description": "Builds and operates predictive AI/ML fraud modeling, network link analytics, and real-time pre-payment screening pipelines that identify organized Medicare and Medicaid billing fraud before claims are paid.",
+        "start_date": "Sep 2022",
+        "end_date": "Sep 2027"
+      },
+      {
+        "contract_name": "CMS Transformed Medicaid Statistical Information System (T-MSIS) Modernization",
+        "description": "Supports state Medicaid data ingestion, automated data quality validation, and cloud analytics engineering uniting Medicaid and CHIP claims across all 50 states and territories.",
+        "start_date": "Mar 2022",
+        "end_date": "Mar 2027"
+      },
+      {
+        "contract_name": "CMS Office of Information Technology (OIT) Zero Trust & Cyber Risk Support",
+        "description": "Delivers continuous ATO automation, cloud security posture management, and DevSecOps security controls across CMS AWS, Azure, and hybrid data enclaves.",
+        "start_date": "Nov 2022",
+        "end_date": "Nov 2027"
+      }
+    ],
+    "Booz Allen Hamilton": [
+      {
+        "contract_name": "CMS Cybersecurity Integration Center (CCIC) & 24x7 SOC Operations",
+        "description": "Operates CMS's enterprise cybersecurity defense center, providing threat hunting, vulnerability management, and zero-trust security telemetry across all CMS cloud platforms and Medicare Administrative Contractors.",
+        "start_date": "Jul 2022",
+        "end_date": "Jul 2027"
+      },
+      {
+        "contract_name": "CMS Enterprise Cloud Platform Engineering & Multi-Cloud FinOps (Cloudtamer)",
+        "description": "Supports CMS OIT with automated cloud landing zones, multi-cloud governance, containerized platform engineering, and FinOps cost optimization across agency product teams.",
+        "start_date": "Jan 2023",
+        "end_date": "Dec 2027"
+      },
+      {
+        "contract_name": "CMS Medicare Plan Finder & Beneficiary Digital Experience Modernization",
+        "description": "Develops cloud-native consumer web tools and real-time drug/plan pricing APIs helping tens of millions of seniors compare Medicare Advantage and Part D plans.",
+        "start_date": "May 2022",
+        "end_date": "May 2027"
+      },
+      {
+        "contract_name": "Booz Allen Hamilton — HHS Award 75FCMC20F0004",
+        "description": "Marketplace system integrator (msi). Awarded by Centers for Medicare and Medicaid Services under federal contract vehicle 75FCMC20F0004 supporting agency operational and technology requirements.",
+        "start_date": "Jul 2020",
+        "end_date": "Jul 2025"
+      }
+    ],
+    "Maximus": [
+      {
+        "contract_name": "CMS Contact Center Operations (CCO) & Marketplace Eligibility Support",
+        "description": "Delivers large-scale citizen engagement, cloud contact center administration, and eligibility appeals processing supporting Medicare and Affordable Care Act beneficiaries nationwide.",
+        "start_date": "Jun 2022",
+        "end_date": "Jun 2031"
+      },
+      {
+        "contract_name": "CMS Medicare Administrative Contractor (MAC) & Claims Appeals Automation",
+        "description": "Provides workflow modernization, intelligent document processing, and cloud case management platforms handling independent Medicare Part A/B and Part C/D reconsiderations.",
+        "start_date": "Oct 2021",
+        "end_date": "Sep 2026"
+      },
+      {
+        "contract_name": "Maximus — HHS Award HHSM500201300103C",
+        "description": "Igf::ot::igf contact center operations (cco). Awarded by Centers for Medicare and Medicaid Services under federal contract vehicle HHSM500201300103C supporting agency operational and technology requirements.",
+        "start_date": "Apr 2013",
+        "end_date": "May 2022"
+      },
+      {
+        "contract_name": "Maximus — HHS Award 75FCMC22C0038",
+        "description": "Contact center operations. Awarded by Centers for Medicare and Medicaid Services under federal contract vehicle 75FCMC22C0038 supporting agency operational and technology requirements.",
+        "start_date": "Aug 2022",
+        "end_date": "Sep 2027"
+      },
+      {
+        "contract_name": "Maximus — HHS Award 75FCMC18F0086",
+        "description": "Eligibility appeals operations support (eaos). Awarded by Centers for Medicare and Medicaid Services under federal contract vehicle 75FCMC18F0086 supporting agency operational and technology requirements.",
+        "start_date": "Sep 2018",
+        "end_date": "Mar 2024"
+      }
+    ]
+  },
+  "Food and Drug Administration (FDA)": {
+    "Deloitte": [
+      {
+        "contract_name": "FDA Office of Digital Transformation (ODT) Enterprise Cloud & Data Modernization",
+        "description": "Supports FDA's Technology Modernization Action Plan (TMAP) by architecting enterprise cloud platforms, zero-trust controls, and unified data lakes spanning CDER, CBER, CDRH, and Foods programs.",
+        "start_date": "Sep 2022",
+        "end_date": "Sep 2027"
+      },
+      {
+        "contract_name": "FDA Center for Drug Evaluation and Research (CDER) Regulatory Review Modernization",
+        "description": "Delivers cloud application modernization, AI-assisted submission triage, and enterprise workflow automation to accelerate new drug and generic drug regulatory evaluations.",
+        "start_date": "Feb 2023",
+        "end_date": "Feb 2028"
+      },
+      {
+        "contract_name": "FDA Adverse Event Reporting System (FAERS II) Analytics & Integration",
+        "description": "Modernizes post-market pharmacovigilance data ingestion, automated safety signal detection pipelines, and public safety reporting databases.",
+        "start_date": "Jun 2022",
+        "end_date": "Jun 2027"
+      }
+    ],
+    "Accenture Federal Services": [
+      {
+        "contract_name": "FDA Enterprise Data & Analytics Platform (EDAP / ODAR) Modernization",
+        "description": "Engineers enterprise data mesh architectures, AI/ML analytics workbenches, and governed data sharing portals for FDA's Office of Data, Analytics, and Research.",
+        "start_date": "Aug 2022",
+        "end_date": "Aug 2027"
+      },
+      {
+        "contract_name": "FDA Center for Devices and Radiological Health (CDRH) Digital Transformation",
+        "description": "Modernizes pre-market medical device submission portals, electronic review tools, and real-world evidence databases tracking connected and AI-enabled medical devices.",
+        "start_date": "Nov 2021",
+        "end_date": "Nov 2026"
+      }
+    ],
+    "IBM": [
+      {
+        "contract_name": "FDA Enterprise Middleware, Legacy Database & Scientific Computing Support",
+        "description": "Sustains and modernizes FDA core enterprise databases, legacy mainframe interfaces, and high-availability transaction processing systems supporting regulatory submissions and inspections.",
+        "start_date": "Oct 2021",
+        "end_date": "Sep 2026"
+      },
+      {
+        "contract_name": "FDA PREDICT & Import Food/Drug Risk Screening Analytics",
+        "description": "Supports automated risk-scoring models and high-throughput trade data integration screening millions of imported food, drug, and medical device shipments at U.S. ports of entry.",
+        "start_date": "Apr 2022",
+        "end_date": "Apr 2027"
+      }
+    ],
+    "Leidos": [
+      {
+        "contract_name": "FDA Enterprise IT Operations, Scientific Computing & Cloud Infrastructure",
+        "description": "Manages enterprise IT infrastructure, high-performance scientific computing clusters, and hybrid cloud network operations supporting FDA laboratories and White Oak headquarters.",
+        "start_date": "Jul 2022",
+        "end_date": "Jul 2027"
+      },
+      {
+        "contract_name": "FDA National Center for Toxicological Research (NCTR) Bioinformatics & AI Support",
+        "description": "Delivers GPU-accelerated bioinformatics pipelines, toxicology data repositories, and AI modeling platforms evaluating drug and food safety.",
+        "start_date": "Jan 2023",
+        "end_date": "Dec 2027"
+      }
+    ],
+    "General Dynamics Information Technology (GDIT)": [
+      {
+        "contract_name": "FDA Enterprise Cybersecurity Operations & Zero Trust Architecture (OCIO/OIS)",
+        "description": "Provides 24x7 security operations, continuous diagnostics, and cloud security engineering safeguarding sensitive clinical trial data and intellectual property across FDA systems.",
+        "start_date": "May 2022",
+        "end_date": "May 2027"
+      },
+      {
+        "contract_name": "FDA Unified Inspection & Compliance Case Management Modernization",
+        "description": "Modernizes domestic and foreign facility inspection tracking databases, mobile field investigator applications, and automated recall notification portals.",
+        "start_date": "Sep 2022",
+        "end_date": "Sep 2027"
+      }
+    ]
+  },
+  "Centers for Disease Control and Prevention (CDC)": {
+    "Deloitte": [
+      {
+        "contract_name": "CDC Public Health Data Modernization Initiative (DMI) Enterprise Architecture",
+        "description": "Supports CDC's Office of Public Health Data, Surveillance, and Technology (OPHDST) in building unified cloud data ingestion, FHIR/HL7 electronic case reporting pipelines, and national outbreak dashboards.",
+        "start_date": "Aug 2022",
+        "end_date": "Aug 2027"
+      },
+      {
+        "contract_name": "CDC Center for Forecasting and Outbreak Analytics (CFA) Cloud Modeling",
+        "description": "Delivers scalable cloud data lakes, epidemiological forecasting pipelines, and AI-enabled decision support tools helping federal and state leaders respond to emerging infectious diseases.",
+        "start_date": "Jan 2023",
+        "end_date": "Dec 2027"
+      }
+    ],
+    "General Dynamics Information Technology (GDIT)": [
+      {
+        "contract_name": "CDC Enterprise IT Infrastructure, Cloud Hosting & End-User Services",
+        "description": "Operates core enterprise data center, hybrid cloud infrastructure, and scientific computing support across CDC Atlanta campuses and global field stations.",
+        "start_date": "Jun 2022",
+        "end_date": "Jun 2027"
+      },
+      {
+        "contract_name": "CDC Immunization Data Lake & Vaccine Distribution Systems Support",
+        "description": "Maintains high-availability cloud databases and secure API exchanges connecting state immunization registries with national vaccine tracking and analytics systems.",
+        "start_date": "Nov 2021",
+        "end_date": "Nov 2026"
+      }
+    ],
+    "Booz Allen Hamilton": [
+      {
+        "contract_name": "CDC National Syndromic Surveillance Program (NSSP) & BioSense Cloud Platform",
+        "description": "Engineers and sustains CDC's real-time cloud surveillance platform ingesting emergency department and clinical encounter data from thousands of U.S. hospitals for early outbreak detection.",
+        "start_date": "Sep 2022",
+        "end_date": "Sep 2027"
+      },
+      {
+        "contract_name": "CDC Office of Advanced Molecular Detection (AMD) Genomic Cloud Pipelines",
+        "description": "Provides bioinformatics engineering, pathogen genomic database scaling, and cloud HPC workflow automation for nationwide wastewater and clinical sequencing.",
+        "start_date": "Apr 2023",
+        "end_date": "Apr 2028"
+      }
+    ],
+    "Peraton": [
+      {
+        "contract_name": "CDC Cybersecurity Operations, Continuous Monitoring & Zero Trust Engineering",
+        "description": "Delivers enterprise SOC operations, cloud security posture automation, and identity governance protecting sensitive national public health surveillance and laboratory systems.",
+        "start_date": "Oct 2022",
+        "end_date": "Sep 2027"
+      },
+      {
+        "contract_name": "CDC Emergency Operations Center (EOC) Communications & Situational Awareness",
+        "description": "Maintains resilient emergency communications, geospatial crisis mapping, and real-time incident management databases for the CDC EOC.",
+        "start_date": "Mar 2022",
+        "end_date": "Mar 2027"
+      }
+    ],
+    "Leidos": [
+      {
+        "contract_name": "CDC National Center for Health Statistics (NCHS) Data Modernization",
+        "description": "Modernizes vital statistics ingestion, statistical disclosure control databases, and cloud analytics platforms supporting national public health surveys and real-time mortality/natality reporting.",
+        "start_date": "Jul 2022",
+        "end_date": "Jul 2027"
+      },
+      {
+        "contract_name": "CDC Laboratory Information Management Systems (LIMS) & Cloud Integration",
+        "description": "Integrates infectious disease reference laboratory workflows with automated cloud reporting databases to accelerate diagnostic turnaround times.",
+        "start_date": "Feb 2023",
+        "end_date": "Feb 2028"
+      }
+    ]
+  },
+  "National Institutes of Health (NIH)": {
+    "Leidos Biomedical Research": [
+      {
+        "contract_name": "NIH National Cancer Institute (NCI) Frederick National Laboratory FFRDC",
+        "description": "Operates NIH's premier biomedical FFRDC delivering high-performance computational biology, AI-driven cancer genomics platforms, clinical trial data management, and cloud research infrastructure.",
+        "start_date": "Sep 2021",
+        "end_date": "Sep 2028"
+      },
+      {
+        "contract_name": "NIH Cancer Research Data Commons (CRDC) Cloud Ecosystem",
+        "description": "Engineers federated petabyte-scale cloud data repositories and AI analytics workspaces enabling global researchers to query multi-omics, imaging, and clinical oncology datasets.",
+        "start_date": "May 2022",
+        "end_date": "May 2027"
+      },
+      {
+        "contract_name": "Leidos Biomedical Research — HHS Award HHSN261200800001E",
+        "description": "Tas::75 0849::tas  oper of govt r&d goco facilities. Awarded by National Institutes of Health under federal contract vehicle HHSN261200800001E supporting agency operational and technology requirements.",
+        "start_date": "Sep 2008",
+        "end_date": "Sep 2024"
+      },
+      {
+        "contract_name": "Leidos Biomedical Research — HHS Award 75N91020F00003",
+        "description": "Nci operational task order. Awarded by National Institutes of Health under federal contract vehicle 75N91020F00003 supporting agency operational and technology requirements.",
+        "start_date": "Aug 2020",
+        "end_date": "Sep 2024"
+      },
+      {
+        "contract_name": "Leidos Biomedical Research — HHS Award 75N91025F00016",
+        "description": "Nci operational task order, fy26-fy27. Awarded by National Institutes of Health under federal contract vehicle 75N91025F00016 supporting agency operational and technology requirements.",
+        "start_date": "Aug 2025",
+        "end_date": "Aug 2027"
+      }
+    ],
+    "General Dynamics Information Technology (GDIT)": [
+      {
+        "contract_name": "NIH Center for Information Technology (CIT) Enterprise Cloud & Network Operations",
+        "description": "Supports NIH's core enterprise network (NIHnet), hybrid cloud engineering, and high-availability database services serving 27 Institutes and Centers across Bethesda and nationwide campuses.",
+        "start_date": "Aug 2022",
+        "end_date": "Aug 2027"
+      },
+      {
+        "contract_name": "NIH Electronic Research Administration (eRA) Grants Systems Support",
+        "description": "Maintains and modernizes the mission-critical eRA database and web portal administering tens of billions of dollars in extramural biomedical research grants annually.",
+        "start_date": "Oct 2021",
+        "end_date": "Sep 2026"
+      }
+    ],
+    "Deloitte": [
+      {
+        "contract_name": "NIH All of Us Research Program Data & Cloud Analytics Platform",
+        "description": "Supports cloud data curation, privacy-preserving genomic analytics, and scalable researcher workbenches powering NIH's flagship precision medicine cohort of one million participants.",
+        "start_date": "Jun 2022",
+        "end_date": "Jun 2027"
+      },
+      {
+        "contract_name": "NIH OCIO Zero Trust Architecture & Enterprise IT Governance",
+        "description": "Assists the NIH CIO in standardizing cybersecurity frameworks, cloud FinOps governance, and FISMA compliance automation across decentralized Institute IT portfolios.",
+        "start_date": "Jan 2023",
+        "end_date": "Dec 2027"
+      },
+      {
+        "contract_name": "Deloitte — HHS Award HHSN31600002",
+        "description": "Igf::ct::igf r12 upgrade - system integration and hosting support. Awarded by National Institutes of Health under federal contract vehicle HHSN31600002 supporting agency operational and technology requirements.",
+        "start_date": "Jan 2014",
+        "end_date": "Oct 2025"
+      }
+    ],
+    "Accenture Federal Services": [
+      {
+        "contract_name": "NIH Clinical Center Biomedical Translational Research Information System (BTRIS)",
+        "description": "Modernizes clinical research data warehouses, electronic health record integrations, and AI-assisted patient cohort discovery tools for the NIH Clinical Center.",
+        "start_date": "Apr 2022",
+        "end_date": "Apr 2027"
+      },
+      {
+        "contract_name": "NIH STRIDES Multi-Cloud Research Enablement & Data Science Support",
+        "description": "Provides cloud architecture engineering, automated workspace provisioning, and biomedical AI pipeline optimization across NIH Institutes participating in the STRIDES Initiative.",
+        "start_date": "Sep 2022",
+        "end_date": "Sep 2027"
+      }
+    ],
+    "ICF": [
+      {
+        "contract_name": "NIH National Library of Medicine (NLM) / PubMed & NCBI Data Modernization",
+        "description": "Supports cloud migration, search indexing modernization, and AI-ready biomedical literature and genomic sequence repositories serving millions of global clinicians and researchers daily.",
+        "start_date": "Jul 2022",
+        "end_date": "Jul 2027"
+      },
+      {
+        "contract_name": "NIH Institute Digital Transformation & Scientific Grants Analytics",
+        "description": "Delivers Agile application engineering, portfolio analytics databases, and public health research portals across NIAID, NHLBI, and NCI.",
+        "start_date": "Feb 2023",
+        "end_date": "Feb 2028"
+      }
+    ]
+  },
+  "Indian Health Service (IHS)": {
+    "General Dynamics Information Technology (GDIT)": [
+      {
+        "contract_name": "IHS Health IT Modernization Program (PATH EHR) Enterprise Integration & Hosting",
+        "description": "Serves as the prime systems integrator for IHS's multi-billion-dollar PATH EHR modernization (powered by Oracle Health), delivering cloud enclave engineering, legacy RPMS data migration, site deployment, and 24x7 clinical operations across federal and tribal facilities.",
+        "start_date": "Nov 2023",
+        "end_date": "Nov 2033"
+      },
+      {
+        "contract_name": "IHS Office of Information Technology (OIT) Enterprise Network & Cyber Operations",
+        "description": "Provides nationwide WAN/SD-WAN connectivity, zero-trust cybersecurity monitoring, and IT service desk operations linking IHS headquarters with 12 Area Offices and remote rural hospitals.",
+        "start_date": "Aug 2022",
+        "end_date": "Aug 2027"
+      }
+    ],
+    "Leidos": [
+      {
+        "contract_name": "IHS Clinical Systems Interoperability & Federal EHR Exchange Support",
+        "description": "Supports clinical data exchange interfaces connecting IHS healthcare facilities with VA, DoD, CMS, and regional Health Information Exchanges (HIEs) using FHIR standards.",
+        "start_date": "Jun 2022",
+        "end_date": "Jun 2027"
+      },
+      {
+        "contract_name": "IHS Legacy RPMS Sustainment & Cloud Transition Support",
+        "description": "Provides database administration, cybersecurity patching, and transitional operational support for legacy Resource and Patient Management System (RPMS) sites migrating onto PATH EHR.",
+        "start_date": "Oct 2021",
+        "end_date": "Sep 2026"
+      }
+    ],
+    "Cherokee Federal": [
+      {
+        "contract_name": "IHS Tribal & Rural Health IT Field Deployment and Change Management",
+        "description": "Delivers on-site clinical workflow readiness, tribal stakeholder engagement, hardware refresh, and training support across IHS Area Offices adopting the enterprise EHR platform.",
+        "start_date": "Jan 2024",
+        "end_date": "Jan 2029"
+      },
+      {
+        "contract_name": "IHS Purchased/Referred Care (PRC) & Revenue Cycle Data Modernization",
+        "description": "Modernizes third-party billing, Medicare/Medicaid reimbursement tracking databases, and automated eligibility workflows for tribal and federal health centers.",
+        "start_date": "May 2022",
+        "end_date": "May 2027"
+      }
+    ],
+    "Accenture Federal Services": [
+      {
+        "contract_name": "IHS Enterprise Data Warehouse & Population Health Analytics Modernization",
+        "description": "Modernizes the IHS National Data Warehouse (NDW) in the cloud to provide real-time chronic disease surveillance, clinical quality metrics, and GPRA performance reporting.",
+        "start_date": "Sep 2022",
+        "end_date": "Sep 2027"
+      },
+      {
+        "contract_name": "IHS Financial & Supply Chain Management Systems Support",
+        "description": "Supports cloud ERP integration, medical supply inventory analytics, and automated grant/financial reporting across IHS regional service units.",
+        "start_date": "Mar 2023",
+        "end_date": "Mar 2028"
+      }
+    ],
+    "Peraton": [
+      {
+        "contract_name": "IHS Cybersecurity Defense, HIPAA Compliance & Continuous Diagnostics",
+        "description": "Delivers vulnerability management, ransomware resilience engineering, and endpoint detection across IHS hospitals, clinics, and biomedical IoT devices.",
+        "start_date": "Jul 2022",
+        "end_date": "Jul 2027"
+      }
+    ]
+  },
+  "U.S. Department of Health and Human Services (HHS)": {
+    "Accenture Federal Services": [
+      {
+        "contract_name": "HHS Accelerate & Enterprise Acquisition / Financial Modernization",
+        "description": "Applies AI, cloud data lakes, and modern microservices to unify HHS's multi-billion-dollar acquisition, contract writing, and financial management data across all Operating Divisions.",
+        "start_date": "Aug 2022",
+        "end_date": "Aug 2027"
+      },
+      {
+        "contract_name": "HHS GrantSolutions & Enterprise Grants Management Cloud Platform",
+        "description": "Modernizes HHS's shared-service grants management platform supporting hundreds of billions in federal health and human services awards with scalable cloud databases and automated compliance workflows.",
+        "start_date": "Oct 2021",
+        "end_date": "Sep 2026"
+      }
+    ],
+    "General Dynamics Information Technology (GDIT)": [
+      {
+        "contract_name": "HHS OCIO Enterprise Infrastructure, Hybrid Cloud & NextGen IT Services",
+        "description": "Operates HHS Headquarters shared cloud hosting, enterprise network backbone, unified communications, and Tier-3 database administration supporting the Office of the Secretary and StaffDivs.",
+        "start_date": "Jun 2022",
+        "end_date": "Jun 2027"
+      },
+      {
+        "contract_name": "HHS Administration for Strategic Preparedness and Response (ASPR) Cloud Data",
+        "description": "Sustains high-availability cloud databases and supply chain analytics platforms managing the Strategic National Stockpile (SNS) and emergency medical deployments.",
+        "start_date": "Jan 2023",
+        "end_date": "Dec 2027"
+      }
+    ],
+    "Deloitte": [
+      {
+        "contract_name": "HHS OCIO Enterprise Data, AI Strategy & Cloud Governance Support",
+        "description": "Supports HHS's consolidated OCIO/CDO/CAIO organization with enterprise AI governance frameworks, cross-OpDiv data sharing standards, and cloud FinOps modernization.",
+        "start_date": "Mar 2023",
+        "end_date": "Mar 2028"
+      },
+      {
+        "contract_name": "HHS Administration for Children and Families (ACF) Case Management Cloud",
+        "description": "Modernizes national child welfare, refugee assistance, and Head Start grant monitoring platforms into FedRAMP High cloud architectures.",
+        "start_date": "Sep 2022",
+        "end_date": "Sep 2027"
+      }
+    ],
+    "Booz Allen Hamilton": [
+      {
+        "contract_name": "HHS Computer Security Incident Response Center (CSIRC) & Zero Trust",
+        "description": "Provides 24x7 department-wide cyber threat intelligence, Health Sector Cybersecurity Coordination Center (HC3) analytics, and zero-trust architecture enforcement across HHS Operating Divisions.",
+        "start_date": "Jul 2022",
+        "end_date": "Jul 2027"
+      },
+      {
+        "contract_name": "HHS Office of Inspector General (OIG) Fraud & Audit Data Analytics",
+        "description": "Engineers advanced AI/ML anomaly detection and enterprise graph analytics platforms identifying healthcare billing fraud, grant waste, and improper payments across HHS programs.",
+        "start_date": "Nov 2022",
+        "end_date": "Nov 2027"
+      }
+    ],
+    "Leidos": [
+      {
+        "contract_name": "HHS Unified Financial Management System (UFMS) & Oracle ERP Modernization",
+        "description": "Operates, tunes, and modernizes HHS's department-wide Unified Financial Management System (built on Oracle E-Business Suite/Database), supporting core accounting, audit readiness, and cloud migration.",
+        "start_date": "Oct 2021",
+        "end_date": "Sep 2026"
+      },
+      {
+        "contract_name": "HHS Enterprise Identity, Credential, and Access Management (ICAM)",
+        "description": "Maintains HHS-wide zero-trust identity federation and privileged access governance covering over 85,000 federal employees and contractors.",
+        "start_date": "Apr 2022",
+        "end_date": "Apr 2027"
+      }
+    ]
+  },
+  "Social Security Administration (SSA)": {
+    "Leidos": [
+      {
+        "contract_name": "SSA ITSSC II (Information Technology Support Services Contract)",
+        "description": "Serves as SSA's flagship multi-billion-dollar application development and modernization contract supporting retirement, disability, and earnings software systems across mainframe and cloud platforms. Leidos leads Agile DevSecOps, legacy COBOL modernization, and high-volume database engineering.",
+        "start_date": "Sep 2021",
+        "end_date": "Sep 2028"
+      },
+      {
+        "contract_name": "SSA Disability Case Processing System (DCPS) Modernization",
+        "description": "Enhances and scales the unified cloud-enabled disability adjudication platform used by state Disability Determination Services (DDS) offices nationwide to evaluate millions of claims.",
+        "start_date": "Mar 2022",
+        "end_date": "Mar 2027"
+      },
+      {
+        "contract_name": "Leidos — SSA Award 28321322FDS030130",
+        "description": "Itssc task order for systems. Awarded by Social Security Administration under federal contract vehicle 28321322FDS030130 supporting agency operational and technology requirements.",
+        "start_date": "Jun 2022",
+        "end_date": "Sep 2027"
+      },
+      {
+        "contract_name": "Leidos — SSA Award 28321322FDS030131",
+        "description": "Itssc task order for infrastructure. Awarded by Social Security Administration under federal contract vehicle 28321322FDS030131 supporting agency operational and technology requirements.",
+        "start_date": "Jun 2022",
+        "end_date": "Sep 2025"
+      }
+    ],
+    "General Dynamics Information Technology (GDIT)": [
+      {
+        "contract_name": "SSA Enterprise Infrastructure, National Support Center (NSC) & Cloud Hosting",
+        "description": "Supports core data center operations, hybrid cloud migration, mainframe-to-cloud storage integration, and disaster recovery engineering at SSA's National Support Center.",
+        "start_date": "Aug 2022",
+        "end_date": "Aug 2027"
+      },
+      {
+        "contract_name": "SSA National 800 Number & Omnichannel Cloud Contact Center Modernization",
+        "description": "Modernizes SSA's enterprise telephony, AI virtual assistant routing, and cloud CRM integrations serving tens of millions of beneficiary calls annually.",
+        "start_date": "Jan 2023",
+        "end_date": "Dec 2027"
+      }
+    ],
+    "Peraton": [
+      {
+        "contract_name": "SSA Cybersecurity Operations, Continuous Monitoring & Zero Trust Engineering",
+        "description": "Delivers 24x7 SOC monitoring, identity verification security, and zero-trust network microsegmentation protecting SSA's Master Beneficiary Record (MBR) and Numident databases.",
+        "start_date": "Oct 2022",
+        "end_date": "Sep 2027"
+      },
+      {
+        "contract_name": "SSA Enterprise Network Modernization & Field Office Connectivity",
+        "description": "Manages resilient wide-area networking and encrypted cloud interconnects linking SSA Baltimore headquarters with over 1,200 field offices and hearing centers nationwide.",
+        "start_date": "May 2022",
+        "end_date": "May 2027"
+      }
+    ],
+    "IBM": [
+      {
+        "contract_name": "SSA Core Mainframe Systems Engineering & Hybrid Cloud Integration",
+        "description": "Provides systems engineering, z/OS performance optimization, API enablement, and real-time data replication connecting SSA's core legacy benefit payment systems with modern cloud microservices.",
+        "start_date": "Nov 2021",
+        "end_date": "Nov 2026"
+      },
+      {
+        "contract_name": "SSA Intelligent Document Processing & Medical Evidence AI Analytics",
+        "description": "Implements OCR, natural language processing, and AI summarization tools to help disability examiners rapidly review hundreds of pages of unstructured clinical records.",
+        "start_date": "Jul 2023",
+        "end_date": "Jul 2028"
+      }
+    ],
+    "Accenture Federal Services": [
+      {
+        "contract_name": "SSA my Social Security Digital Customer Experience & API Modernization",
+        "description": "Develops cloud-native citizen portals, secure Login.gov/ID.me identity integration, and self-service digital benefit management applications used by over 80 million registered Americans.",
+        "start_date": "Jun 2022",
+        "end_date": "Jun 2027"
+      },
+      {
+        "contract_name": "SSA Enterprise Data Analytics & Anti-Fraud Detection Modernization",
+        "description": "Builds scalable cloud analytics repositories and predictive fraud models to prevent synthetic identity theft, improper payments, and unauthorized direct-deposit changes.",
+        "start_date": "Feb 2023",
+        "end_date": "Feb 2028"
+      },
+      {
+        "contract_name": "Accenture Federal Services — SSA Award 28321321C00060001",
+        "description": "Ticket to work program manager  - the contractor shall conduct outreach activities to beneficiaries, facilitate beneficiary access to employment networks (ens), ensure timely and accurate communication between all parties involved in the ticket-to-wo. Awarded by Social Security Administration under federal contract vehicle 28321321C00060001 supporting agency operational and technology requirements.",
+        "start_date": "Jan 2021",
+        "end_date": "Nov 2026"
+      },
+      {
+        "contract_name": "Accenture Federal Services — SSA Award 28321324FDS030062",
+        "description": "Hyperscience idiq - delivery order for hyperscience licenses, maintenance, support services. pop: 03/15/2024 - 03/14/2025. Awarded by Social Security Administration under federal contract vehicle 28321324FDS030062 supporting agency operational and technology requirements.",
+        "start_date": "Mar 2024",
+        "end_date": "Mar 2025"
+      },
+      {
+        "contract_name": "Accenture Federal Services — SSA Award 28321326FDS030056",
+        "description": "Idiq contract for hyperscience licenses, maintenance, and engineering support services. renewal delivery order for licenses, maintenance, and support services in option year 2.. Awarded by Social Security Administration under federal contract vehicle 28321326FDS030056 supporting agency operational and technology requirements.",
+        "start_date": "Apr 2026",
+        "end_date": "Mar 2027"
+      }
+    ]
   }
 }
