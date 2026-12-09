@@ -34,8 +34,8 @@ const parser = new Parser({
 });
 
 async function loadSources(): Promise<Source[]> {
-  // Ensure MeriTalk RSS feed is registered in oracle_sources
-  await supabase.from('oracle_sources').upsert(
+  // Ensure federal/healthcare/energy/financial/international RSS feeds are registered in oracle_sources
+  const managedSources = [
     {
       id: 'source-meritalk',
       name: 'MeriTalk',
@@ -44,8 +44,49 @@ async function loadSources(): Promise<Source[]> {
       type: 'rss',
       is_active: true
     },
-    { onConflict: 'id' }
-  );
+    {
+      id: 'source-nasa-news',
+      name: 'NASA News',
+      url: 'https://www.nasa.gov/rss/dyn/breaking_news.rss',
+      tier: 1,
+      type: 'rss',
+      is_active: true
+    },
+    {
+      id: 'source-gao-reports',
+      name: 'GAO Reports',
+      url: 'https://www.gao.gov/rss/reports.xml',
+      tier: 1,
+      type: 'rss',
+      is_active: true
+    },
+    {
+      id: 'source-sec-press',
+      name: 'SEC Press Releases',
+      url: 'https://www.sec.gov/news/pressreleases.rss',
+      tier: 1,
+      type: 'rss',
+      is_active: true
+    },
+    {
+      id: 'source-un-news',
+      name: 'UN News',
+      url: 'https://news.un.org/feed/subscribe/en/news/all/rss.xml',
+      tier: 2,
+      type: 'rss',
+      is_active: true
+    },
+    {
+      id: 'source-healthit-gov',
+      name: 'Healthcare IT News',
+      url: 'https://www.healthcareitnews.com/home/feed',
+      tier: 2,
+      type: 'rss',
+      is_active: true
+    }
+  ];
+
+  await supabase.from('oracle_sources').upsert(managedSources, { onConflict: 'id' });
 
   const { data, error } = await supabase.from('oracle_sources').select('*').eq('is_active', true);
   if (error) {
@@ -122,18 +163,22 @@ async function fetchRss(source: Source): Promise<Partial<Article>[]> {
   return [];
 }
 
-// Fetch SAM.gov API (Uses SAM.gov public SGS search endpoint for DHS, HHS, and SSA so it works without a 90-day expiring API key and includes full description text + sub-agency hierarchy)
+// Fetch SAM.gov API (Uses SAM.gov public SGS search endpoint across all reps' target agencies so it works without a 90-day expiring API key and includes full description text + sub-agency hierarchy)
 async function fetchSamGovApi(source: Source): Promise<Partial<Article>[]> {
-  console.log(`Fetching SAM.gov DHS, HHS, and SSA opportunities for ${source.name}...`);
+  console.log(`Fetching SAM.gov opportunities across all territory agencies for ${source.name}...`);
 
-  // Query SAM.gov public SGS search endpoints for active DHS, HHS, and SSA Sources Sought/RFIs and component opportunities
+  // Query SAM.gov public SGS search endpoints for active Sources Sought/RFIs and agency opportunities across DHS, HHS, SSA, DOE, NASA, Treasury/IRS, GSA, Financial Regulators, and Legislative/Independent agencies
   const sgsUrls = [
     'https://sam.gov/api/prod/sgs/v1/search/?index=opp&page=0&mode=search&size=100&is_active=true&sort=-modifiedDate&q=FEMA',
     'https://sam.gov/api/prod/sgs/v1/search/?index=opp&page=0&mode=search&size=100&is_active=true&sort=-modifiedDate&q=DHS+OR+CISA+OR+CBP+OR+USCIS',
     'https://sam.gov/api/prod/sgs/v1/search/?index=opp&page=0&mode=search&size=100&is_active=true&sort=-modifiedDate&q=ICE+OR+TSA+OR+USCG+OR+%22Secret+Service%22',
     'https://sam.gov/api/prod/sgs/v1/search/?index=opp&page=0&mode=search&size=100&is_active=true&sort=-modifiedDate&q=%22HOMELAND+SECURITY%22',
     'https://sam.gov/api/prod/sgs/v1/search/?index=opp&page=0&mode=search&size=100&is_active=true&sort=-modifiedDate&q=HHS+OR+CMS+OR+FDA+OR+CDC',
-    'https://sam.gov/api/prod/sgs/v1/search/?index=opp&page=0&mode=search&size=100&is_active=true&sort=-modifiedDate&q=NIH+OR+%22Indian+Health%22+OR+%22Social+Security%22'
+    'https://sam.gov/api/prod/sgs/v1/search/?index=opp&page=0&mode=search&size=100&is_active=true&sort=-modifiedDate&q=NIH+OR+%22Indian+Health%22+OR+%22Social+Security%22',
+    'https://sam.gov/api/prod/sgs/v1/search/?index=opp&page=0&mode=search&size=100&is_active=true&sort=-modifiedDate&q=%22Department+of+Energy%22+OR+NASA',
+    'https://sam.gov/api/prod/sgs/v1/search/?index=opp&page=0&mode=search&size=100&is_active=true&sort=-modifiedDate&q=IRS+OR+%22Internal+Revenue%22+OR+%22General+Services+Administration%22+OR+GSA',
+    'https://sam.gov/api/prod/sgs/v1/search/?index=opp&page=0&mode=search&size=100&is_active=true&sort=-modifiedDate&q=%22Securities+and+Exchange%22+OR+FDIC+OR+NCUA+OR+CFPB',
+    'https://sam.gov/api/prod/sgs/v1/search/?index=opp&page=0&mode=search&size=100&is_active=true&sort=-modifiedDate&q=GAO+OR+%22Government+Publishing%22+OR+%22Railroad+Retirement%22+OR+FMCS'
   ];
 
   const cutoff = new Date();
@@ -189,7 +234,21 @@ async function fetchSamGovApi(source: Source): Promise<Partial<Article>[]> {
         return (
           upper.includes('HOMELAND SECURITY') ||
           upper.includes('HEALTH AND HUMAN SERVICES') ||
-          upper.includes('SOCIAL SECURITY ADMINISTRATION')
+          upper.includes('SOCIAL SECURITY ADMINISTRATION') ||
+          upper.includes('ENERGY, DEPARTMENT OF') ||
+          upper.includes('DEPARTMENT OF ENERGY') ||
+          upper.includes('NATIONAL AERONAUTICS AND SPACE') ||
+          upper.includes('INTERNAL REVENUE SERVICE') ||
+          upper.includes('TREASURY, DEPARTMENT OF') ||
+          upper.includes('GENERAL SERVICES ADMINISTRATION') ||
+          upper.includes('SECURITIES AND EXCHANGE COMMISSION') ||
+          upper.includes('FEDERAL DEPOSIT INSURANCE') ||
+          upper.includes('NATIONAL CREDIT UNION') ||
+          upper.includes('CONSUMER FINANCIAL PROTECTION') ||
+          upper.includes('RAILROAD RETIREMENT BOARD') ||
+          upper.includes('GOVERNMENT ACCOUNTABILITY OFFICE') ||
+          upper.includes('GOVERNMENT PUBLISHING OFFICE') ||
+          upper.includes('FEDERAL MEDIATION AND CONCILIATION')
         );
       });
       if (!isTargetAgency) continue;

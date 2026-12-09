@@ -51,6 +51,14 @@ const RELEVANT_KEYWORDS = [
   'hhs', 'health and human services', 'cms', 'medicare', 'medicaid',
   'fda', 'food and drug', 'cdc', 'disease control', 'nih', 'national institutes of health',
   'ihs', 'indian health', 'ssa', 'social security', 'electronic health record', 'ehr', 'health it',
+  'doe', 'department of energy', 'national lab', 'nasa', 'space',
+  'united nations', 'world bank', 'international monetary fund', 'imf',
+  'irs', 'internal revenue', 'treasury', 'fhlb', 'federal home loan bank',
+  'gsa', 'general services administration', 'sec', 'securities and exchange',
+  'ncua', 'credit union', 'fdic', 'deposit insurance', 'fmcs', 'mediation and conciliation',
+  'pcaob', 'accounting oversight', 'msrb', 'municipal securities',
+  'cfpb', 'consumer financial protection', 'rrb', 'railroad retirement',
+  'gao', 'government accountability', 'gpo', 'government publishing',
   'oracle', 'cloud', 'fedramp', 'cyber', 'cybersecurity', 'artificial intelligence',
   'procurement', 'contract award', 'rfi', 'rfp'
 ];
@@ -240,8 +248,8 @@ async function runAnalysis() {
     return new Date(b.published_at).getTime() - new Date(a.published_at).getTime();
   });
 
-  // Limit processing to top 80 candidates per pipeline run to stay fast and prevent timeouts
-  const MAX_PER_RUN = 80;
+  // Limit processing to top 150 candidates per pipeline run to cover all 6 sales reps while staying fast
+  const MAX_PER_RUN = 150;
   const batchToProcess = candidatesToAnalyze.slice(0, MAX_PER_RUN);
   console.log(`Selected ${batchToProcess.length} relevant candidate articles to analyze with AI.`);
 

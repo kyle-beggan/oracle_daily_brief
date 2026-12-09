@@ -1817,6 +1817,490 @@ export const PRIME_CONTRACTS_BY_TERRITORY: Record<string, Record<string, PrimeCo
         end_date: "Feb 2028"
       }
     ]
+  },
+
+  // Vince Antonelli (5 Territories)
+  "U.S. Department of Energy (DOE)": {
+    "Leidos": [
+      {
+        contract_name: "DOE Enterprise IT & Cybersecurity Support Services (EITSS / OCIO)",
+        description:
+          "Provides enterprise IT infrastructure, hybrid cloud operations, and 24x7 cybersecurity engineering supporting DOE Headquarters and field offices nationwide.",
+        start_date: "Aug 2022",
+        end_date: "Aug 2027"
+      },
+      {
+        contract_name: "DOE Office of Science & Energy Grid Data Analytics Support",
+        description:
+          "Delivers scalable cloud data platforms, grid modernization modeling, and high-performance scientific computing support across DOE energy programs.",
+        start_date: "Jan 2023",
+        end_date: "Dec 2027"
+      }
+    ],
+    "General Dynamics Information Technology (GDIT)": [
+      {
+        contract_name: "DOE NNSA Enterprise Classified IT & Network Modernization",
+        description:
+          "Manages high-assurance classified networks, cloud enclave hosting, and zero-trust identity controls supporting National Nuclear Security Administration missions.",
+        start_date: "Oct 2021",
+        end_date: "Sep 2027"
+      }
+    ],
+    "Peraton": [
+      {
+        contract_name: "DOE Cyber Security & Joint Cybersecurity Coordination Center (JC3)",
+        description:
+          "Operates threat intelligence fusion, incident response automation, and continuous diagnostics monitoring across DOE headquarters, national labs, and power marketing administrations.",
+        start_date: "Jun 2022",
+        end_date: "Jun 2027"
+      }
+    ],
+    "Accenture Federal Services": [
+      {
+        contract_name: "DOE Enterprise Financial, Grants & Clean Energy Loan Program Systems",
+        description:
+          "Modernizes enterprise ERP, clean energy financing portals, and cloud data warehouses supporting DOE Loan Programs Office and Office of the CFO.",
+        start_date: "Mar 2022",
+        end_date: "Mar 2027"
+      }
+    ]
+  },
+
+  "National Aeronautics and Space Administration (NASA)": {
+    "Leidos": [
+      {
+        contract_name: "NASA AEGIS (Advanced Enterprise Global Information Technology Solutions)",
+        description:
+          "Serves as NASA's enterprise communications, network engineering, and cloud connectivity contract supporting all NASA centers, mission control facilities, and global ground stations.",
+        start_date: "May 2022",
+        end_date: "May 2031"
+      },
+      {
+        contract_name: "NASA End-User Services & Technologies (NEST)",
+        description:
+          "Manages enterprise digital workplace, zero-trust endpoint security, and cloud collaboration infrastructure for NASA's nationwide civil servant and contractor workforce.",
+        start_date: "Sep 2021",
+        end_date: "Sep 2029"
+      }
+    ],
+    "SAIC": [
+      {
+        contract_name: "NASA EAST2 (Enterprise Applications Service Technologies 2)",
+        description:
+          "Provides Agile application development, cloud migration, enterprise database administration, and ERP/SAP modernization across NASA's mission support and business systems.",
+        start_date: "Oct 2021",
+        end_date: "Sep 2028"
+      }
+    ],
+    "Peraton": [
+      {
+        contract_name: "NASA Space Exploration Network Services and Evolution (SENSE)",
+        description:
+          "Operates and modernizes ground network communications, mission telemetry data routing, and high-availability systems supporting Artemis and deep space missions.",
+        start_date: "Aug 2022",
+        end_date: "Aug 2027"
+      }
+    ],
+    "Booz Allen Hamilton": [
+      {
+        contract_name: "NASA Cyberservices (CyS) & Enterprise Security Operations Center (SOC)",
+        description:
+          "Delivers 24x7 cybersecurity operations, cloud security posture management, and zero-trust architecture engineering across NASA's science and flight networks.",
+        start_date: "Jan 2022",
+        end_date: "Dec 2027"
+      }
+    ]
+  },
+
+  "United Nations (UN)": {
+    "Accenture": [
+      {
+        contract_name: "UN Umoja Global ERP & Cloud Digital Transformation Support",
+        description:
+          "Supports global enterprise resource planning, financial analytics, and cloud modernization connecting UN Secretariat headquarters with peacekeeping and field missions worldwide.",
+        start_date: "Jan 2022",
+        end_date: "Dec 2026"
+      }
+    ],
+    "Deloitte": [
+      {
+        contract_name: "UN OICT Global Data Governance, AI Strategy & Cybersecurity Advisory",
+        description:
+          "Assists UN agencies with sovereign cloud reference architectures, humanitarian data interoperability, and enterprise cyber risk frameworks.",
+        start_date: "Jun 2022",
+        end_date: "Jun 2027"
+      }
+    ],
+    "IBM": [
+      {
+        contract_name: "UN Global Hybrid Cloud & Enterprise Systems Integration Vehicle",
+        description:
+          "Provides hybrid cloud hosting, enterprise middleware modernization, and AI-enabled multilingual analytics supporting UN Secretariat and specialized agencies.",
+        start_date: "Sep 2022",
+        end_date: "Sep 2027"
+      }
+    ]
+  },
+
+  "World Bank Group (World Bank)": {
+    "Accenture": [
+      {
+        contract_name: "World Bank ITS Global Cloud & Core Banking Systems Modernization",
+        description:
+          "Supports enterprise lending platforms, sovereign financial reporting modernization, and multi-cloud data engineering for World Bank Information and Technology Solutions.",
+        start_date: "Jul 2022",
+        end_date: "Jul 2027"
+      }
+    ],
+    "Deloitte": [
+      {
+        contract_name: "World Bank Enterprise Risk, Treasury & Data Analytics Modernization",
+        description:
+          "Delivers global financial risk data warehouses, climate finance tracking platforms, and AI-assisted economic research tooling across IBRD, IDA, and IFC.",
+        start_date: "Mar 2022",
+        end_date: "Mar 2027"
+      }
+    ],
+    "IBM": [
+      {
+        contract_name: "World Bank Hybrid Cloud Infrastructure & Security Operations Support",
+        description:
+          "Provides enterprise database engineering, high-availability disaster recovery, and zero-trust security operations for global country offices.",
+        start_date: "Nov 2021",
+        end_date: "Nov 2026"
+      }
+    ]
+  },
+
+  "International Monetary Fund (IMF)": {
+    "Deloitte": [
+      {
+        contract_name: "IMF Economic Data & AI Research Platform Modernization",
+        description:
+          "Modernizes macroeconomic surveillance databases, member-country reporting portals, and secure cloud analytics workbenches supporting IMF Article IV missions.",
+        start_date: "May 2022",
+        end_date: "May 2027"
+      }
+    ],
+    "Accenture": [
+      {
+        contract_name: "IMF Enterprise Cloud Migration & Core Financial Systems Support",
+        description:
+          "Supports hybrid cloud migration, enterprise ERP modernization, and zero-trust identity federation for the IMF Information Technology Department.",
+        start_date: "Sep 2022",
+        end_date: "Sep 2027"
+      }
+    ],
+    "Booz Allen Hamilton": [
+      {
+        contract_name: "IMF Cybersecurity Operations & Sovereign Data Protection Engineering",
+        description:
+          "Delivers threat intelligence, cloud security posture management, and data-layer encryption governance protecting confidential member-state fiscal records.",
+        start_date: "Jan 2023",
+        end_date: "Dec 2027"
+      }
+    ]
+  },
+
+  // Alina Clark (13 Territories)
+  "Internal Revenue Service (IRS)": {
+    "Booz Allen Hamilton": [
+      {
+        contract_name: "IRS Enterprise Development, Operations Services (EDOS) & Modernization",
+        description:
+          "Supports core tax processing modernization, cloud microservices engineering, and taxpayer digital experience initiatives under the IRS EDOS multi-billion-dollar BPA.",
+        start_date: "Apr 2023",
+        end_date: "Apr 2030"
+      }
+    ],
+    "Accenture Federal Services": [
+      {
+        contract_name: "IRS Enterprise Case Management (ECM) & Taxpayer Digital Modernization",
+        description:
+          "Consolidates dozens of legacy audit, collections, and taxpayer service systems into a unified cloud-hosted Enterprise Case Management platform.",
+        start_date: "Sep 2022",
+        end_date: "Sep 2027"
+      }
+    ],
+    "IBM": [
+      {
+        contract_name: "IRS Individual Master File (IMF) & Core Mainframe Modernization",
+        description:
+          "Provides mission-critical mainframe engineering, database modernization, and phased cloud migration supporting hundreds of millions of annual tax filings.",
+        start_date: "Oct 2021",
+        end_date: "Sep 2026"
+      }
+    ],
+    "General Dynamics Information Technology (GDIT)": [
+      {
+        contract_name: "IRS Enterprise Operations, Cloud Infrastructure & Cybersecurity Support",
+        description:
+          "Manages enterprise hosting, network modernization, and zero-trust data protection safeguarding Federal Tax Information (FTI) nationwide.",
+        start_date: "Jun 2022",
+        end_date: "Jun 2027"
+      }
+    ]
+  },
+
+  "Federal Home Loan Banks (FHLBanks)": {
+    "Deloitte": [
+      {
+        contract_name: "FHLBank Office of Finance Capital Markets & Cloud Risk Modernization",
+        description:
+          "Supports consolidated debt issuance systems, real-time liquidity risk analytics, and multi-cloud regulatory compliance engineering.",
+        start_date: "Jan 2023",
+        end_date: "Dec 2027"
+      }
+    ],
+    "Accenture": [
+      {
+        contract_name: "FHLBank Core Treasury & Financial Data Warehouse Engineering",
+        description:
+          "Modernizes enterprise accounting, collateral management databases, and automated investor reporting platforms for the Federal Home Loan Bank System.",
+        start_date: "Jul 2022",
+        end_date: "Jul 2027"
+      }
+    ]
+  },
+
+  "General Services Administration (GSA)": {
+    "Accenture Federal Services": [
+      {
+        contract_name: "GSA Integrated Award Environment (IAE) / SAM.gov Modernization",
+        description:
+          "Develops and sustains SAM.gov cloud microservices, federal entity registration databases, and acquisition reporting APIs serving the entire federal procurement ecosystem.",
+        start_date: "Aug 2022",
+        end_date: "Aug 2027"
+      }
+    ],
+    "General Dynamics Information Technology (GDIT)": [
+      {
+        contract_name: "GSA Enterprise Infrastructure, Cloud Hosting & Cybersecurity Support",
+        description:
+          "Operates GSA OCIO shared cloud platforms, zero-trust security operations, and enterprise database administration for FAS and PBS.",
+        start_date: "Jun 2022",
+        end_date: "Jun 2027"
+      }
+    ],
+    "ICF": [
+      {
+        contract_name: "GSA Digital Experience, TTS & Acquisition Data Analytics Modernization",
+        description:
+          "Provides Agile software delivery, AI search modernization, and enterprise data platform engineering across GSA's Federal Acquisition Service.",
+        start_date: "Oct 2022",
+        end_date: "Sep 2027"
+      }
+    ]
+  },
+
+  "U.S. Securities and Exchange Commission (SEC)": {
+    "Attain / Maximus": [
+      {
+        contract_name: "SEC ONE OIT Enterprise IT & EDGAR Modernization Delivery",
+        description:
+          "Delivers Agile software engineering, cloud database scaling, and market data analytics supporting EDGAR Next and SEC's Division of Economic and Risk Analysis.",
+        start_date: "Sep 2021",
+        end_date: "Sep 2028"
+      }
+    ],
+    "General Dynamics Information Technology (GDIT)": [
+      {
+        contract_name: "SEC Enterprise Cloud Infrastructure & Cybersecurity Operations (ONE OIT)",
+        description:
+          "Manages hybrid cloud hosting, 24x7 SOC defense, and zero-trust data protection for non-public market surveillance and enforcement repositories.",
+        start_date: "Oct 2021",
+        end_date: "Sep 2028"
+      }
+    ],
+    "Leidos": [
+      {
+        contract_name: "SEC Market Surveillance, Data Engineering & AI Analytics Support",
+        description:
+          "Engineers high-throughput cloud data pipelines processing billions of daily equity and options trading events for automated anomaly detection.",
+        start_date: "Mar 2022",
+        end_date: "Mar 2027"
+      }
+    ]
+  },
+
+  "National Credit Union Administration (NCUA)": {
+    "Deloitte": [
+      {
+        contract_name: "NCUA MERIT Examination Platform & Supervisory Data Modernization",
+        description:
+          "Enhances NCUA's cloud-based credit union examination platform, Call Report data ingestion, and automated financial risk analytics.",
+        start_date: "Aug 2022",
+        end_date: "Aug 2027"
+      }
+    ],
+    "General Dynamics Information Technology (GDIT)": [
+      {
+        contract_name: "NCUA Enterprise IT Operations, Cloud Hosting & Cyber Defense",
+        description:
+          "Provides enterprise infrastructure management, zero-trust security monitoring, and database administration across NCUA headquarters and regional offices.",
+        start_date: "Jun 2022",
+        end_date: "Jun 2027"
+      }
+    ]
+  },
+
+  "Federal Deposit Insurance Corporation (FDIC)": {
+    "Booz Allen Hamilton": [
+      {
+        contract_name: "FDIC Enterprise Cloud, Data Modernization & AI Risk Analytics",
+        description:
+          "Supports FDIC's Division of IT with cloud data platform engineering, automated bank surveillance analytics, and FDITECH modernization pilots.",
+        start_date: "Sep 2022",
+        end_date: "Sep 2027"
+      }
+    ],
+    "Peraton": [
+      {
+        contract_name: "FDIC Enterprise Infrastructure, Network & Cybersecurity Operations",
+        description:
+          "Manages mission-critical data center, hybrid cloud hosting, and 24x7 cybersecurity monitoring supporting bank supervision and resolution readiness.",
+        start_date: "Oct 2021",
+        end_date: "Sep 2027"
+      }
+    ],
+    "Deloitte": [
+      {
+        contract_name: "FDIC Bank Resolution Data & Financial Claims Systems Modernization",
+        description:
+          "Modernizes high-surge insured deposit reconciliation databases, claims processing portals, and enterprise financial reporting systems.",
+        start_date: "Apr 2022",
+        end_date: "Apr 2027"
+      }
+    ]
+  },
+
+  "Federal Mediation and Conciliation Service (FMCS)": {
+    "CGI Federal": [
+      {
+        contract_name: "FMCS Enterprise Case Management & Cloud IT Operations Support",
+        description:
+          "Supports cloud-hosted mediation case tracking, arbitrator roster databases, and FISMA cybersecurity operations for FMCS headquarters and field mediators.",
+        start_date: "Sep 2022",
+        end_date: "Sep 2027"
+      }
+    ]
+  },
+
+  "Public Company Accounting Oversight Board (PCAOB)": {
+    "Deloitte": [
+      {
+        contract_name: "PCAOB Audit Inspection Data Platform & Cloud Analytics Support",
+        description:
+          "Supports cloud data engineering, inspection workflow automation, and secure analytics repositories covering registered public accounting firms.",
+        start_date: "Jan 2023",
+        end_date: "Dec 2027"
+      }
+    ],
+    "Accenture": [
+      {
+        contract_name: "PCAOB Enterprise IT Modernization & Cybersecurity Architecture",
+        description:
+          "Provides cloud infrastructure modernization, zero-trust identity controls, and document analytics engineering for PCAOB's Office of Technology.",
+        start_date: "Jul 2022",
+        end_date: "Jul 2027"
+      }
+    ]
+  },
+
+  "Municipal Securities Rulemaking Board (MSRB)": {
+    "Accenture": [
+      {
+        contract_name: "MSRB EMMA Cloud Platform & Real-Time Market Data Modernization",
+        description:
+          "Modernizes the Electronic Municipal Market Access (EMMA) public transparency portal, streaming trade ingestion pipelines, and cloud search indexing.",
+        start_date: "May 2022",
+        end_date: "May 2027"
+      }
+    ]
+  },
+
+  "Consumer Financial Protection Bureau (CFPB)": {
+    "Booz Allen Hamilton": [
+      {
+        contract_name: "CFPB Enterprise Data Platform, HMDA Analytics & Cloud Engineering",
+        description:
+          "Engineers scalable cloud data pipelines and analytics workbenches supporting Home Mortgage Disclosure Act (HMDA) reporting and consumer complaint datasets.",
+        start_date: "Aug 2022",
+        end_date: "Aug 2027"
+      }
+    ],
+    "General Dynamics Information Technology (GDIT)": [
+      {
+        contract_name: "CFPB Enterprise IT Infrastructure & Cybersecurity Support",
+        description:
+          "Delivers cloud hosting governance, continuous security monitoring, and enterprise database administration for CFPB's Office of Technology and Innovation.",
+        start_date: "Nov 2021",
+        end_date: "Nov 2026"
+      }
+    ]
+  },
+
+  "U.S. Railroad Retirement Board (RRB)": {
+    "Accenture Federal Services": [
+      {
+        contract_name: "RRB Legacy Mainframe & Benefit Systems IT Modernization",
+        description:
+          "Leads multi-year modernization of RRB's legacy COBOL retirement and unemployment benefit calculation systems onto modern cloud database and microservices platforms.",
+        start_date: "Sep 2022",
+        end_date: "Sep 2027"
+      }
+    ],
+    "General Dynamics Information Technology (GDIT)": [
+      {
+        contract_name: "RRB Enterprise Infrastructure, Network & Cybersecurity Support",
+        description:
+          "Supports core data center operations, hybrid cloud migration, and FISMA cybersecurity controls across RRB's Chicago headquarters and field offices.",
+        start_date: "Jun 2022",
+        end_date: "Jun 2027"
+      }
+    ]
+  },
+
+  "U.S. Government Accountability Office (GAO)": {
+    "CGI Federal": [
+      {
+        contract_name: "GAO Enterprise Application Modernization & Financial Management Support",
+        description:
+          "Modernizes GAO's internal audit engagement tracking, financial management systems, and cloud-hosted research databases.",
+        start_date: "Oct 2021",
+        end_date: "Sep 2026"
+      }
+    ],
+    "General Dynamics Information Technology (GDIT)": [
+      {
+        contract_name: "GAO Enterprise IT Infrastructure, Cloud & Cybersecurity Operations",
+        description:
+          "Operates GAO's secure cloud infrastructure, zero-trust endpoint protection, and high-availability analytics environments supporting STAA and audit mission teams.",
+        start_date: "Jul 2022",
+        end_date: "Jul 2027"
+      }
+    ]
+  },
+
+  "U.S. Government Publishing Office (GPO)": {
+    "Leidos": [
+      {
+        contract_name: "GPO Enterprise IT Modernization, GovInfo Cloud & Security Support",
+        description:
+          "Supports cloud infrastructure engineering, GovInfo digital preservation scaling, and zero-trust cybersecurity operations for GPO's publishing and credentialing systems.",
+        start_date: "Sep 2022",
+        end_date: "Sep 2027"
+      }
+    ],
+    "General Dynamics Information Technology (GDIT)": [
+      {
+        contract_name: "GPO Secure Credential Production & Enterprise Database Support",
+        description:
+          "Provides high-availability database administration and secure IT operations supporting U.S. ePassport and federal smart-card production workflows.",
+        start_date: "Mar 2022",
+        end_date: "Mar 2027"
+      }
+    ]
   }
 };
 
@@ -1888,7 +2372,19 @@ const TERRITORY_SUBAGENCY_HINTS: Record<string, string[]> = {
   "National Institutes of Health (NIH)": ["National Institutes of Health"],
   "Indian Health Service (IHS)": ["Indian Health Service"],
   "U.S. Department of Health and Human Services (HHS)": ["Office of the Secretary", "Office of Assistant Secretary", "Health and Human Services", "Administration for Children", "Administration for Strategic Preparedness"],
-  "Social Security Administration (SSA)": ["Social Security Administration"]
+  "Social Security Administration (SSA)": ["Social Security Administration"],
+  "U.S. Department of Energy (DOE)": ["Department of Energy", "National Nuclear Security", "Office of Science"],
+  "National Aeronautics and Space Administration (NASA)": ["National Aeronautics and Space Administration"],
+  "Internal Revenue Service (IRS)": ["Internal Revenue Service"],
+  "General Services Administration (GSA)": ["General Services Administration", "Federal Acquisition Service", "Public Buildings Service"],
+  "U.S. Securities and Exchange Commission (SEC)": ["Securities and Exchange Commission"],
+  "National Credit Union Administration (NCUA)": ["National Credit Union Administration"],
+  "Federal Deposit Insurance Corporation (FDIC)": ["Federal Deposit Insurance Corporation"],
+  "Federal Mediation and Conciliation Service (FMCS)": ["Federal Mediation and Conciliation Service"],
+  "Consumer Financial Protection Bureau (CFPB)": ["Consumer Financial Protection Bureau"],
+  "U.S. Railroad Retirement Board (RRB)": ["Railroad Retirement Board"],
+  "U.S. Government Accountability Office (GAO)": ["Government Accountability Office"],
+  "U.S. Government Publishing Office (GPO)": ["Government Publishing Office"]
 };
 
 function formatAwardMonthYear(dateStr?: string | null): string {
@@ -1920,7 +2416,14 @@ export async function fetchUpdatedPrimeContractsMap(): Promise<
   const toptierAgencies = [
     { name: "Department of Homeland Security", short: "DHS" },
     { name: "Department of Health and Human Services", short: "HHS" },
-    { name: "Social Security Administration", short: "SSA" }
+    { name: "Social Security Administration", short: "SSA" },
+    { name: "Department of Energy", short: "DOE" },
+    { name: "National Aeronautics and Space Administration", short: "NASA" },
+    { name: "Department of the Treasury", short: "Treasury/IRS" },
+    { name: "General Services Administration", short: "GSA" },
+    { name: "Securities and Exchange Commission", short: "SEC" },
+    { name: "Federal Deposit Insurance Corporation", short: "FDIC" },
+    { name: "Government Accountability Office", short: "GAO" }
   ];
 
   for (const agency of toptierAgencies) {

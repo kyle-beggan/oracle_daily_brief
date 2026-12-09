@@ -380,7 +380,7 @@ export default function Home() {
         .from('oracle_daily_briefs')
         .select('*')
         .order('date', { ascending: false })
-        .limit(40);
+        .limit(60);
 
       if (briefsError) {
         console.error("Could not load briefs data", briefsError);
@@ -1000,12 +1000,12 @@ export default function Home() {
             }}
             className="tour-user-tabs w-full mb-12"
           >
-            <TabsList className="flex w-full h-auto group-data-horizontal/tabs:h-auto bg-zinc-900/60 border border-zinc-700/50 p-2 rounded-3xl gap-2 shadow-lg backdrop-blur-sm">
+            <TabsList className="grid grid-cols-2 sm:grid-cols-3 lg:flex w-full h-auto group-data-horizontal/tabs:h-auto bg-zinc-900/60 border border-zinc-700/50 p-2 rounded-3xl gap-2 shadow-lg backdrop-blur-sm">
               {users.map(u => (
                 <TabsTrigger
                   key={u.id}
                   value={u.id}
-                  className={`flex-1 py-[7.5px] border-0 bg-transparent shadow-none text-zinc-400 text-lg [&:not([data-active])]:hover:bg-zinc-800/80 [&:not([data-active])]:hover:text-sky-400 rounded-2xl data-active:bg-sky-500 data-active:shadow-sm ${isLightMode ? 'data-active:text-white' : 'data-active:text-zinc-950'} font-bold transition-all`}
+                  className={`flex-1 py-[7.5px] px-2 border-0 bg-transparent shadow-none text-zinc-400 text-sm sm:text-base lg:text-lg [&:not([data-active])]:hover:bg-zinc-800/80 [&:not([data-active])]:hover:text-sky-400 rounded-2xl data-active:bg-sky-500 data-active:shadow-sm ${isLightMode ? 'data-active:text-white' : 'data-active:text-zinc-950'} font-bold transition-all whitespace-nowrap`}
                 >
                   {u.name}
                 </TabsTrigger>

@@ -797,6 +797,439 @@ export const FALLBACK_SALES_PLAYS_BY_TERRITORY: Record<string, SalesPlayItem[]> 
       target_contact_role: "Deputy CIO (Infrastructure)",
       target_contact_sales_nav_url: makeSalesNavUrl("Wayne Lemon", "Social Security Administration")
     }
+  ],
+
+  // Vince Antonelli (5 Territories)
+  "U.S. Department of Energy (DOE)": [
+    {
+      title: "AI Supercomputing & National Lab Scientific Data Fabric",
+      source_type: "Current Event",
+      problem_or_focus_area:
+        "DOE and its 17 National Laboratories are scaling exascale AI research for nuclear energy, grid resilience, and materials discovery, requiring ultra-low-latency GPU clusters and zero-egress cloud collaboration.",
+      oracle_solution:
+        "OCI Supercluster Bare Metal GPU Clusters & Oracle Autonomous Data Warehouse",
+      value_proposition:
+        "OCI's non-oversubscribed RDMA cluster networking and bare-metal NVIDIA GPUs complement on-premises national lab supercomputers for burst AI training without steep hyperscaler data egress penalties.",
+      target_contact_name: "Dawn Zimmer",
+      target_contact_role: "CIO",
+      target_contact_sales_nav_url: makeSalesNavUrl("Dawn Zimmer", "Department of Energy")
+    },
+    {
+      title: "Zero-Trust Cyber Resilience for Energy Grid & Classified Enclaves",
+      source_type: "Technology Roadmap",
+      problem_or_focus_area:
+        "Protecting DOE enterprise IT, Power Marketing Administrations, and NNSA mission databases from nation-state cyber threats requires strict data-layer isolation and automated continuous compliance.",
+      oracle_solution:
+        "OCI National Security Regions, Oracle Database Vault & Oracle Data Safe",
+      value_proposition:
+        "Enforces mandatory Separation of Duties inside the database kernel and provides full commercial-to-classified architectural parity across FedRAMP High, IL5, and air-gapped national security enclaves.",
+      target_contact_name: "Dawn Zimmer",
+      target_contact_role: "CIO",
+      target_contact_sales_nav_url: makeSalesNavUrl("Dawn Zimmer", "Department of Energy")
+    }
+  ],
+
+  "National Aeronautics and Space Administration (NASA)": [
+    {
+      title: "Artemis & Earth Science Petabyte Telemetry Analytics in Multi-Cloud",
+      source_type: "Current Event",
+      problem_or_focus_area:
+        "NASA's science and human spaceflight missions generate petabytes of satellite Earth-observation and Artemis telemetry data, incurring massive cloud data egress fees when researchers and international partners access datasets.",
+      oracle_solution:
+        "OCI Object Storage, Autonomous Data Warehouse & OCI Bare Metal HPC",
+      value_proposition:
+        "OCI's zero-to-minimal egress pricing and high-throughput RDMA bare-metal clusters let NASA centers scale Earth science AI models and flight simulations while dramatically reducing annual cloud transfer bills.",
+      target_contact_name: "Sean Gallagher",
+      target_contact_role: "CIO",
+      target_contact_sales_nav_url: makeSalesNavUrl("Sean Gallagher", "NASA")
+    },
+    {
+      title: "Enterprise Mission Support & AI Engineering Knowledge Search",
+      source_type: "Technology Roadmap",
+      problem_or_focus_area:
+        "NASA OCIO is consolidating center-specific IT portfolios and unlocking decades of unstructured mission engineering anomalies, safety lessons-learned, and procurement records with secure AI.",
+      oracle_solution:
+        "Oracle Database 26ai AI Vector Search & OCI Generative AI (FedRAMP High)",
+      value_proposition:
+        "Allows NASA engineers to run semantic RAG search across historical flight telemetry and technical specs directly inside a converged database with strict ITAR/EAR access governance.",
+      target_contact_name: "Sean Gallagher",
+      target_contact_role: "CIO",
+      target_contact_sales_nav_url: makeSalesNavUrl("Sean Gallagher", "NASA")
+    }
+  ],
+
+  "United Nations (UN)": [
+    {
+      title: "Sovereign Multi-Region Cloud for Global Peacekeeping & Humanitarian Ops",
+      source_type: "Current Event",
+      problem_or_focus_area:
+        "The UN Office of Information and Communications Technology (OICT) operates across 190+ countries and faces strict data sovereignty, diplomatic immunity, and field-connectivity challenges across Umoja ERP and humanitarian logistics.",
+      oracle_solution:
+        "Oracle Sovereign Cloud, OCI Dedicated Region & OCI Roving Edge",
+      value_proposition:
+        "Gives the UN complete operational and data residency sovereignty across EU and global regions while deploying ruggedized edge compute for disconnected peacekeeping and disaster relief missions.",
+      target_contact_name: "Bernardo Mariano Jr.",
+      target_contact_role: "Assistant Secretary-General & CITO",
+      target_contact_sales_nav_url: makeSalesNavUrl("Bernardo Mariano", "United Nations")
+    },
+    {
+      title: "Multilingual AI Policy Search & Cross-Agency Data Hub",
+      source_type: "Technology Roadmap",
+      problem_or_focus_area:
+        "Harmonizing humanitarian aid tracking, climate data, and multilingual UN resolutions across dozens of specialized agencies requires open-standard AI search without vendor lock-in.",
+      oracle_solution:
+        "Oracle Database 26ai AI Vector Search & Oracle Analytics Cloud",
+      value_proposition:
+        "Enables instant multilingual semantic retrieval across UN policy archives and real-time donor funding analytics within one converged, cost-predictable cloud platform.",
+      target_contact_name: "Bernardo Mariano Jr.",
+      target_contact_role: "Assistant Secretary-General & CITO",
+      target_contact_sales_nav_url: makeSalesNavUrl("Bernardo Mariano", "United Nations")
+    }
+  ],
+
+  "World Bank Group (World Bank)": [
+    {
+      title: "Global Development Knowledge Bank & Sovereign AI Analytics",
+      source_type: "Current Event",
+      problem_or_focus_area:
+        "The World Bank's Evolution Roadmap emphasizes faster lending cycles, climate finance tracking, and making decades of global economic research instantly searchable by country teams and borrowing governments.",
+      oracle_solution:
+        "Oracle Database 26ai AI Vector Search & Oracle Autonomous Data Warehouse",
+      value_proposition:
+        "Unifies structured sovereign lending portfolios with unstructured country economic reports in a single AI-ready database, accelerating project appraisal and portfolio risk insights.",
+      target_contact_name: "Amy Doherty",
+      target_contact_role: "VP & CIO, Information and Technology Solutions",
+      target_contact_sales_nav_url: makeSalesNavUrl("Amy Doherty", "World Bank")
+    },
+    {
+      title: "Multi-Cloud Financial Core & Global Data Center Modernization",
+      source_type: "Technology Roadmap",
+      problem_or_focus_area:
+        "Running high-availability treasury, loan disbursement, and global financial accounting systems across multi-cloud environments demands deterministic database performance and low-latency interconnect.",
+      oracle_solution:
+        "Oracle Exadata Cloud Infrastructure & Oracle Interconnect for Azure / AWS",
+      value_proposition:
+        "Delivers mission-critical Exadata performance and automated disaster recovery with private zero-egress cloud interconnects into the World Bank's existing Azure and AWS ecosystems.",
+      target_contact_name: "Amy Doherty",
+      target_contact_role: "VP & CIO, Information and Technology Solutions",
+      target_contact_sales_nav_url: makeSalesNavUrl("Amy Doherty", "World Bank")
+    }
+  ],
+
+  "International Monetary Fund (IMF)": [
+    {
+      title: "Macroeconomic Forecasting & Cross-Border Financial Risk AI Platform",
+      source_type: "Current Event",
+      problem_or_focus_area:
+        "IMF economists analyze massive real-time sovereign debt, inflation, and global banking datasets for Article IV consultations and World Economic Outlook modeling, requiring secure enterprise AI over sensitive member-country data.",
+      oracle_solution:
+        "Oracle Autonomous Data Warehouse, Oracle 26ai AI Vector Search & OCI Generative AI",
+      value_proposition:
+        "Lets IMF economists combine quantitative time-series data with semantic search over confidential country memos inside a strictly isolated sovereign cloud enclave.",
+      target_contact_name: "Shirin Hamid",
+      target_contact_role: "CIO & Director, Information Technology Department",
+      target_contact_sales_nav_url: makeSalesNavUrl("Shirin Hamid", "International Monetary Fund")
+    },
+    {
+      title: "Zero-Trust Protection for Confidential Sovereign Financial Data",
+      source_type: "Technology Roadmap",
+      problem_or_focus_area:
+        "Safeguarding non-public central bank and member-state fiscal telemetry demands ironclad encryption, privileged-access isolation, and global cloud resilience.",
+      oracle_solution:
+        "Oracle Database Vault, Oracle Data Safe & OCI Maximum Security Zones",
+      value_proposition:
+        "Prevents unauthorized privileged access at the database layer while delivering automated security posture monitoring and high-availability global failover.",
+      target_contact_name: "Shirin Hamid",
+      target_contact_role: "CIO & Director, Information Technology Department",
+      target_contact_sales_nav_url: makeSalesNavUrl("Shirin Hamid", "International Monetary Fund")
+    }
+  ],
+
+  // Alina Clark (13 Territories)
+  "Internal Revenue Service (IRS)": [
+    {
+      title: "Individual Master File (IMF) Mainframe Modernization & Filing Surge Scaling",
+      source_type: "Current Event",
+      problem_or_focus_area:
+        "IRS is accelerating modernization of its 60-year-old Individual and Business Master Files while handling extreme tax-season transaction spikes across hundreds of millions of taxpayer filings.",
+      oracle_solution:
+        "Oracle Exadata Cloud Infrastructure, Autonomous Database & Oracle GoldenGate",
+      value_proposition:
+        "Enables zero-downtime real-time replication off legacy mainframes into auto-scaling FedRAMP High Exadata clusters that handle April filing peaks effortlessly without year-round over-provisioning.",
+      target_contact_name: "Kaschit Pandya",
+      target_contact_role: "CIO",
+      target_contact_sales_nav_url: makeSalesNavUrl("Kaschit Pandya", "Internal Revenue Service")
+    },
+    {
+      title: "Tax Fraud Ring & Complex Pass-Through Graph Analytics",
+      source_type: "Technology Roadmap",
+      problem_or_focus_area:
+        "Uncovering layered partnership tax shelters, identity-theft refund rings, and digital asset evasion requires high-speed multi-hop graph analysis over billions of tax filings.",
+      oracle_solution:
+        "Oracle Database 26ai SQL Property Graph & AI Vector Search",
+      value_proposition:
+        "Runs graph link analysis and AI anomaly scoring directly on governed taxpayer databases without moving sensitive FTI (Federal Tax Information) to external analytics silos.",
+      target_contact_name: "Kaschit Pandya",
+      target_contact_role: "CIO",
+      target_contact_sales_nav_url: makeSalesNavUrl("Kaschit Pandya", "Internal Revenue Service")
+    }
+  ],
+
+  "Federal Home Loan Banks (FHLBanks)": [
+    {
+      title: "Consolidated Debt Issuance & Real-Time Liquidity Analytics",
+      source_type: "Current Event",
+      problem_or_focus_area:
+        "The FHLBank Office of Finance issues hundreds of billions in consolidated obligations for the 11 Federal Home Loan Banks, requiring ultra-low-latency market risk, collateral, and treasury analytics.",
+      oracle_solution:
+        "Oracle Exadata Cloud Infrastructure & Oracle Autonomous Data Warehouse",
+      value_proposition:
+        "Delivers microsecond transactional reliability and real-time liquidity stress-testing across multi-bank funding operations with predictable cloud economics.",
+      target_contact_name: "Madhu Chalamani",
+      target_contact_role: "CIO, Office of Finance",
+      target_contact_sales_nav_url: makeSalesNavUrl("Madhu Chalamani", "Federal Home Loan Banks")
+    },
+    {
+      title: "Multi-Cloud Treasury Resilience & Automated Regulatory Reporting",
+      source_type: "Technology Roadmap",
+      problem_or_focus_area:
+        "Coordinating financial reporting, FHFA compliance, and active-active business continuity across distributed banking operations demands zero-data-loss database replication.",
+      oracle_solution:
+        "Oracle Active Data Guard & OCI Financial Services Cloud",
+      value_proposition:
+        "Guarantees zero-data-loss failover across geographically separated cloud regions while supporting live read-only regulatory reporting on standby replicas.",
+      target_contact_name: "Aparna Ramesh",
+      target_contact_role: "CEO, Office of Finance",
+      target_contact_sales_nav_url: makeSalesNavUrl("Aparna Ramesh", "Federal Home Loan Banks")
+    }
+  ],
+
+  "General Services Administration (GSA)": [
+    {
+      title: "SAM.gov, Login.gov & Shared Services Multi-Cloud Database Consolidation",
+      source_type: "Current Event",
+      problem_or_focus_area:
+        "GSA operates government-wide shared platforms (SAM.gov, Login.gov, Federal Acquisition Service, and Public Buildings Service) facing pressure to cut cloud spend and modernize acquisition data workflows.",
+      oracle_solution:
+        "Oracle Autonomous Database & OCI Government Cloud (FedRAMP High)",
+      value_proposition:
+        "Consolidates disparate acquisition, leasing, and identity databases onto self-patching Autonomous Databases with predictable pricing and zero cross-cloud egress fees.",
+      target_contact_name: "David Shive",
+      target_contact_role: "CIO",
+      target_contact_sales_nav_url: makeSalesNavUrl("David Shive", "General Services Administration")
+    },
+    {
+      title: "AI-Powered Federal Acquisition & Contract Pricing Intelligence",
+      source_type: "Technology Roadmap",
+      problem_or_focus_area:
+        "GSA's Federal Acquisition Service (FAS) is adopting AI to streamline MAS schedule contract reviews, detect pricing anomalies, and improve federal buyer search across millions of catalog items.",
+      oracle_solution:
+        "Oracle Database 26ai AI Vector Search & OCI Generative AI Agents",
+      value_proposition:
+        "Combines structured CLIN pricing tables with semantic vector search over solicitation documents in a single SQL query, accelerating acquisition reviews and government-wide savings.",
+      target_contact_name: "David Shive",
+      target_contact_role: "CIO",
+      target_contact_sales_nav_url: makeSalesNavUrl("David Shive", "General Services Administration")
+    }
+  ],
+
+  "U.S. Securities and Exchange Commission (SEC)": [
+    {
+      title: "EDGAR Next Modernization & High-Frequency Market Surveillance Analytics",
+      source_type: "Current Event",
+      problem_or_focus_area:
+        "SEC ingests billions of daily equity/options market events and EDGAR corporate filings, needing scalable real-time analytics to detect market manipulation, insider trading, and disclosure anomalies.",
+      oracle_solution:
+        "Oracle Database 26ai (Vector + Property Graph + JSON) on OCI Exadata",
+      value_proposition:
+        "Unifies XBRL/JSON corporate disclosures with entity-relationship graphs and semantic search inside Exadata, letting examiners spot anomalous trading patterns in seconds.",
+      target_contact_name: "Jed Hickman",
+      target_contact_role: "Acting CIO",
+      target_contact_sales_nav_url: makeSalesNavUrl("Jed Hickman", "Securities and Exchange Commission")
+    },
+    {
+      title: "Zero-Trust Protection for Non-Public Enforcement & Market Data",
+      source_type: "Technology Roadmap",
+      problem_or_focus_area:
+        "Protecting market-moving EDGAR pre-filings and enforcement investigation records requires stringent privileged-access controls and immutable audit logging.",
+      oracle_solution:
+        "Oracle Database Vault, Data Safe & OCI Maximum Security Zones",
+      value_proposition:
+        "Enforces cryptographic isolation and continuous compliance monitoring across all SEC financial data tiers with full FedRAMP High accreditation.",
+      target_contact_name: "Jed Hickman",
+      target_contact_role: "Acting CIO",
+      target_contact_sales_nav_url: makeSalesNavUrl("Jed Hickman", "Securities and Exchange Commission")
+    }
+  ],
+
+  "National Credit Union Administration (NCUA)": [
+    {
+      title: "MERIT Examination Modernization & Credit Union Risk AI Analytics",
+      source_type: "Current Event",
+      problem_or_focus_area:
+        "NCUA examiners evaluate the safety and soundness of over 4,500 federally insured credit unions, needing faster risk-modeling over quarterly Call Reports and supervisory exam files.",
+      oracle_solution:
+        "Oracle Autonomous Data Warehouse & Oracle Database 26ai AI Vector Search",
+      value_proposition:
+        "Automates early-warning liquidity and credit-risk scoring across nationwide Call Reports while letting examiners semantically search historical exam findings in seconds.",
+      target_contact_name: "Amber Gravius",
+      target_contact_role: "Acting CIO & Director, Office of Business Innovation",
+      target_contact_sales_nav_url: makeSalesNavUrl("Amber Gravius", "National Credit Union Administration")
+    },
+    {
+      title: "Zero-Trust Cloud Infrastructure & Cyber Resilience",
+      source_type: "Technology Roadmap",
+      problem_or_focus_area:
+        "Modernizing NCUA's supervisory systems while hardening sensitive financial institution examination records against cyber threats.",
+      oracle_solution:
+        "OCI Government Cloud & Oracle Data Safe",
+      value_proposition:
+        "Reduces IT operational overhead via self-patching autonomous cloud databases with built-in FISMA compliance auditing and transparent pricing.",
+      target_contact_name: "Amber Gravius",
+      target_contact_role: "Acting CIO & Director, Office of Business Innovation",
+      target_contact_sales_nav_url: makeSalesNavUrl("Amber Gravius", "National Credit Union Administration")
+    }
+  ],
+
+  "Federal Deposit Insurance Corporation (FDIC)": [
+    {
+      title: "Bank Failure Resolution Surge Readiness & Real-Time Risk Surveillance",
+      source_type: "Current Event",
+      problem_or_focus_area:
+        "FDIC must continuously monitor systemic liquidity risk across thousands of insured banks and rapidly ingest massive deposit ledgers during weekend bank resolutions.",
+      oracle_solution:
+        "Oracle Autonomous Database on Exadata Cloud Infrastructure (OCI FedRAMP High)",
+      value_proposition:
+        "Auto-scales compute instantaneously during emergency bank resolution weekends to reconcile millions of insured depositor accounts accurately, then scales back down to control costs.",
+      target_contact_name: "Zachary N. Brown",
+      target_contact_role: "CIO & Director, Division of IT",
+      target_contact_sales_nav_url: makeSalesNavUrl("Zachary Brown", "FDIC")
+    },
+    {
+      title: "FDITECH Supervisory Data & AI Document Triage Modernization",
+      source_type: "Technology Roadmap",
+      problem_or_focus_area:
+        "Modernizing bank examination reporting, Call Report ingestion, and unstructured supervisory document analysis across FDIC's Division of IT.",
+      oracle_solution:
+        "Oracle Database 26ai JSON Relational Duality & AI Vector Search",
+      value_proposition:
+        "Simplifies financial reporting APIs while enabling secure RAG-powered search over supervisory letters and bank risk profiles inside one governed database.",
+      target_contact_name: "Zachary N. Brown",
+      target_contact_role: "CIO & Director, Division of IT",
+      target_contact_sales_nav_url: makeSalesNavUrl("Zachary Brown", "FDIC")
+    }
+  ],
+
+  "Federal Mediation and Conciliation Service (FMCS)": [
+    {
+      title: "Cloud Case Management & Dispute Resolution Knowledge AI",
+      source_type: "Technology Roadmap",
+      problem_or_focus_area:
+        "FMCS mediators handle thousands of collective bargaining and labor-management disputes nationwide, needing streamlined digital case intake, arbitration scheduling, and confidential precedent search.",
+      oracle_solution:
+        "Oracle APEX on Autonomous Database & Oracle 26ai AI Vector Search",
+      value_proposition:
+        "Delivers rapid low-code case management modernization on FedRAMP High Autonomous Database with minimal IT staffing overhead and strong confidentiality controls.",
+      target_contact_name: "Anna M. Davis",
+      target_contact_role: "Performing the Duties of the Director & General Counsel",
+      target_contact_sales_nav_url: makeSalesNavUrl("Anna Davis", "Federal Mediation and Conciliation Service")
+    }
+  ],
+
+  "Public Company Accounting Oversight Board (PCAOB)": [
+    {
+      title: "AI-Assisted Public Company Audit Inspection & Risk Analytics",
+      source_type: "Current Event",
+      problem_or_focus_area:
+        "PCAOB inspects audits of thousands of public companies and broker-dealers, needing advanced AI and analytics to flag high-risk audit deficiencies across dense financial statements and workpapers.",
+      oracle_solution:
+        "Oracle Database 26ai AI Vector Search & Oracle Autonomous Data Warehouse",
+      value_proposition:
+        "Enables inspectors to run semantic retrieval over unstructured audit workpapers alongside quantitative financial risk indicators inside a single hardened cloud enclave.",
+      target_contact_name: "Randy L. Thornton",
+      target_contact_role: "Chief Operating Officer (Overseeing Office of Technology)",
+      target_contact_sales_nav_url: makeSalesNavUrl("Randy Thornton", "PCAOB")
+    }
+  ],
+
+  "Municipal Securities Rulemaking Board (MSRB)": [
+    {
+      title: "EMMA Market Transparency Platform & Real-Time Trade Data Scaling",
+      source_type: "Current Event",
+      problem_or_focus_area:
+        "MSRB's Electronic Municipal Market Access (EMMA) platform serves as the official public repository for $4 trillion in municipal bonds, requiring high-throughput real-time trade ingestion and AI-enabled disclosure search.",
+      oracle_solution:
+        "Oracle Autonomous Database, Oracle 26ai AI Vector Search & OCI Streaming",
+      value_proposition:
+        "Ingests live municipal bond trades and official PDF/JSON disclosures with sub-second search and elastic cloud scaling at significantly lower operating cost.",
+      target_contact_name: "John Toye",
+      target_contact_role: "CIO",
+      target_contact_sales_nav_url: makeSalesNavUrl("John Toye", "Municipal Securities Rulemaking Board")
+    }
+  ],
+
+  "Consumer Financial Protection Bureau (CFPB)": [
+    {
+      title: "Consumer Complaint Analytics & Financial Market Data Governance",
+      source_type: "Current Event",
+      problem_or_focus_area:
+        "CFPB manages millions of consumer financial complaints, HMDA mortgage datasets, and supervisory records, needing streamlined cloud cost efficiency and automated AI trend clustering.",
+      oracle_solution:
+        "Oracle Autonomous Data Warehouse & Oracle 26ai AI Vector Search",
+      value_proposition:
+        "Automates clustering and semantic trend detection across unstructured complaint narratives while consolidating fragmented cloud analytics tooling to reduce IT spend.",
+      target_contact_name: "Chris Chilbert",
+      target_contact_role: "CIO",
+      target_contact_sales_nav_url: makeSalesNavUrl("Chris Chilbert", "Consumer Financial Protection Bureau")
+    }
+  ],
+
+  "U.S. Railroad Retirement Board (RRB)": [
+    {
+      title: "Legacy Mainframe Benefit Modernization & Zero-Downtime Cloud Migration",
+      source_type: "Current Event",
+      problem_or_focus_area:
+        "RRB is executing a multi-year IT modernization effort to transition legacy COBOL/mainframe railroad retirement, survivor, and unemployment benefit systems onto modern cloud architectures.",
+      oracle_solution:
+        "Oracle Autonomous Database, Oracle GoldenGate & Oracle APEX on OCI",
+      value_proposition:
+        "Enables phased, zero-downtime replication off legacy mainframes while accelerating citizen self-service and claims examiner portal delivery on FedRAMP High cloud infrastructure.",
+      target_contact_name: "Bob De Luca",
+      target_contact_role: "CIO (Bureau of Information Services)",
+      target_contact_sales_nav_url: makeSalesNavUrl("Bob De Luca", "Railroad Retirement Board")
+    }
+  ],
+
+  "U.S. Government Accountability Office (GAO)": [
+    {
+      title: "AI-Powered Federal Audit Evidence Analysis & Cross-Agency Data Hub",
+      source_type: "Current Event",
+      problem_or_focus_area:
+        "GAO auditors ingest massive financial, acquisition, and programmatic datasets across every federal agency to identify waste, fraud, and improper payments for Congress.",
+      oracle_solution:
+        "Oracle Database 26ai AI Vector Search, Property Graph & Autonomous Data Warehouse",
+      value_proposition:
+        "Allows GAO's Science, Technology Assessment, and Analytics (STAA) and audit teams to correlate structured agency spending with unstructured testimony and audit reports in one secure cloud platform.",
+      target_contact_name: "Beth Killoran",
+      target_contact_role: "CIO",
+      target_contact_sales_nav_url: makeSalesNavUrl("Beth Killoran", "Government Accountability Office")
+    }
+  ],
+
+  "U.S. Government Publishing Office (GPO)": [
+    {
+      title: "GovInfo Digital Preservation & Next-Gen Secure Credential Systems",
+      source_type: "Current Event",
+      problem_or_focus_area:
+        "GPO operates GovInfo (preserving millions of official federal legislative, executive, and judicial publications) alongside secure credential production (U.S. ePassports and Smart Cards), requiring ultra-reliable cloud databases and AI search.",
+      oracle_solution:
+        "Oracle Database 26ai AI Vector Search & OCI Government Cloud",
+      value_proposition:
+        "Upgrades GovInfo with semantic natural-language search across millions of federal documents while providing hardware-isolated, high-availability infrastructure for mission-critical publishing and credential workflows.",
+      target_contact_name: "Dr. Sam Musa",
+      target_contact_role: "CIO & Director of Administrative Services",
+      target_contact_sales_nav_url: makeSalesNavUrl("Sam Musa", "Government Publishing Office")
+    }
   ]
 };
 

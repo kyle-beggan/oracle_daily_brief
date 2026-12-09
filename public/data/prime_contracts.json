@@ -1696,5 +1696,547 @@
         "end_date": "Mar 2027"
       }
     ]
+  },
+  "U.S. Department of Energy (DOE)": {
+    "Leidos": [
+      {
+        "contract_name": "DOE Enterprise IT & Cybersecurity Support Services (EITSS / OCIO)",
+        "description": "Provides enterprise IT infrastructure, hybrid cloud operations, and 24x7 cybersecurity engineering supporting DOE Headquarters and field offices nationwide.",
+        "start_date": "Aug 2022",
+        "end_date": "Aug 2027"
+      },
+      {
+        "contract_name": "DOE Office of Science & Energy Grid Data Analytics Support",
+        "description": "Delivers scalable cloud data platforms, grid modernization modeling, and high-performance scientific computing support across DOE energy programs.",
+        "start_date": "Jan 2023",
+        "end_date": "Dec 2027"
+      },
+      {
+        "contract_name": "Leidos — DOE Award 89243318CFE000003",
+        "description": "Research support services (rss). Awarded by Department of Energy under federal contract vehicle 89243318CFE000003 supporting agency operational and technology requirements.",
+        "start_date": "Dec 2018",
+        "end_date": "Dec 2028"
+      }
+    ],
+    "General Dynamics Information Technology (GDIT)": [
+      {
+        "contract_name": "DOE NNSA Enterprise Classified IT & Network Modernization",
+        "description": "Manages high-assurance classified networks, cloud enclave hosting, and zero-trust identity controls supporting National Nuclear Security Administration missions.",
+        "start_date": "Oct 2021",
+        "end_date": "Sep 2027"
+      }
+    ],
+    "Peraton": [
+      {
+        "contract_name": "DOE Cyber Security & Joint Cybersecurity Coordination Center (JC3)",
+        "description": "Operates threat intelligence fusion, incident response automation, and continuous diagnostics monitoring across DOE headquarters, national labs, and power marketing administrations.",
+        "start_date": "Jun 2022",
+        "end_date": "Jun 2027"
+      }
+    ],
+    "Accenture Federal Services": [
+      {
+        "contract_name": "DOE Enterprise Financial, Grants & Clean Energy Loan Program Systems",
+        "description": "Modernizes enterprise ERP, clean energy financing portals, and cloud data warehouses supporting DOE Loan Programs Office and Office of the CFO.",
+        "start_date": "Mar 2022",
+        "end_date": "Mar 2027"
+      },
+      {
+        "contract_name": "Accenture Federal Services — DOE Award 89303020FIM000046",
+        "description": "Bpa task order issued under master bpa 89303019aim000005 for it odc purchases support services and material delivery and transport for the u.s. department of energy (doe) office of chief information. Awarded by Department of Energy under federal contract vehicle 89303020FIM000046 supporting agency operational and technology requirements.",
+        "start_date": "May 2020",
+        "end_date": "Apr 2024"
+      },
+      {
+        "contract_name": "Accenture Federal Services — DOE Award 89303022FIM000088",
+        "description": "Bpa order 34, consolidated support services/itil alignment issued under master bpa number 89303019aim000005. Awarded by Department of Energy under federal contract vehicle 89303022FIM000088 supporting agency operational and technology requirements.",
+        "start_date": "Sep 2022",
+        "end_date": "Dec 2026"
+      },
+      {
+        "contract_name": "Accenture Federal Services — DOE Award 89303024FIM000140",
+        "description": "The purpose of this action is to establish a new blanket purchase agreement (bpa) order under bpa # 89303019aim000005 for order level materials (olms). Awarded by Department of Energy under federal contract vehicle 89303024FIM000140 supporting agency operational and technology requirements.",
+        "start_date": "May 2024",
+        "end_date": "Jul 2026"
+      }
+    ]
+  },
+  "National Aeronautics and Space Administration (NASA)": {
+    "Leidos": [
+      {
+        "contract_name": "NASA AEGIS (Advanced Enterprise Global Information Technology Solutions)",
+        "description": "Serves as NASA's enterprise communications, network engineering, and cloud connectivity contract supporting all NASA centers, mission control facilities, and global ground stations.",
+        "start_date": "May 2022",
+        "end_date": "May 2031"
+      },
+      {
+        "contract_name": "NASA End-User Services & Technologies (NEST)",
+        "description": "Manages enterprise digital workplace, zero-trust endpoint security, and cloud collaboration infrastructure for NASA's nationwide civil servant and contractor workforce.",
+        "start_date": "Sep 2021",
+        "end_date": "Sep 2029"
+      },
+      {
+        "contract_name": "Leidos — NASA Award NNJ09HD46C",
+        "description": "The facilities development and operations contract(fdoc) specifies technical, managerial, and adminstrative work needed to ensure the availablitity, integrity, and reliability of missionoperations facilites supporting national aeronautics and space administration (nasa) human space flight (hsf) programs requiring mission operations support. the objective of this contract is to consolidate efforts across the facilities covered under fodoc in order to maximize synergy for hardware and software development, modification, sustaining. maintenance, reconfiguration, and operations for the purpose of reducing cost without compromising facility functionality and performance. nasa will collaborate with the contractor on developing procedural and technical innovations that improve quality, ensure customer satisfaction and reduce cost.  mission operations facilities currently support the space shuttle programand the international space station progra, including international partner and commmercial visiting vehicles. mission operations facilities supporting the cnstellation program(cxp) are continuously under development in concert with cxp formulation and implementation. fdoc applies to the facilities of these three programs, and any other hsf program requiring mission operations facility support. in addition, future mission operations facilities and capabilities are within the technical scope of this sow, and fdoc worlk associated with these facilities will be enabled through idiq.. Awarded by National Aeronautics and Space Administration under federal contract vehicle NNJ09HD46C supporting agency operational and technology requirements.",
+        "start_date": "Nov 2008",
+        "end_date": "Feb 2018"
+      }
+    ],
+    "SAIC": [
+      {
+        "contract_name": "NASA EAST2 (Enterprise Applications Service Technologies 2)",
+        "description": "Provides Agile application development, cloud migration, enterprise database administration, and ERP/SAP modernization across NASA's mission support and business systems.",
+        "start_date": "Oct 2021",
+        "end_date": "Sep 2028"
+      }
+    ],
+    "Peraton": [
+      {
+        "contract_name": "NASA Space Exploration Network Services and Evolution (SENSE)",
+        "description": "Operates and modernizes ground network communications, mission telemetry data routing, and high-availability systems supporting Artemis and deep space missions.",
+        "start_date": "Aug 2022",
+        "end_date": "Aug 2027"
+      },
+      {
+        "contract_name": "Peraton — NASA Award 80GSFC19C0063",
+        "description": "The exploration and space communications projects division (esc) is a national resource located at goddard space flight center (gsfc) which enables scientific discovery and space exploration by providing innovative and mission-effective space communications and navigation solutions to a large community of diverse customers.  esc manages operational geostationary communications relay satellites and ground systems for the space communications and navigation (scan) program at nasa headquarters.  today, scan network systems consist of the space network (sn), the near earth network (nen), and the deep space network (dsn).  the day-to-day management of these three networks is currently not fully consistent. it is the intention of the government to unify the sn and nen where practicable under this contract using integrated, common management practices and network solutions.. Awarded by National Aeronautics and Space Administration under federal contract vehicle 80GSFC19C0063 supporting agency operational and technology requirements.",
+        "start_date": "Oct 2019",
+        "end_date": "Sep 2027"
+      },
+      {
+        "contract_name": "Peraton — NASA Award NNG09DA01C",
+        "description": "Nasa goddard space flight center's (gsfc) goal for the space communications networks services contract (scns) is to enable mission success for every customer using scns services. key objectives of the scns contract are to decrease cost and maintain or improve operational efficiency and reliability, while maintaining an acceptable level of risk and providing for safe operation of the missions. the contractor shall implement a safety, health, and mission assurance program that provides a safe and healthy work environment, minimizes program risk, and maximizes nasa mission success. the contractor shall be responsible and accountable for achieving the required results. core requirement functions, such as configuration management, quality assurance, etc. are required to support idiq task orders. the space network (sn) is comprised of a fleet of on-orbit tracking and data relay satellites (tdrs) and associated ground systems that provide telecommunications services. the nature of the sn architecture, i.e., extremely large capital investment, contractor operated facilities, continuous 24x7 requirements, etc., lends itself to a core requirements approach. the ground network (gn) consists of an orbital tracking network and the satellite laser ranging network. the nature of the ground network architecture, i.e., diverse mix of commercial and government assets, evolving geographic and technical customer requirements, and legacy systems, etc. lends itself to an idiq approach. other activities, i.e., very long baseline interferometry network operations and maintenance (o&m), electronic system test laboratory, requirements development, hardware and software development, etc. are best suited to an idiq approach in the resource-constrained environment that nasa operates in.. Awarded by National Aeronautics and Space Administration under federal contract vehicle NNG09DA01C supporting agency operational and technology requirements.",
+        "start_date": "Oct 2008",
+        "end_date": "Oct 2019"
+      },
+      {
+        "contract_name": "Peraton — NASA Award 80GSFC19C0060",
+        "description": "The etis iii contract will provide environmental test and integration related services for nasa gsfc engineering and technology directorate (etd) mechanical systems division and related organizations for the formulation, design, development, fabrication, integration, testing, verification, and operations of spaceflight and ground system hardware and software, including development and validation of new technologies to enable future space and science missions.. Awarded by National Aeronautics and Space Administration under federal contract vehicle 80GSFC19C0060 supporting agency operational and technology requirements.",
+        "start_date": "Oct 2019",
+        "end_date": "Sep 2026"
+      },
+      {
+        "contract_name": "Peraton — NASA Award NNG16WA70C",
+        "description": "Igf::ot::igf nasa sounding rocket operations contract (nsroc) iii the purpose of the contract is to serve as the principal mechanism for implementation of the nasa sounding rockets program (nsrp).  the nsroc iii contractor shall manage and be responsible for providing all associated services and supplies (except those provided as government furnished property).  as such, the contractor shall design, fabricate, integrate, and perform flight qualification testing of sub-orbital payloads, provide launch vehicles and associated hardware, and provide various activities associated with subsequent mission launch operations.  the contractor will conduct an estimated 18 launches per year, based on the mission model, throughout the period of performance.. Awarded by National Aeronautics and Space Administration under federal contract vehicle NNG16WA70C supporting agency operational and technology requirements.",
+        "start_date": "Oct 2016",
+        "end_date": "Mar 2024"
+      }
+    ],
+    "Booz Allen Hamilton": [
+      {
+        "contract_name": "NASA Cyberservices (CyS) & Enterprise Security Operations Center (SOC)",
+        "description": "Delivers 24x7 cybersecurity operations, cloud security posture management, and zero-trust architecture engineering across NASA's science and flight networks.",
+        "start_date": "Jan 2022",
+        "end_date": "Dec 2027"
+      }
+    ]
+  },
+  "United Nations (UN)": {
+    "Accenture": [
+      {
+        "contract_name": "UN Umoja Global ERP & Cloud Digital Transformation Support",
+        "description": "Supports global enterprise resource planning, financial analytics, and cloud modernization connecting UN Secretariat headquarters with peacekeeping and field missions worldwide.",
+        "start_date": "Jan 2022",
+        "end_date": "Dec 2026"
+      }
+    ],
+    "Deloitte": [
+      {
+        "contract_name": "UN OICT Global Data Governance, AI Strategy & Cybersecurity Advisory",
+        "description": "Assists UN agencies with sovereign cloud reference architectures, humanitarian data interoperability, and enterprise cyber risk frameworks.",
+        "start_date": "Jun 2022",
+        "end_date": "Jun 2027"
+      }
+    ],
+    "IBM": [
+      {
+        "contract_name": "UN Global Hybrid Cloud & Enterprise Systems Integration Vehicle",
+        "description": "Provides hybrid cloud hosting, enterprise middleware modernization, and AI-enabled multilingual analytics supporting UN Secretariat and specialized agencies.",
+        "start_date": "Sep 2022",
+        "end_date": "Sep 2027"
+      }
+    ]
+  },
+  "World Bank Group (World Bank)": {
+    "Accenture": [
+      {
+        "contract_name": "World Bank ITS Global Cloud & Core Banking Systems Modernization",
+        "description": "Supports enterprise lending platforms, sovereign financial reporting modernization, and multi-cloud data engineering for World Bank Information and Technology Solutions.",
+        "start_date": "Jul 2022",
+        "end_date": "Jul 2027"
+      }
+    ],
+    "Deloitte": [
+      {
+        "contract_name": "World Bank Enterprise Risk, Treasury & Data Analytics Modernization",
+        "description": "Delivers global financial risk data warehouses, climate finance tracking platforms, and AI-assisted economic research tooling across IBRD, IDA, and IFC.",
+        "start_date": "Mar 2022",
+        "end_date": "Mar 2027"
+      }
+    ],
+    "IBM": [
+      {
+        "contract_name": "World Bank Hybrid Cloud Infrastructure & Security Operations Support",
+        "description": "Provides enterprise database engineering, high-availability disaster recovery, and zero-trust security operations for global country offices.",
+        "start_date": "Nov 2021",
+        "end_date": "Nov 2026"
+      }
+    ]
+  },
+  "International Monetary Fund (IMF)": {
+    "Deloitte": [
+      {
+        "contract_name": "IMF Economic Data & AI Research Platform Modernization",
+        "description": "Modernizes macroeconomic surveillance databases, member-country reporting portals, and secure cloud analytics workbenches supporting IMF Article IV missions.",
+        "start_date": "May 2022",
+        "end_date": "May 2027"
+      }
+    ],
+    "Accenture": [
+      {
+        "contract_name": "IMF Enterprise Cloud Migration & Core Financial Systems Support",
+        "description": "Supports hybrid cloud migration, enterprise ERP modernization, and zero-trust identity federation for the IMF Information Technology Department.",
+        "start_date": "Sep 2022",
+        "end_date": "Sep 2027"
+      }
+    ],
+    "Booz Allen Hamilton": [
+      {
+        "contract_name": "IMF Cybersecurity Operations & Sovereign Data Protection Engineering",
+        "description": "Delivers threat intelligence, cloud security posture management, and data-layer encryption governance protecting confidential member-state fiscal records.",
+        "start_date": "Jan 2023",
+        "end_date": "Dec 2027"
+      }
+    ]
+  },
+  "Internal Revenue Service (IRS)": {
+    "Booz Allen Hamilton": [
+      {
+        "contract_name": "IRS Enterprise Development, Operations Services (EDOS) & Modernization",
+        "description": "Supports core tax processing modernization, cloud microservices engineering, and taxpayer digital experience initiatives under the IRS EDOS multi-billion-dollar BPA.",
+        "start_date": "Apr 2023",
+        "end_date": "Apr 2030"
+      },
+      {
+        "contract_name": "Booz Allen Hamilton — Treasury/IRS Award 2032H520F00200",
+        "description": "The internal revenue service (irs), office of information technology office, issues this order under gsa alliant 2 (unrestricted).  enterprise case management (ecm) solution integration services. Awarded by Internal Revenue Service under federal contract vehicle 2032H520F00200 supporting agency operational and technology requirements.",
+        "start_date": "Apr 2020",
+        "end_date": "Oct 2025"
+      },
+      {
+        "contract_name": "Booz Allen Hamilton — Treasury/IRS Award 2032H521F00301",
+        "description": "Ea core bridge 3. contractors proposal,4/9/2021 ibr\\ncovid-19. Awarded by Internal Revenue Service under federal contract vehicle 2032H521F00301 supporting agency operational and technology requirements.",
+        "start_date": "Mar 2021",
+        "end_date": "Sep 2022"
+      }
+    ],
+    "Accenture Federal Services": [
+      {
+        "contract_name": "IRS Enterprise Case Management (ECM) & Taxpayer Digital Modernization",
+        "description": "Consolidates dozens of legacy audit, collections, and taxpayer service systems into a unified cloud-hosted Enterprise Case Management platform.",
+        "start_date": "Sep 2022",
+        "end_date": "Sep 2027"
+      },
+      {
+        "contract_name": "Accenture Federal Services — Treasury/IRS Award 2032H522F00497",
+        "description": "Irs enterprise cloud managed service provider services. Awarded by Internal Revenue Service under federal contract vehicle 2032H522F00497 supporting agency operational and technology requirements.",
+        "start_date": "Sep 2022",
+        "end_date": "Sep 2025"
+      },
+      {
+        "contract_name": "Accenture Federal Services — Treasury/IRS Award 2032H521F00077",
+        "description": "Cade 2 itpe development. Awarded by Internal Revenue Service under federal contract vehicle 2032H521F00077 supporting agency operational and technology requirements.",
+        "start_date": "Dec 2020",
+        "end_date": "Jun 2026"
+      },
+      {
+        "contract_name": "Accenture Federal Services — Treasury/IRS Award 205AE925F00190",
+        "description": "Integrated enterprise contract (iep) the iep provides fully integrated core services,  it infrastructure, operations, security, application integration & support,  program management services, supports multiple workloads,  referred to as portals.. Awarded by Internal Revenue Service under federal contract vehicle 205AE925F00190 supporting agency operational and technology requirements.",
+        "start_date": "Aug 2025",
+        "end_date": "Aug 2026"
+      },
+      {
+        "contract_name": "Accenture Federal Services — Treasury/IRS Award 205AE926F00106",
+        "description": "Integrated enterprise portals (iep) 1.5 bridge. Awarded by Internal Revenue Service under federal contract vehicle 205AE926F00106 supporting agency operational and technology requirements.",
+        "start_date": "Aug 2026",
+        "end_date": "Aug 2027"
+      }
+    ],
+    "IBM": [
+      {
+        "contract_name": "IRS Individual Master File (IMF) & Core Mainframe Modernization",
+        "description": "Provides mission-critical mainframe engineering, database modernization, and phased cloud migration supporting hundreds of millions of annual tax filings.",
+        "start_date": "Oct 2021",
+        "end_date": "Sep 2026"
+      }
+    ],
+    "General Dynamics Information Technology (GDIT)": [
+      {
+        "contract_name": "IRS Enterprise Operations, Cloud Infrastructure & Cybersecurity Support",
+        "description": "Manages enterprise hosting, network modernization, and zero-trust data protection safeguarding Federal Tax Information (FTI) nationwide.",
+        "start_date": "Jun 2022",
+        "end_date": "Jun 2027"
+      }
+    ]
+  },
+  "Federal Home Loan Banks (FHLBanks)": {
+    "Deloitte": [
+      {
+        "contract_name": "FHLBank Office of Finance Capital Markets & Cloud Risk Modernization",
+        "description": "Supports consolidated debt issuance systems, real-time liquidity risk analytics, and multi-cloud regulatory compliance engineering.",
+        "start_date": "Jan 2023",
+        "end_date": "Dec 2027"
+      }
+    ],
+    "Accenture": [
+      {
+        "contract_name": "FHLBank Core Treasury & Financial Data Warehouse Engineering",
+        "description": "Modernizes enterprise accounting, collateral management databases, and automated investor reporting platforms for the Federal Home Loan Bank System.",
+        "start_date": "Jul 2022",
+        "end_date": "Jul 2027"
+      }
+    ]
+  },
+  "General Services Administration (GSA)": {
+    "Accenture Federal Services": [
+      {
+        "contract_name": "GSA Integrated Award Environment (IAE) / SAM.gov Modernization",
+        "description": "Develops and sustains SAM.gov cloud microservices, federal entity registration databases, and acquisition reporting APIs serving the entire federal procurement ecosystem.",
+        "start_date": "Aug 2022",
+        "end_date": "Aug 2027"
+      }
+    ],
+    "General Dynamics Information Technology (GDIT)": [
+      {
+        "contract_name": "GSA Enterprise Infrastructure, Cloud Hosting & Cybersecurity Support",
+        "description": "Operates GSA OCIO shared cloud platforms, zero-trust security operations, and enterprise database administration for FAS and PBS.",
+        "start_date": "Jun 2022",
+        "end_date": "Jun 2027"
+      },
+      {
+        "contract_name": "General Dynamics Information Technology (GDIT) — GSA Award 47QFCA21F0051",
+        "description": "Award of task order 47qfca210051-nawcad wolf ship and air c5isr systems support. Awarded by Federal Acquisition Service under federal contract vehicle 47QFCA21F0051 supporting agency operational and technology requirements.",
+        "start_date": "Jul 2021",
+        "end_date": "Jun 2026"
+      },
+      {
+        "contract_name": "General Dynamics Information Technology (GDIT) — GSA Award 47QFMA21F0003",
+        "description": "Enterprise mission information technology services (emits). Awarded by Federal Acquisition Service under federal contract vehicle 47QFMA21F0003 supporting agency operational and technology requirements.",
+        "start_date": "Nov 2020",
+        "end_date": "Jan 2026"
+      },
+      {
+        "contract_name": "General Dynamics Information Technology (GDIT) — GSA Award 47QFCA22F0018",
+        "description": "Managed application, infrastructure, networking, enterprise, and security services (maines) in support of the environmental protection agency (epa). Awarded by Federal Acquisition Service under federal contract vehicle 47QFCA22F0018 supporting agency operational and technology requirements.",
+        "start_date": "Apr 2022",
+        "end_date": "Apr 2027"
+      },
+      {
+        "contract_name": "General Dynamics Information Technology (GDIT) — GSA Award GSQ0017AJ0018",
+        "description": "Award made to general dynamic information technology for navair csm task order, in the amount not to exceed $469,751,851.00. igf::cl::igf. Awarded by Federal Acquisition Service under federal contract vehicle GSQ0017AJ0018 supporting agency operational and technology requirements.",
+        "start_date": "Aug 2017",
+        "end_date": "Dec 2021"
+      }
+    ],
+    "ICF": [
+      {
+        "contract_name": "GSA Digital Experience, TTS & Acquisition Data Analytics Modernization",
+        "description": "Provides Agile software delivery, AI search modernization, and enterprise data platform engineering across GSA's Federal Acquisition Service.",
+        "start_date": "Oct 2022",
+        "end_date": "Sep 2027"
+      }
+    ]
+  },
+  "U.S. Securities and Exchange Commission (SEC)": {
+    "Attain / Maximus": [
+      {
+        "contract_name": "SEC ONE OIT Enterprise IT & EDGAR Modernization Delivery",
+        "description": "Delivers Agile software engineering, cloud database scaling, and market data analytics supporting EDGAR Next and SEC's Division of Economic and Risk Analysis.",
+        "start_date": "Sep 2021",
+        "end_date": "Sep 2028"
+      }
+    ],
+    "General Dynamics Information Technology (GDIT)": [
+      {
+        "contract_name": "SEC Enterprise Cloud Infrastructure & Cybersecurity Operations (ONE OIT)",
+        "description": "Manages hybrid cloud hosting, 24x7 SOC defense, and zero-trust data protection for non-public market surveillance and enforcement repositories.",
+        "start_date": "Oct 2021",
+        "end_date": "Sep 2028"
+      },
+      {
+        "contract_name": "General Dynamics Information Technology (GDIT) — SEC Award SECHQ116C0032",
+        "description": "Infrastructure support services (iss) igf::ot::igf. Awarded by Securities and Exchange Commission under federal contract vehicle SECHQ116C0032 supporting agency operational and technology requirements.",
+        "start_date": "Feb 2016",
+        "end_date": "Jul 2026"
+      }
+    ],
+    "Leidos": [
+      {
+        "contract_name": "SEC Market Surveillance, Data Engineering & AI Analytics Support",
+        "description": "Engineers high-throughput cloud data pipelines processing billions of daily equity and options trading events for automated anomaly detection.",
+        "start_date": "Mar 2022",
+        "end_date": "Mar 2027"
+      },
+      {
+        "contract_name": "Leidos — SEC Award 50310226F0023",
+        "description": "Enterprise infrastructure including customer support, endpoint management, and network and infrastructure operations.. Awarded by Securities and Exchange Commission under federal contract vehicle 50310226F0023 supporting agency operational and technology requirements.",
+        "start_date": "Apr 2026",
+        "end_date": "Dec 2027"
+      }
+    ]
+  },
+  "National Credit Union Administration (NCUA)": {
+    "Deloitte": [
+      {
+        "contract_name": "NCUA MERIT Examination Platform & Supervisory Data Modernization",
+        "description": "Enhances NCUA's cloud-based credit union examination platform, Call Report data ingestion, and automated financial risk analytics.",
+        "start_date": "Aug 2022",
+        "end_date": "Aug 2027"
+      }
+    ],
+    "General Dynamics Information Technology (GDIT)": [
+      {
+        "contract_name": "NCUA Enterprise IT Operations, Cloud Hosting & Cyber Defense",
+        "description": "Provides enterprise infrastructure management, zero-trust security monitoring, and database administration across NCUA headquarters and regional offices.",
+        "start_date": "Jun 2022",
+        "end_date": "Jun 2027"
+      }
+    ]
+  },
+  "Federal Deposit Insurance Corporation (FDIC)": {
+    "Booz Allen Hamilton": [
+      {
+        "contract_name": "FDIC Enterprise Cloud, Data Modernization & AI Risk Analytics",
+        "description": "Supports FDIC's Division of IT with cloud data platform engineering, automated bank surveillance analytics, and FDITECH modernization pilots.",
+        "start_date": "Sep 2022",
+        "end_date": "Sep 2027"
+      }
+    ],
+    "Peraton": [
+      {
+        "contract_name": "FDIC Enterprise Infrastructure, Network & Cybersecurity Operations",
+        "description": "Manages mission-critical data center, hybrid cloud hosting, and 24x7 cybersecurity monitoring supporting bank supervision and resolution readiness.",
+        "start_date": "Oct 2021",
+        "end_date": "Sep 2027"
+      }
+    ],
+    "Deloitte": [
+      {
+        "contract_name": "FDIC Bank Resolution Data & Financial Claims Systems Modernization",
+        "description": "Modernizes high-surge insured deposit reconciliation databases, claims processing portals, and enterprise financial reporting systems.",
+        "start_date": "Apr 2022",
+        "end_date": "Apr 2027"
+      }
+    ]
+  },
+  "Federal Mediation and Conciliation Service (FMCS)": {
+    "CGI Federal": [
+      {
+        "contract_name": "FMCS Enterprise Case Management & Cloud IT Operations Support",
+        "description": "Supports cloud-hosted mediation case tracking, arbitrator roster databases, and FISMA cybersecurity operations for FMCS headquarters and field mediators.",
+        "start_date": "Sep 2022",
+        "end_date": "Sep 2027"
+      }
+    ]
+  },
+  "Public Company Accounting Oversight Board (PCAOB)": {
+    "Deloitte": [
+      {
+        "contract_name": "PCAOB Audit Inspection Data Platform & Cloud Analytics Support",
+        "description": "Supports cloud data engineering, inspection workflow automation, and secure analytics repositories covering registered public accounting firms.",
+        "start_date": "Jan 2023",
+        "end_date": "Dec 2027"
+      }
+    ],
+    "Accenture": [
+      {
+        "contract_name": "PCAOB Enterprise IT Modernization & Cybersecurity Architecture",
+        "description": "Provides cloud infrastructure modernization, zero-trust identity controls, and document analytics engineering for PCAOB's Office of Technology.",
+        "start_date": "Jul 2022",
+        "end_date": "Jul 2027"
+      }
+    ]
+  },
+  "Municipal Securities Rulemaking Board (MSRB)": {
+    "Accenture": [
+      {
+        "contract_name": "MSRB EMMA Cloud Platform & Real-Time Market Data Modernization",
+        "description": "Modernizes the Electronic Municipal Market Access (EMMA) public transparency portal, streaming trade ingestion pipelines, and cloud search indexing.",
+        "start_date": "May 2022",
+        "end_date": "May 2027"
+      }
+    ]
+  },
+  "Consumer Financial Protection Bureau (CFPB)": {
+    "Booz Allen Hamilton": [
+      {
+        "contract_name": "CFPB Enterprise Data Platform, HMDA Analytics & Cloud Engineering",
+        "description": "Engineers scalable cloud data pipelines and analytics workbenches supporting Home Mortgage Disclosure Act (HMDA) reporting and consumer complaint datasets.",
+        "start_date": "Aug 2022",
+        "end_date": "Aug 2027"
+      }
+    ],
+    "General Dynamics Information Technology (GDIT)": [
+      {
+        "contract_name": "CFPB Enterprise IT Infrastructure & Cybersecurity Support",
+        "description": "Delivers cloud hosting governance, continuous security monitoring, and enterprise database administration for CFPB's Office of Technology and Innovation.",
+        "start_date": "Nov 2021",
+        "end_date": "Nov 2026"
+      }
+    ]
+  },
+  "U.S. Railroad Retirement Board (RRB)": {
+    "Accenture Federal Services": [
+      {
+        "contract_name": "RRB Legacy Mainframe & Benefit Systems IT Modernization",
+        "description": "Leads multi-year modernization of RRB's legacy COBOL retirement and unemployment benefit calculation systems onto modern cloud database and microservices platforms.",
+        "start_date": "Sep 2022",
+        "end_date": "Sep 2027"
+      }
+    ],
+    "General Dynamics Information Technology (GDIT)": [
+      {
+        "contract_name": "RRB Enterprise Infrastructure, Network & Cybersecurity Support",
+        "description": "Supports core data center operations, hybrid cloud migration, and FISMA cybersecurity controls across RRB's Chicago headquarters and field offices.",
+        "start_date": "Jun 2022",
+        "end_date": "Jun 2027"
+      }
+    ]
+  },
+  "U.S. Government Accountability Office (GAO)": {
+    "CGI Federal": [
+      {
+        "contract_name": "GAO Enterprise Application Modernization & Financial Management Support",
+        "description": "Modernizes GAO's internal audit engagement tracking, financial management systems, and cloud-hosted research databases.",
+        "start_date": "Oct 2021",
+        "end_date": "Sep 2026"
+      }
+    ],
+    "General Dynamics Information Technology (GDIT)": [
+      {
+        "contract_name": "GAO Enterprise IT Infrastructure, Cloud & Cybersecurity Operations",
+        "description": "Operates GAO's secure cloud infrastructure, zero-trust endpoint protection, and high-availability analytics environments supporting STAA and audit mission teams.",
+        "start_date": "Jul 2022",
+        "end_date": "Jul 2027"
+      }
+    ]
+  },
+  "U.S. Government Publishing Office (GPO)": {
+    "Leidos": [
+      {
+        "contract_name": "GPO Enterprise IT Modernization, GovInfo Cloud & Security Support",
+        "description": "Supports cloud infrastructure engineering, GovInfo digital preservation scaling, and zero-trust cybersecurity operations for GPO's publishing and credentialing systems.",
+        "start_date": "Sep 2022",
+        "end_date": "Sep 2027"
+      }
+    ],
+    "General Dynamics Information Technology (GDIT)": [
+      {
+        "contract_name": "GPO Secure Credential Production & Enterprise Database Support",
+        "description": "Provides high-availability database administration and secure IT operations supporting U.S. ePassport and federal smart-card production workflows.",
+        "start_date": "Mar 2022",
+        "end_date": "Mar 2027"
+      }
+    ]
   }
 }

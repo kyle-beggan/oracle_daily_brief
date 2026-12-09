@@ -83,7 +83,7 @@ const LOGOS_TO_DOWNLOAD: Record<string, LogoSpec> = {
 const GLENN_TERRITORIES = [
   {
     name: "Centers for Medicare & Medicaid Services (CMS)",
-    logo: "/logos/cms.svg",
+    logo: "/logos/cms.png",
     mission:
       "Serve the public as a trusted partner and steward, dedicated to advancing health equity, expanding coverage, and improving health outcomes across Medicare, Medicaid, CHIP, and the Health Insurance Marketplace.",
     tech_priorities: [
@@ -115,7 +115,7 @@ const GLENN_TERRITORIES = [
   },
   {
     name: "Food and Drug Administration (FDA)",
-    logo: "/logos/fda.svg",
+    logo: "/logos/fda.png",
     mission:
       "Protect the public health by ensuring the safety, efficacy, and security of human and veterinary drugs, biological products, medical devices, our nation's food supply, cosmetics, and products that emit radiation.",
     tech_priorities: [
@@ -145,7 +145,7 @@ const GLENN_TERRITORIES = [
   },
   {
     name: "Centers for Disease Control and Prevention (CDC)",
-    logo: "/logos/cdc.svg",
+    logo: "/logos/cdc.png",
     mission:
       "Equitably protect health, safety, and security of America from health, safety, and security threats both foreign and in the U.S. through cutting-edge public health science, surveillance, and rapid response.",
     tech_priorities: [
@@ -175,7 +175,7 @@ const GLENN_TERRITORIES = [
   },
   {
     name: "National Institutes of Health (NIH)",
-    logo: "/logos/nih.svg",
+    logo: "/logos/nih.png",
     mission:
       "Seek fundamental knowledge about the nature and behavior of living systems and apply that knowledge to enhance health, lengthen life, and reduce illness and disability across 27 Institutes and Centers.",
     tech_priorities: [
@@ -204,7 +204,7 @@ const GLENN_TERRITORIES = [
   },
   {
     name: "Indian Health Service (IHS)",
-    logo: "/logos/ihs.svg",
+    logo: "/logos/ihs.png",
     mission:
       "Raise the physical, mental, social, and spiritual health of American Indians and Alaska Natives to the highest level through a comprehensive health service delivery system.",
     tech_priorities: [
@@ -234,7 +234,7 @@ const GLENN_TERRITORIES = [
   },
   {
     name: "U.S. Department of Health and Human Services (HHS)",
-    logo: "/logos/hhs.svg",
+    logo: "/logos/hhs.png",
     mission:
       "Enhance the health and well-being of all Americans by providing for effective health and human services and by fostering sound, sustained advances in the sciences underlying medicine, public health, and social services.",
     tech_priorities: [
@@ -263,7 +263,7 @@ const GLENN_TERRITORIES = [
   },
   {
     name: "Social Security Administration (SSA)",
-    logo: "/logos/ssa.svg",
+    logo: "/logos/ssa.png",
     mission:
       "Deliver Social Security services that meet the changing needs of the public, providing financial protection through retirement, disability, and survivor benefits for over 70 million Americans.",
     tech_priorities: [
