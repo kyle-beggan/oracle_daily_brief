@@ -83,6 +83,14 @@ async function loadSources(): Promise<Source[]> {
       tier: 2,
       type: 'rss',
       is_active: true
+    },
+    {
+      id: 'source-fcc-news',
+      name: 'FCC News',
+      url: 'https://www.fcc.gov/news-events/headlines/rss',
+      tier: 1,
+      type: 'rss',
+      is_active: true
     }
   ];
 
@@ -178,7 +186,9 @@ async function fetchSamGovApi(source: Source): Promise<Partial<Article>[]> {
     'https://sam.gov/api/prod/sgs/v1/search/?index=opp&page=0&mode=search&size=100&is_active=true&sort=-modifiedDate&q=%22Department+of+Energy%22+OR+NASA',
     'https://sam.gov/api/prod/sgs/v1/search/?index=opp&page=0&mode=search&size=100&is_active=true&sort=-modifiedDate&q=IRS+OR+%22Internal+Revenue%22+OR+%22General+Services+Administration%22+OR+GSA',
     'https://sam.gov/api/prod/sgs/v1/search/?index=opp&page=0&mode=search&size=100&is_active=true&sort=-modifiedDate&q=%22Securities+and+Exchange%22+OR+FDIC+OR+NCUA+OR+CFPB',
-    'https://sam.gov/api/prod/sgs/v1/search/?index=opp&page=0&mode=search&size=100&is_active=true&sort=-modifiedDate&q=GAO+OR+%22Government+Publishing%22+OR+%22Railroad+Retirement%22+OR+FMCS'
+    'https://sam.gov/api/prod/sgs/v1/search/?index=opp&page=0&mode=search&size=100&is_active=true&sort=-modifiedDate&q=GAO+OR+%22Government+Publishing%22+OR+%22Railroad+Retirement%22+OR+FMCS',
+    'https://sam.gov/api/prod/sgs/v1/search/?index=opp&page=0&mode=search&size=100&is_active=true&sort=-modifiedDate&q=USDA+OR+%22Department+of+Agriculture%22+OR+%22Department+of+the+Interior%22',
+    'https://sam.gov/api/prod/sgs/v1/search/?index=opp&page=0&mode=search&size=100&is_active=true&sort=-modifiedDate&q=%22Federal+Communications+Commission%22+OR+FCC+OR+%22Farm+Credit+Administration%22'
   ];
 
   const cutoff = new Date();
@@ -248,7 +258,13 @@ async function fetchSamGovApi(source: Source): Promise<Partial<Article>[]> {
           upper.includes('RAILROAD RETIREMENT BOARD') ||
           upper.includes('GOVERNMENT ACCOUNTABILITY OFFICE') ||
           upper.includes('GOVERNMENT PUBLISHING OFFICE') ||
-          upper.includes('FEDERAL MEDIATION AND CONCILIATION')
+          upper.includes('FEDERAL MEDIATION AND CONCILIATION') ||
+          upper.includes('AGRICULTURE, DEPARTMENT OF') ||
+          upper.includes('DEPARTMENT OF AGRICULTURE') ||
+          upper.includes('INTERIOR, DEPARTMENT OF') ||
+          upper.includes('DEPARTMENT OF THE INTERIOR') ||
+          upper.includes('FEDERAL COMMUNICATIONS COMMISSION') ||
+          upper.includes('FARM CREDIT ADMINISTRATION')
         );
       });
       if (!isTargetAgency) continue;

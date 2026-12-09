@@ -2301,6 +2301,164 @@ export const PRIME_CONTRACTS_BY_TERRITORY: Record<string, Record<string, PrimeCo
         end_date: "Mar 2027"
       }
     ]
+  },
+
+  // Jackie Bruner (5 Territories)
+  "U.S. Department of Agriculture (USDA)": {
+    "General Dynamics Information Technology (GDIT)": [
+      {
+        contract_name: "USDA Digital Infrastructure Services Center (DISC) Cloud & Hosting",
+        description:
+          "Operates USDA's enterprise data center and multi-cloud hosting infrastructure supporting Farm Production and Conservation (FPAC), Forest Service, and Food and Nutrition Service mission workloads.",
+        start_date: "Aug 2022",
+        end_date: "Aug 2027"
+      },
+      {
+        contract_name: "USDA Enterprise Cybersecurity Operations & Zero Trust Engineering",
+        description:
+          "Delivers 24x7 SOC monitoring, continuous diagnostics, and cloud security posture governance across USDA's 29 agencies and nationwide field offices.",
+        start_date: "Jan 2023",
+        end_date: "Dec 2027"
+      }
+    ],
+    "Accenture Federal Services": [
+      {
+        contract_name: "USDA One Farmer, One File & FPAC Customer Experience Modernization",
+        description:
+          "Modernizes farm loan, crop insurance, and conservation program databases across FSA, NRCS, and RMA into a unified, cloud-hosted producer record platform.",
+        start_date: "Sep 2022",
+        end_date: "Sep 2027"
+      }
+    ],
+    "Leidos": [
+      {
+        contract_name: "USDA Enterprise Network Services & Forest Service Tactical IT Support",
+        description:
+          "Manages enterprise wide-area networking, cloud interconnects, and ruggedized wildfire/forestry field communications supporting over 100,000 USDA personnel.",
+        start_date: "May 2022",
+        end_date: "May 2027"
+      }
+    ],
+    "CGI Federal": [
+      {
+        contract_name: "USDA Financial Management Modernization Initiative (FMMI) Support",
+        description:
+          "Maintains and modernizes USDA's core financial management, grants accounting, and federal audit reporting systems transitioning to cloud infrastructure.",
+        start_date: "Oct 2021",
+        end_date: "Sep 2026"
+      }
+    ]
+  },
+
+  "U.S. Department of the Interior (DOI)": {
+    "General Dynamics Information Technology (GDIT)": [
+      {
+        contract_name: "DOI Foundation Cloud Hosting Services (FCHS2) & Enterprise IT",
+        description:
+          "Provides multi-cloud landing zones, migration engineering, and managed FedRAMP High infrastructure across DOI bureaus including USGS, BLM, National Park Service, and Bureau of Reclamation.",
+        start_date: "Aug 2023",
+        end_date: "Aug 2033"
+      }
+    ],
+    "Leidos": [
+      {
+        contract_name: "DOI Interior Business Center (IBC) Shared Services & Cloud Modernization",
+        description:
+          "Supports shared-service payroll, HR, financial management, and Oracle/ERP database modernization for DOI and dozens of federal customer agencies.",
+        start_date: "Jun 2022",
+        end_date: "Jun 2027"
+      }
+    ],
+    "Peraton": [
+      {
+        contract_name: "DOI Enterprise Cybersecurity, SOC & Zero Trust Network Modernization",
+        description:
+          "Delivers enterprise threat monitoring, continuous diagnostics, and secure cloud interconnects protecting critical water, energy, and public lands operational technology.",
+        start_date: "Sep 2022",
+        end_date: "Sep 2027"
+      }
+    ],
+    "Booz Allen Hamilton": [
+      {
+        contract_name: "USGS & DOI Geospatial Data Science, Energy & Water Analytics Support",
+        description:
+          "Engineers cloud geospatial data lakes, satellite remote sensing pipelines, and predictive water/wildfire modeling platforms across Interior science bureaus.",
+        start_date: "Feb 2023",
+        end_date: "Feb 2028"
+      }
+    ]
+  },
+
+  "National Exchange Carrier Association (NECA)": {
+    "Accenture": [
+      {
+        contract_name: "NECA Access Tariff & Rural Carrier Settlement Platform Modernization",
+        description:
+          "Modernizes NECA's core telecommunications access tariff filing, revenue pooling, and rural broadband settlement calculation databases supporting hundreds of member exchange carriers.",
+        start_date: "Jul 2022",
+        end_date: "Jul 2027"
+      }
+    ],
+    "Deloitte": [
+      {
+        contract_name: "NECA Cloud Security, Regulatory Data & Analytics Transformation",
+        description:
+          "Provides enterprise cloud governance, zero-trust security modernization, and automated FCC compliance data reporting analytics.",
+        start_date: "Jan 2023",
+        end_date: "Dec 2027"
+      }
+    ]
+  },
+
+  "Federal Communications Commission (FCC)": {
+    "Accenture Federal Services": [
+      {
+        contract_name: "FCC National Broadband Map & Broadband Data Collection (BDC) Platform",
+        description:
+          "Builds and scales the nationwide location-level geospatial broadband availability database and cloud challenge portal supporting billions in federal rural broadband allocations.",
+        start_date: "Sep 2022",
+        end_date: "Sep 2027"
+      }
+    ],
+    "General Dynamics Information Technology (GDIT)": [
+      {
+        contract_name: "FCC Enterprise IT Infrastructure, Cloud Hosting & Cybersecurity (ITSS)",
+        description:
+          "Manages FCC's hybrid cloud enclaves, spectrum auction platform infrastructure, and 24x7 zero-trust cybersecurity operations.",
+        start_date: "Jun 2022",
+        end_date: "Jun 2027"
+      }
+    ],
+    "Deloitte": [
+      {
+        contract_name: "FCC Universal Licensing System (ULS) & Electronic Filing Modernization",
+        description:
+          "Modernizes legacy spectrum licensing, ECFS public comment ingestion, and automated regulatory workflow databases onto cloud-native architectures.",
+        start_date: "Mar 2023",
+        end_date: "Mar 2028"
+      }
+    ]
+  },
+
+  "Farm Credit Administration (FCA)": {
+    "Deloitte": [
+      {
+        contract_name: "FCA Examination Data Analytics & Agricultural Credit Risk Modernization",
+        description:
+          "Modernizes Call Report ingestion, stress-testing analytics, and cloud examination workpapers overseeing the Farm Credit System's $500B+ agricultural lending portfolio.",
+        start_date: "Aug 2022",
+        end_date: "Aug 2027"
+      }
+    ],
+    "General Dynamics Information Technology (GDIT)": [
+      {
+        contract_name: "FCA Enterprise IT Operations, Cloud Infrastructure & FISMA Security",
+        description:
+          "Provides cloud infrastructure administration, zero-trust endpoint defense, and enterprise database operations for FCA's Office of Information Technology.",
+        start_date: "May 2022",
+        end_date: "May 2027"
+      }
+    ]
   }
 };
 
@@ -2384,7 +2542,11 @@ const TERRITORY_SUBAGENCY_HINTS: Record<string, string[]> = {
   "Consumer Financial Protection Bureau (CFPB)": ["Consumer Financial Protection Bureau"],
   "U.S. Railroad Retirement Board (RRB)": ["Railroad Retirement Board"],
   "U.S. Government Accountability Office (GAO)": ["Government Accountability Office"],
-  "U.S. Government Publishing Office (GPO)": ["Government Publishing Office"]
+  "U.S. Government Publishing Office (GPO)": ["Government Publishing Office"],
+  "U.S. Department of Agriculture (USDA)": ["Department of Agriculture", "Forest Service", "Farm Service Agency", "Natural Resources Conservation", "Food and Nutrition Service", "Animal and Plant Health"],
+  "U.S. Department of the Interior (DOI)": ["Department of the Interior", "Geological Survey", "Bureau of Land Management", "National Park Service", "Bureau of Reclamation", "Fish and Wildlife Service"],
+  "Federal Communications Commission (FCC)": ["Federal Communications Commission"],
+  "Farm Credit Administration (FCA)": ["Farm Credit Administration"]
 };
 
 function formatAwardMonthYear(dateStr?: string | null): string {
@@ -2423,7 +2585,11 @@ export async function fetchUpdatedPrimeContractsMap(): Promise<
     { name: "General Services Administration", short: "GSA" },
     { name: "Securities and Exchange Commission", short: "SEC" },
     { name: "Federal Deposit Insurance Corporation", short: "FDIC" },
-    { name: "Government Accountability Office", short: "GAO" }
+    { name: "Government Accountability Office", short: "GAO" },
+    { name: "Department of Agriculture", short: "USDA" },
+    { name: "Department of the Interior", short: "DOI" },
+    { name: "Federal Communications Commission", short: "FCC" },
+    { name: "Farm Credit Administration", short: "FCA" }
   ];
 
   for (const agency of toptierAgencies) {

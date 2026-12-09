@@ -259,6 +259,51 @@ export const AGENCY_LOGO_SPECS: AgencyLogoSpec[] = [
       'Seal_of_the_United_States_Government_Printing_Office.svg'
     ],
     badgeFallback: { abbr: 'GPO', bg: '#1E293B', accent: '#38BDF8' }
+  },
+
+  // Jackie Bruner (5)
+  {
+    id: 'usda',
+    territoryName: 'U.S. Department of Agriculture (USDA)',
+    file: 'usda.png',
+    commonsFiles: [
+      'Seal_of_the_U.S._Department_of_Agriculture.svg',
+      'Logo_of_the_United_States_Department_of_Agriculture.svg'
+    ]
+  },
+  {
+    id: 'doi',
+    territoryName: 'U.S. Department of the Interior (DOI)',
+    file: 'doi.png',
+    commonsFiles: [
+      'Seal_of_the_United_States_Department_of_the_Interior.svg'
+    ]
+  },
+  {
+    id: 'neca',
+    territoryName: 'National Exchange Carrier Association (NECA)',
+    file: 'neca.png',
+    commonsFiles: [
+      'National_Exchange_Carrier_Association_logo.svg'
+    ],
+    badgeFallback: { abbr: 'NECA', bg: '#0C3559', accent: '#38BDF8' }
+  },
+  {
+    id: 'fcc',
+    territoryName: 'Federal Communications Commission (FCC)',
+    file: 'fcc.png',
+    commonsFiles: [
+      'Seal_of_the_Federal_Communications_Commission.svg'
+    ]
+  },
+  {
+    id: 'fca',
+    territoryName: 'Farm Credit Administration (FCA)',
+    file: 'fca.png',
+    commonsFiles: [
+      'Seal_of_the_Farm_Credit_Administration.svg',
+      'Farm_Credit_Administration_Seal_(USA).png'
+    ]
   }
 ];
 

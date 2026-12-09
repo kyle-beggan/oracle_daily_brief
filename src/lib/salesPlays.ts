@@ -1230,6 +1230,152 @@ export const FALLBACK_SALES_PLAYS_BY_TERRITORY: Record<string, SalesPlayItem[]> 
       target_contact_role: "CIO & Director of Administrative Services",
       target_contact_sales_nav_url: makeSalesNavUrl("Sam Musa", "Government Publishing Office")
     }
+  ],
+
+  // Jackie Bruner (5 Territories)
+  "U.S. Department of Agriculture (USDA)": [
+    {
+      title: "\"One Farmer, One File\" Unified Producer Data Platform",
+      source_type: "Current Event",
+      problem_or_focus_area:
+        "USDA is prioritizing its flagship 'One Farmer, One File' modernization initiative to unify fragmented producer records across FSA, NRCS, and RMA so American farmers don't submit identical data to multiple legacy agency silos.",
+      oracle_solution:
+        "Oracle Database 26ai JSON Relational Duality & Oracle GoldenGate on OCI FedRAMP High",
+      value_proposition:
+        "Synchronizes legacy agency farm-loan, crop-insurance, and conservation databases in real time into one converged data tier, allowing modern citizen portals and analytics to share a single governed source of truth.",
+      target_contact_name: "Sam Berry",
+      target_contact_role: "Lead, One Farmer, One File Modernization",
+      target_contact_sales_nav_url: makeSalesNavUrl("Sam Berry", "USDA")
+    },
+    {
+      title: "Zero-Trust Cloud Consolidation Across 29 USDA Agencies (DISC)",
+      source_type: "Technology Roadmap",
+      problem_or_focus_area:
+        "USDA's OCIO is consolidating legacy data centers and optimizing multi-cloud spend across 29 mission agencies while enforcing OMB zero-trust mandates and protecting critical food-supply and SNAP benefit systems.",
+      oracle_solution:
+        "Oracle Autonomous Database, Oracle Data Safe & OCI Government Cloud",
+      value_proposition:
+        "Delivers automated patching, built-in separation-of-duties encryption, and zero cross-cloud network egress via Oracle Interconnect for Azure/AWS, cutting enterprise cloud O&M overhead.",
+      target_contact_name: "Anthony Brannum",
+      target_contact_role: "Acting CIO",
+      target_contact_sales_nav_url: makeSalesNavUrl("Anthony Brannum", "USDA")
+    }
+  ],
+
+  "U.S. Department of the Interior (DOI)": [
+    {
+      title: "FCHS2 Multi-Cloud Geospatial, Energy & Water Resource Analytics",
+      source_type: "Current Event",
+      problem_or_focus_area:
+        "DOI bureaus (USGS, BLM, Bureau of Reclamation, NPS) manage petabytes of geospatial, energy permitting, wildfire, and western water-resource datasets under the Foundation Cloud Hosting Services (FCHS2) roadmap.",
+      oracle_solution:
+        "Oracle Spatial & AI Vector Search in Oracle 26ai + OCI Object Storage",
+      value_proposition:
+        "Combines native geospatial processing with semantic AI search over NEPA environmental assessments and energy lease records in one FedRAMP High database, avoiding steep hyperscaler egress charges.",
+      target_contact_name: "Eric Sidle",
+      target_contact_role: "CIO",
+      target_contact_sales_nav_url: makeSalesNavUrl("Eric Sidle", "Department of the Interior")
+    },
+    {
+      title: "Interior Business Center (IBC) Shared Services ERP & Database Modernization",
+      source_type: "Technology Roadmap",
+      problem_or_focus_area:
+        "DOI's Interior Business Center delivers shared financial, payroll, and HR services to dozens of federal agencies and must continuously improve database throughput, security, and cloud cost efficiency.",
+      oracle_solution:
+        "Oracle Exadata Cloud Infrastructure & Autonomous Database",
+      value_proposition:
+        "Provides extreme OLTP performance and automated high availability for federal shared-service workloads while lowering total database infrastructure costs by up to 40%.",
+      target_contact_name: "Matt Luby",
+      target_contact_role: "Deputy CIO",
+      target_contact_sales_nav_url: makeSalesNavUrl("Matt Luby", "Department of the Interior")
+    }
+  ],
+
+  "National Exchange Carrier Association (NECA)": [
+    {
+      title: "Rural Telecom Access Tariff & Settlement Pool Modernization",
+      source_type: "Technology Roadmap",
+      problem_or_focus_area:
+        "NECA administers complex interstate access tariffs, cost studies, and multi-billion-dollar revenue settlement pools for hundreds of small rural exchange carriers, requiring ultra-accurate transactional databases and automated regulatory analytics.",
+      oracle_solution:
+        "Oracle Autonomous Transaction Processing (ATP) & Oracle Analytics Cloud",
+      value_proposition:
+        "Automates database tuning, patching, and high-availability disaster recovery while providing member carriers with real-time settlement transparency and AI-assisted tariff filing validation.",
+      target_contact_name: "Bill Hegmann",
+      target_contact_role: "President & CEO",
+      target_contact_sales_nav_url: makeSalesNavUrl("Bill Hegmann", "National Exchange Carrier Association")
+    },
+    {
+      title: "AI Regulatory Compliance Search & Carrier Data Governance",
+      source_type: "Current Event",
+      problem_or_focus_area:
+        "Keeping member rural broadband carriers compliant with evolving FCC Universal Service Fund (USF) and BEAD broadband reporting rules requires rapid analysis across dense regulatory orders and tariff schedules.",
+      oracle_solution:
+        "Oracle Database 26ai AI Vector Search & OCI Generative AI",
+      value_proposition:
+        "Enables secure semantic search over FCC tariff rulings and historical cost filings directly inside NECA's private database environment without exposing confidential carrier financial data.",
+      target_contact_name: "Bill Hegmann",
+      target_contact_role: "President & CEO",
+      target_contact_sales_nav_url: makeSalesNavUrl("Bill Hegmann", "National Exchange Carrier Association")
+    }
+  ],
+
+  "Federal Communications Commission (FCC)": [
+    {
+      title: "National Broadband Map Geospatial Scaling & Spectrum Auction Resilience",
+      source_type: "Current Event",
+      problem_or_focus_area:
+        "FCC maintains the National Broadband Map (tracking over 114 million fabric locations) alongside high-stakes wireless spectrum auctions and the Universal Licensing System (ULS), requiring massive geospatial query performance and zero downtime.",
+      oracle_solution:
+        "Oracle Spatial & Exadata Cloud Infrastructure (OCI FedRAMP High)",
+      value_proposition:
+        "Accelerates parcel-level broadband coverage queries and active-active spectrum auction transactions with predictable government pricing and zero data egress fees for public challenge datasets.",
+      target_contact_name: "Farhan Khan",
+      target_contact_role: "CIO",
+      target_contact_sales_nav_url: makeSalesNavUrl("Farhan Khan", "Federal Communications Commission")
+    },
+    {
+      title: "AI Public Comment Triage & Regulatory Proceeding Analytics (ECFS)",
+      source_type: "Technology Roadmap",
+      problem_or_focus_area:
+        "Major FCC rulemakings generate millions of unstructured public filings in the Electronic Comment Filing System (ECFS), making manual deduplication, bot detection, and policy synthesis slow and resource-intensive.",
+      oracle_solution:
+        "Oracle Database 26ai AI Vector Search & OCI Generative AI Agents",
+      value_proposition:
+        "Automatically embeds, clusters, and summarizes millions of regulatory filings directly inside Oracle 26ai so policy staff can separate unique substantive comments from mass form campaigns in minutes.",
+      target_contact_name: "Farhan Khan",
+      target_contact_role: "CIO",
+      target_contact_sales_nav_url: makeSalesNavUrl("Farhan Khan", "Federal Communications Commission")
+    }
+  ],
+
+  "Farm Credit Administration (FCA)": [
+    {
+      title: "Agricultural Credit Risk Surveillance & Early-Warning AI Analytics",
+      source_type: "Current Event",
+      problem_or_focus_area:
+        "FCA examines and regulates the Farm Credit System's $500B+ agricultural lending portfolio, needing real-time stress-testing analytics across quarterly Call Reports, commodity cycles, and institution exam files.",
+      oracle_solution:
+        "Oracle Autonomous Data Warehouse & Oracle Database 26ai AI Vector Search",
+      value_proposition:
+        "Combines quantitative loan-portfolio stress modeling with semantic search over historical examination reports in one self-securing FedRAMP High database, freeing FCA's lean IT team from routine maintenance.",
+      target_contact_name: "Jerry Versace",
+      target_contact_role: "CIO & Director, Office of Information Technology",
+      target_contact_sales_nav_url: makeSalesNavUrl("Jerry Versace", "Farm Credit Administration")
+    },
+    {
+      title: "Zero-Trust Cloud Security & Automated FISMA Compliance",
+      source_type: "Technology Roadmap",
+      problem_or_focus_area:
+        "Protecting confidential financial examination records across hybrid cloud environments requires continuous database auditing, privileged-access isolation, and predictable IT budgets.",
+      oracle_solution:
+        "Oracle Data Safe, Database Vault & OCI Maximum Security Zones",
+      value_proposition:
+        "Automates continuous compliance scoring and enforces strict database-layer separation of duties at a lower total cost of ownership than piecemeal third-party cloud security stacks.",
+      target_contact_name: "Jerry Versace",
+      target_contact_role: "CIO & Director, Office of Information Technology",
+      target_contact_sales_nav_url: makeSalesNavUrl("Jerry Versace", "Farm Credit Administration")
+    }
   ]
 };
 

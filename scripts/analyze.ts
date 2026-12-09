@@ -59,6 +59,10 @@ const RELEVANT_KEYWORDS = [
   'pcaob', 'accounting oversight', 'msrb', 'municipal securities',
   'cfpb', 'consumer financial protection', 'rrb', 'railroad retirement',
   'gao', 'government accountability', 'gpo', 'government publishing',
+  'usda', 'department of agriculture', 'farm service', 'forest service',
+  'doi', 'department of the interior', 'usgs', 'national park service', 'bureau of land management',
+  'neca', 'national exchange carrier', 'fcc', 'federal communications commission', 'broadband',
+  'farm credit administration', 'fca ',
   'oracle', 'cloud', 'fedramp', 'cyber', 'cybersecurity', 'artificial intelligence',
   'procurement', 'contract award', 'rfi', 'rfp'
 ];
@@ -248,8 +252,8 @@ async function runAnalysis() {
     return new Date(b.published_at).getTime() - new Date(a.published_at).getTime();
   });
 
-  // Limit processing to top 150 candidates per pipeline run to cover all 6 sales reps while staying fast
-  const MAX_PER_RUN = 150;
+  // Limit processing to top 175 candidates per pipeline run to cover all 7 sales reps while staying fast
+  const MAX_PER_RUN = 175;
   const batchToProcess = candidatesToAnalyze.slice(0, MAX_PER_RUN);
   console.log(`Selected ${batchToProcess.length} relevant candidate articles to analyze with AI.`);
 
