@@ -1,10 +1,10 @@
 "use client";
 /* eslint-disable react-hooks/immutability */
 
-import { useEffect, useState, useRef } from "react";
+import { useEffect, useState, useRef, useCallback } from "react";
 import { flushSync } from "react-dom";
 import { toast } from "sonner";
-import { Play, Pause, Activity, ShieldAlert, Cpu, Cloud, Car, RefreshCw, Link as LinkIcon, ChevronDown, ChevronRight, HelpCircle, Sun, Moon, Minimize2, Maximize2, EyeOff, GraduationCap, X, Briefcase, Plus } from "lucide-react";
+import { Play, Pause, Activity, ShieldAlert, Cpu, Cloud, Car, RefreshCw, Link as LinkIcon, ChevronDown, ChevronRight, HelpCircle, Sun, Moon, Minimize2, Maximize2, EyeOff, GraduationCap, X, Briefcase, Plus, Users } from "lucide-react";
 import { Joyride, Step } from "react-joyride";
 import { createClient } from "@supabase/supabase-js";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
@@ -12,6 +12,7 @@ import { AcquisitionForecastItem, getForecastForTerritory, RawApfsRecord } from 
 import { getPrimeContractsForTerritory, PrimeContractItem } from "@/lib/primeContracts";
 import { buildSalesPlaysFromBriefTerritory, makeSalesNavUrl, SalesPlayItem } from "@/lib/salesPlays";
 import { SalesQuizModal } from "@/components/SalesQuizModal";
+import { TeamManagementModal } from "@/components/TeamManagementModal";
 
 const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL || 'https://placeholder.supabase.co';
 const supabaseKey =
@@ -113,6 +114,7 @@ export default function Home() {
   const [isLightMode, setIsLightMode] = useState(true);
   const [showQuizModal, setShowQuizModal] = useState(false);
   const [quizSessionKey, setQuizSessionKey] = useState(0);
+  const [showTeamModal, setShowTeamModal] = useState(false);
 
   const handleAddDataSource = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -320,20 +322,26 @@ export default function Home() {
     }
   };
 
-  useEffect(() => {
-    async function fetchData() {
-      // Fetch users
-      const { data: userData, error: userError } = await supabase
-        .from('oracle_users')
-        .select('*')
-        .order('name');
+  const fetchDashboardData = useCallback(async () => {
+    // Fetch users
+    const { data: userData, error: userError } = await supabase
+      .from('oracle_users')
+      .select('*')
+      .order('name');
 
-      if (userError) {
-        console.error("Could not load users", userError);
+    if (userError) {
+      console.error("Could not load users", userError);
+    } else {
+      setUsers(userData);
+      if (userData.length > 0) {
+        setSelectedUser((prev) => {
+          if (prev && userData.some((u) => u.id === prev)) return prev;
+          return userData.find((u) => u.name === 'Dan Ungerleider')?.id || userData[0].id;
+        });
       } else {
-        setUsers(userData);
-        if (userData.length > 0) setSelectedUser(userData.find(u => u.name === 'Dan Ungerleider')?.id || userData[0].id);
+        setSelectedUser(null);
       }
+    }
 
       // Fetch dismissed APFS record IDs from database
       const dismissedApfsIds = new Set<number>();
@@ -515,10 +523,12 @@ export default function Home() {
         });
         setNetworkingEvents(upcomingEvents);
       }
-    }
+    }, []);
 
-    fetchData();
-  }, []);
+  useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    fetchDashboardData();
+  }, [fetchDashboardData]);
 
   useEffect(() => {
     if (!selectedUser) return;
@@ -776,7 +786,16 @@ export default function Home() {
                 )}
               </div>
             ) : (
-              <div className="flex items-center gap-2">
+              <div className="flex flex-wrap items-center gap-2">
+                <button
+                  type="button"
+                  onClick={() => setShowTeamModal(true)}
+                  className="flex items-center gap-2 px-3.5 py-2.5 bg-zinc-900/50 hover:bg-zinc-800 border border-zinc-800 hover:border-sky-500/40 rounded-lg text-zinc-300 hover:text-sky-400 text-xs font-semibold transition-colors shadow-xl backdrop-blur-md cursor-pointer"
+                  title="Manage Account Executives & Territories"
+                >
+                  <Users className="h-4 w-4 text-sky-400" />
+                  <span>Manage Team</span>
+                </button>
                 <button
                   type="button"
                   onClick={() => {
@@ -823,6 +842,16 @@ export default function Home() {
           isOpen={showQuizModal}
           onClose={() => setShowQuizModal(false)}
           isLightMode={isLightMode}
+        />
+
+        {/* Manage Team & Territories Modal */}
+        <TeamManagementModal
+          isOpen={showTeamModal}
+          onClose={() => setShowTeamModal(false)}
+          supabase={supabase}
+          isLightMode={isLightMode}
+          primeContractsCache={primeContractsCache}
+          onDataChanged={fetchDashboardData}
         />
 
         {/* Prime Contracts Modal */}
@@ -1005,9 +1034,10 @@ export default function Home() {
                 <TabsTrigger
                   key={u.id}
                   value={u.id}
+                  title={u.name}
                   className={`flex-1 py-[7.5px] px-2 border-0 bg-transparent shadow-none text-zinc-400 text-sm sm:text-base lg:text-lg [&:not([data-active])]:hover:bg-zinc-800/80 [&:not([data-active])]:hover:text-sky-400 rounded-2xl data-active:bg-sky-500 data-active:shadow-sm ${isLightMode ? 'data-active:text-white' : 'data-active:text-zinc-950'} font-bold transition-all whitespace-nowrap`}
                 >
-                  {u.name}
+                  {u.name.trim().split(/\s+/)[0]}
                 </TabsTrigger>
               ))}
             </TabsList>
