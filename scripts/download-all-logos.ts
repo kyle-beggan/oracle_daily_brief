@@ -304,6 +304,33 @@ export const AGENCY_LOGO_SPECS: AgencyLogoSpec[] = [
       'Seal_of_the_Farm_Credit_Administration.svg',
       'Farm_Credit_Administration_Seal_(USA).png'
     ]
+  },
+
+  // Ashtin Sack (3)
+  {
+    id: 'doj',
+    territoryName: 'Department of Justice',
+    file: 'doj.png',
+    commonsFiles: [
+      'Seal_of_the_United_States_Department_of_Justice.svg'
+    ]
+  },
+  {
+    id: 'frb',
+    territoryName: 'Federal Reserve Board',
+    file: 'frb.png',
+    commonsFiles: [
+      'Seal_of_the_United_States_Federal_Reserve_Board.svg',
+      'Seal_of_the_United_States_Federal_Reserve_System.svg'
+    ]
+  },
+  {
+    id: 'dot',
+    territoryName: 'Department of Transportation',
+    file: 'dot.png',
+    commonsFiles: [
+      'Seal_of_the_United_States_Department_of_Transportation.svg'
+    ]
   }
 ];
 
