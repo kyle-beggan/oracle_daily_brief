@@ -1376,6 +1376,132 @@ export const FALLBACK_SALES_PLAYS_BY_TERRITORY: Record<string, SalesPlayItem[]> 
       target_contact_role: "CIO & Director, Office of Information Technology",
       target_contact_sales_nav_url: makeSalesNavUrl("Jerry Versace", "Farm Credit Administration")
     }
+  ],
+
+  "Department of Justice": [
+    {
+      title: "Investigative Case Evidence & eDiscovery AI Vector Search",
+      source_type: "Current Event",
+      problem_or_focus_area:
+        "DOJ litigating divisions, FBI, DEA, and U.S. Attorneys manage billions of unstructured case documents, wiretap transcripts, and digital evidence files across siloed repositories where moving sensitive law enforcement records into standalone vector databases creates chain-of-custody and CJIS compliance risks.",
+      oracle_solution:
+        "Oracle Database 26ai with AI Vector Search & OCI Generative AI Service (FedRAMP High / Top Secret)",
+      value_proposition:
+        "Oracle 26ai executes semantic vector search and retrieval-augmented generation (RAG) directly alongside structured case metadata inside one accredited converged database, accelerating litigation discovery and cross-case investigative correlation while preserving strict evidentiary security controls.",
+      target_contact_name: "Nikki Collier",
+      target_contact_role: "CIO & Deputy Assistant Attorney General for IRM",
+      target_contact_sales_nav_url: makeSalesNavUrl("Nikki Collier", "Department of Justice")
+    },
+    {
+      title: "Unified Financial Management System (UFMS) & Enterprise Cloud Modernization",
+      source_type: "Technology Roadmap",
+      problem_or_focus_area:
+        "DOJ's Justice Management Division (JMD) operates mission-critical financial, procurement, and grant systems across 40+ components facing rising legacy database licensing overhead and unpredictable multi-cloud data egress costs.",
+      oracle_solution:
+        "Oracle Exadata Cloud Infrastructure on OCI Government Cloud & Oracle Interconnect for Azure / AWS",
+      value_proposition:
+        "OCI delivers up to 50% lower TCO for Oracle ERP and relational database workloads with zero cross-cloud egress charges via low-latency interconnects, letting DOJ modernize UFMS and ITSS-5 workloads without disruptive application rewrites.",
+      target_contact_name: "Nikki Collier",
+      target_contact_role: "CIO & Deputy Assistant Attorney General for IRM",
+      target_contact_sales_nav_url: makeSalesNavUrl("Nikki Collier", "Department of Justice")
+    },
+    {
+      title: "Zero-Trust Law Enforcement Data Protection & JSOC Compliance Automation",
+      source_type: "Technology Roadmap",
+      problem_or_focus_area:
+        "Protecting CJIS, national security, and grand jury records under federal zero-trust mandates requires kernel-level separation of duties, real-time privileged-access auditing, and automated vulnerability remediation across hybrid enclaves.",
+      oracle_solution:
+        "Oracle Database Vault, Oracle Data Safe & OCI Maximum Security Zones",
+      value_proposition:
+        "Database Vault blocks unauthorized privileged access—even from DBAs—while Data Safe and OCI Maximum Security Zones enforce continuous zero-trust security posture and automated compliance auditing across DOJ's unclassified and classified cloud footprints.",
+      target_contact_name: "Vu T. Nguyen",
+      target_contact_role: "Chief Information Security Officer (CISO)",
+      target_contact_sales_nav_url: makeSalesNavUrl("Vu Nguyen", "Department of Justice")
+    }
+  ],
+
+  "Federal Reserve Board": [
+    {
+      title: "High-Availability Payment & Real-Time Financial Data Resilience",
+      source_type: "Technology Roadmap",
+      problem_or_focus_area:
+        "As the Federal Reserve System scales 24x7x365 instant payment infrastructure (FedNow) and mission-critical financial settlement services, even millisecond latency spikes or planned maintenance windows are unacceptable for U.S. banking system stability.",
+      oracle_solution:
+        "Oracle Exadata Cloud@Customer / OCI Dedicated Region & Oracle GoldenGate Active-Active",
+      value_proposition:
+        "Brings full OCI cloud automation and Exadata extreme IOPS directly inside Federal Reserve controlled data centers with active-active zero-downtime replication, guaranteeing sovereign data residency and sub-millisecond transaction resilience.",
+      target_contact_name: "Jeff Riedel",
+      target_contact_role: "Director & CIO, Division of Information Technology",
+      target_contact_sales_nav_url: makeSalesNavUrl("Jeff Riedel", "Federal Reserve Board")
+    },
+    {
+      title: "Supervisory Bank Stress Testing & Monetary Research AI Analytics",
+      source_type: "Current Event",
+      problem_or_focus_area:
+        "Board economists and bank supervisors analyze massive quarterly Call Reports, liquidity filings, and unstructured supervisory exam narratives for CCAR/DFAST stress testing and systemic risk detection across fragmented analytical silos.",
+      oracle_solution:
+        "Oracle Database 26ai AI Vector Search & Oracle Autonomous Data Warehouse",
+      value_proposition:
+        "Unifies quantitative balance-sheet time series with semantic AI search over regulatory filings and exam reports inside a single self-tuning, self-securing database—cutting research data preparation cycles without exposing market-sensitive data to external AI endpoints.",
+      target_contact_name: "Jeff Riedel",
+      target_contact_role: "Director & CIO, Division of Information Technology",
+      target_contact_sales_nav_url: makeSalesNavUrl("Jeff Riedel", "Federal Reserve Board")
+    },
+    {
+      title: "Zero-Trust Protection for Market-Sensitive FOMC & Supervisory Data",
+      source_type: "Technology Roadmap",
+      problem_or_focus_area:
+        "Safeguarding embargoed monetary policy briefings, bank examination records, and critical payment networks against nation-state adversaries requires defense-in-depth at the data tier with strict cryptographic isolation.",
+      oracle_solution:
+        "Oracle Database Vault, Oracle Data Safe & OCI Sovereign Security Controls",
+      value_proposition:
+        "Enforces cryptographic separation of duties, real-time SQL firewalling, and automated insider-threat monitoring directly inside the database kernel, aligning with Federal Reserve System CISO zero-trust and operational resilience directives.",
+      target_contact_name: "Tammy Hornsby-Fink",
+      target_contact_role: "Federal Reserve System CISO",
+      target_contact_sales_nav_url: makeSalesNavUrl("Tammy Hornsby-Fink", "Federal Reserve")
+    }
+  ],
+
+  "Department of Transportation": [
+    {
+      title: "NextGen Aviation Telemetry & Multimodal Safety AI Analytics",
+      source_type: "Current Event",
+      problem_or_focus_area:
+        "FAA, NHTSA, FMCSA, and FRA collect massive streams of flight telemetry, runway safety reports, vehicle crash records, and commercial carrier inspections that remain siloed across operating administrations, slowing predictive hazard detection.",
+      oracle_solution:
+        "Oracle Database 26ai (Spatial, Graph & AI Vector Search) + OCI High-Performance Compute",
+      value_proposition:
+        "Oracle 26ai combines native geospatial indexing, graph relationship analysis, and AI Vector Search over unstructured incident narratives in one FedRAMP High database, enabling DOT safety analysts to correlate multimodal anomalies in real time.",
+      target_contact_name: "Jack Albright",
+      target_contact_role: "Acting Chief Digital & Information Officer (CDIO) / Deputy CIO",
+      target_contact_sales_nav_url: makeSalesNavUrl("Jack Albright", "Department of Transportation")
+    },
+    {
+      title: "IIJA Infrastructure Grants & Operating Administration Data Consolidation (DESTINY)",
+      source_type: "Technology Roadmap",
+      problem_or_focus_area:
+        "Managing hundreds of billions in Bipartisan Infrastructure Law (IIJA) grants across FHWA, FTA, FRA, and MARAD strains legacy financial and grant tracking databases while driving high multi-cloud storage and egress fees.",
+      oracle_solution:
+        "Oracle Autonomous Data Warehouse, Oracle Analytics Cloud & OCI Interconnect for Azure / AWS",
+      value_proposition:
+        "Consolidates multi-modal grant, financial, and geospatial project data into an auto-scaling Autonomous Data Warehouse with predictable government cloud pricing and zero cross-cloud network egress fees.",
+      target_contact_name: "Jack Albright",
+      target_contact_role: "Acting Chief Digital & Information Officer (CDIO) / Deputy CIO",
+      target_contact_sales_nav_url: makeSalesNavUrl("Jack Albright", "Department of Transportation")
+    },
+    {
+      title: "Zero-Trust Cyber Defense for Aviation & Surface Transportation Systems",
+      source_type: "Technology Roadmap",
+      problem_or_focus_area:
+        "Defending National Airspace System (NAS) interfaces, rail/pipeline safety databases, and shared DESTINY cloud services against ransomware and supply-chain threats requires continuous zero-trust enforcement and automated FISMA compliance.",
+      oracle_solution:
+        "Oracle Data Safe, Database Vault & OCI Maximum Security Zones",
+      value_proposition:
+        "Provides automated security configuration enforcement, continuous database patching, and strict privileged-access controls across DOT's hybrid and cloud infrastructure at lower operational overhead for the OCISO team.",
+      target_contact_name: "Laks Prabhala",
+      target_contact_role: "Chief Information Security Officer (CISO)",
+      target_contact_sales_nav_url: makeSalesNavUrl("Laks Prabhala", "Department of Transportation")
+    }
   ]
 };
 

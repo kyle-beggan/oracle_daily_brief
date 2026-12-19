@@ -63,6 +63,9 @@ const RELEVANT_KEYWORDS = [
   'doi', 'department of the interior', 'usgs', 'national park service', 'bureau of land management',
   'neca', 'national exchange carrier', 'fcc', 'federal communications commission', 'broadband',
   'farm credit administration', 'fca ',
+  'doj', 'department of justice', 'fbi', 'dea', 'atf', 'u.s. marshals', 'bureau of prisons',
+  'federal reserve', 'fednow', 'fomc', 'board of governors',
+  'department of transportation', 'usdot', 'faa', 'federal aviation', 'fhwa', 'federal highway', 'fmcsa', 'nhtsa', 'air traffic',
   'oracle', 'cloud', 'fedramp', 'cyber', 'cybersecurity', 'artificial intelligence',
   'procurement', 'contract award', 'rfi', 'rfp'
 ];
@@ -252,8 +255,8 @@ async function runAnalysis() {
     return new Date(b.published_at).getTime() - new Date(a.published_at).getTime();
   });
 
-  // Limit processing to top 175 candidates per pipeline run to cover all 7 sales reps while staying fast
-  const MAX_PER_RUN = 175;
+  // Limit processing to top 200 candidates per pipeline run to cover all 8 sales reps while staying fast
+  const MAX_PER_RUN = 200;
   const batchToProcess = candidatesToAnalyze.slice(0, MAX_PER_RUN);
   console.log(`Selected ${batchToProcess.length} relevant candidate articles to analyze with AI.`);
 

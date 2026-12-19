@@ -2459,6 +2459,281 @@ export const PRIME_CONTRACTS_BY_TERRITORY: Record<string, Record<string, PrimeCo
         end_date: "May 2027"
       }
     ]
+  },
+
+  "Department of Justice": {
+    "Leidos": [
+      {
+        contract_name: "DOJ Information Technology Support Services-5 (ITSS-5) Enterprise Operations",
+        description:
+          "Delivers enterprise cloud engineering, systems modernization, and mission IT support across DOJ litigating divisions and Justice Management Division (JMD) components. Leidos supports multi-cloud workload transitions, application sustainment, and zero-trust security integration.",
+        start_date: "Jan 2022",
+        end_date: "Jan 2027"
+      },
+      {
+        contract_name: "FBI Criminal Justice Information Services (CJIS) & Sentinel Case Modernization",
+        description:
+          "Provides software engineering, high-availability database operations, and cloud modernization for FBI investigative case management and national criminal justice information sharing platforms.",
+        start_date: "Sep 2021",
+        end_date: "Sep 2026"
+      },
+      {
+        contract_name: "DEA & ATF Enterprise Cloud & Law Enforcement Mission IT Support",
+        description:
+          "Supports secure enterprise cloud hosting, data integration, and investigative analytics infrastructure for DOJ law enforcement components operating across domestic and international field divisions.",
+        start_date: "Jun 2023",
+        end_date: "Jun 2028"
+      }
+    ],
+    "General Dynamics Information Technology (GDIT)": [
+      {
+        contract_name: "DOJ JMD Enterprise Cloud Hosting & Data Center Consolidation",
+        description:
+          "Manages DOJ enterprise data center modernization, hybrid cloud landing zones, and FedRAMP High infrastructure operations for Justice Management Division and component agencies.",
+        start_date: "Oct 2021",
+        end_date: "Sep 2026"
+      },
+      {
+        contract_name: "FBI Next Generation Identification (NGI) & Biometric Services Support",
+        description:
+          "Operates and modernizes high-throughput biometric matching, latent fingerprint analytics, and mission-critical database infrastructure supporting federal, state, and local law enforcement.",
+        start_date: "Apr 2022",
+        end_date: "Apr 2027"
+      },
+      {
+        contract_name: "U.S. Marshals Service (USMS) Enterprise IT & Cloud Modernization",
+        description:
+          "Delivers enterprise network operations, cloud application migration, and judicial security information system sustainment for USMS headquarters and district offices nationwide.",
+        start_date: "Aug 2022",
+        end_date: "Aug 2027"
+      }
+    ],
+    "CACI": [
+      {
+        contract_name: "DOJ Automated Litigation Support (ALS / Mega 5) & eDiscovery Modernization",
+        description:
+          "Provides large-scale electronic discovery, digital evidence ingestion, AI-assisted document review, and secure litigation database hosting for DOJ Civil, Criminal, and Antitrust Divisions.",
+        start_date: "Jul 2022",
+        end_date: "Jul 2027"
+      },
+      {
+        contract_name: "DOJ Unified Financial Management System (UFMS) Sustainment & Modernization",
+        description:
+          "Supports department-wide core financial management, procurement integration, and enterprise ERP database modernization across DOJ bureaus and litigating offices.",
+        start_date: "Mar 2021",
+        end_date: "Sep 2026"
+      },
+      {
+        contract_name: "FBI Enterprise Network Engineering & Investigative Analytics Support",
+        description:
+          "Delivers mission systems engineering, secure network modernization, and high-speed analytical data pipeline support across classified and unclassified FBI enclaves.",
+        start_date: "Nov 2022",
+        end_date: "Nov 2027"
+      }
+    ],
+    "Booz Allen Hamilton": [
+      {
+        contract_name: "DOJ Enterprise Zero-Trust Cybersecurity & JSOC Modernization",
+        description:
+          "Provides enterprise cybersecurity engineering, continuous diagnostics, and threat hunting for the Justice Security Operations Center (JSOC) and Office of the CISO.",
+        start_date: "May 2022",
+        end_date: "May 2027"
+      },
+      {
+        contract_name: "DOJ & FBI Enterprise Data Science, AI Assurance & Threat Analytics",
+        description:
+          "Supports AI model governance, cross-component investigative data fabrics, and secure analytics modernization across DOJ law enforcement and national security divisions.",
+        start_date: "Feb 2023",
+        end_date: "Feb 2028"
+      },
+      {
+        contract_name: "DOJ Office of Justice Programs (OJP) Grants & Cloud Digital Modernization",
+        description:
+          "Modernizes federal law enforcement grant management workflows, data analytics reporting, and cloud-hosted stakeholder portals under OJP's JustGrants ecosystem.",
+        start_date: "Sep 2022",
+        end_date: "Sep 2027"
+      }
+    ],
+    "Accenture Federal Services": [
+      {
+        contract_name: "DOJ Enterprise ERP Modernization & Financial Analytics Services",
+        description:
+          "Advises and engineers cloud-based financial systems modernization, automated audit readiness, and enterprise data platform integration for DOJ management divisions.",
+        start_date: "Oct 2022",
+        end_date: "Oct 2027"
+      },
+      {
+        contract_name: "Federal Bureau of Prisons (BOP) & U.S. Attorneys Digital Modernization",
+        description:
+          "Delivers case workflow modernization, cloud platform architecture, and enterprise human capital and operational data modernization across DOJ field components.",
+        start_date: "Apr 2023",
+        end_date: "Apr 2028"
+      }
+    ]
+  },
+
+  "Federal Reserve Board": {
+    "Deloitte": [
+      {
+        contract_name: "Federal Reserve Board Supervisory Data Analytics & Stress Testing Modernization",
+        description:
+          "Provides enterprise data platform engineering, quantitative supervisory risk analytics, and cloud architecture modernization supporting bank holding company stress tests (CCAR/DFAST) and financial stability monitoring.",
+        start_date: "Jan 2023",
+        end_date: "Dec 2027"
+      },
+      {
+        contract_name: "Board Division of Information Technology Cloud Governance & Risk Advisory",
+        description:
+          "Supports multi-cloud security governance, AI model risk management, and enterprise IT resilience modernization across Board of Governors mission and research environments.",
+        start_date: "Jun 2022",
+        end_date: "Jun 2027"
+      }
+    ],
+    "Accenture": [
+      {
+        contract_name: "Federal Reserve System Payment Modernization & FedNow Ecosystem Support",
+        description:
+          "Delivers core payment systems integration, cloud-native microservices engineering, and high-availability operational readiness supporting instant payment settlement infrastructure.",
+        start_date: "Mar 2022",
+        end_date: "Mar 2027"
+      },
+      {
+        contract_name: "Federal Reserve Board Enterprise Application & Data Modernization",
+        description:
+          "Modernizes regulatory reporting portals, internal research collaboration platforms, and automated data pipelines for Board economists and supervisory examiners.",
+        start_date: "Sep 2023",
+        end_date: "Sep 2028"
+      }
+    ],
+    "IBM": [
+      {
+        contract_name: "Federal Reserve Hybrid Cloud & Mission-Critical Core Infrastructure Engineering",
+        description:
+          "Provides high-availability transaction processing architecture, legacy mainframe integration, and hybrid cloud resilience engineering for core central banking data systems.",
+        start_date: "Oct 2021",
+        end_date: "Oct 2026"
+      },
+      {
+        contract_name: "Federal Reserve System Enterprise Security & Financial Resilience Services",
+        description:
+          "Supports continuous cryptographic compliance, privileged access modernization, and disaster recovery automation across interconnected Federal Reserve data centers.",
+        start_date: "May 2023",
+        end_date: "May 2028"
+      }
+    ],
+    "Booz Allen Hamilton": [
+      {
+        contract_name: "Federal Reserve System Zero-Trust Cybersecurity & Threat Intelligence Engineering",
+        description:
+          "Delivers advanced cyber threat hunting, zero-trust architecture engineering, and national financial sector cyber resilience operations supporting System CISO priorities.",
+        start_date: "Apr 2022",
+        end_date: "Apr 2027"
+      },
+      {
+        contract_name: "Federal Reserve Board AI Governance & Quantitative Data Platform Advisory",
+        description:
+          "Assists Board technology leadership with secure generative AI evaluation, automated regulatory text analytics, and high-performance research data enclave design.",
+        start_date: "Jan 2024",
+        end_date: "Jan 2029"
+      }
+    ]
+  },
+
+  "Department of Transportation": {
+    "Leidos": [
+      {
+        contract_name: "FAA En Route Automation Modernization (ERAM) & NextGen ATC Sustainment",
+        description:
+          "Maintains and modernizes the core En Route Automation Modernization platform governing high-altitude U.S. airspace, delivering continuous software upgrades, high-availability telemetry processing, and NextGen flight data modernization.",
+        start_date: "Jan 2022",
+        end_date: "Dec 2028"
+      },
+      {
+        contract_name: "FAA Terminal Flight Data Manager (TFDM) & Surface Operations Modernization",
+        description:
+          "Deploys real-time airport surface management, electronic flight strips, and collaborative decision-making databases across major U.S. airports to reduce runway congestion and delays.",
+        start_date: "Oct 2021",
+        end_date: "Sep 2027"
+      },
+      {
+        contract_name: "USDOT Enterprise IT Shared Services (DESTINY) Cloud & Infrastructure Support",
+        description:
+          "Supports USDOT Office of the CIO shared IT services, multi-cloud hosting governance, and enterprise digital workplace modernization across DOT operating administrations.",
+        start_date: "May 2022",
+        end_date: "May 2027"
+      }
+    ],
+    "General Dynamics Information Technology (GDIT)": [
+      {
+        contract_name: "FAA Enterprise Network Services & Cybersecurity Operations Support",
+        description:
+          "Delivers resilient aviation communications networking, zero-trust security monitoring, and cloud infrastructure engineering supporting FAA mission and administrative enclaves.",
+        start_date: "Jul 2022",
+        end_date: "Jul 2027"
+      },
+      {
+        contract_name: "USDOT OCIO Enterprise Cloud Migration & Data Center Modernization",
+        description:
+          "Provides cloud migration factory engineering, database consolidation, and FedRAMP High operations across FHWA, FMCSA, FTA, and headquarters program offices.",
+        start_date: "Mar 2023",
+        end_date: "Mar 2028"
+      },
+      {
+        contract_name: "FMCSA Commercial Motor Carrier Safety IT & Data Modernization",
+        description:
+          "Modernizes Unified Registration System (URS) databases, roadside inspection telemetry pipelines, and motor carrier safety analytics platforms.",
+        start_date: "Sep 2021",
+        end_date: "Sep 2026"
+      }
+    ],
+    "SAIC": [
+      {
+        contract_name: "FAA Air Traffic Controller Training & Mission Systems Engineering",
+        description:
+          "Provides mission systems engineering, high-fidelity simulation platforms, and operational readiness analytics supporting FAA air traffic control modernization nationwide.",
+        start_date: "Feb 2022",
+        end_date: "Feb 2027"
+      },
+      {
+        contract_name: "USDOT Enterprise DevSecOps & Application Modernization Support",
+        description:
+          "Delivers Agile software development, cloud-native containerization, and automated CI/CD security testing across USDOT surface and aviation transportation systems.",
+        start_date: "Aug 2022",
+        end_date: "Aug 2027"
+      }
+    ],
+    "Accenture Federal Services": [
+      {
+        contract_name: "USDOT Infrastructure Investment (IIJA) Grants & Financial Analytics Modernization",
+        description:
+          "Modernizes discretionary and formula grant lifecycle tracking, geospatial infrastructure project dashboards, and federal financial oversight across FHWA, FTA, and FRA.",
+        start_date: "Jun 2022",
+        end_date: "Jun 2027"
+      },
+      {
+        contract_name: "NHTSA & FAA Safety Data Integration & Predictive AI Analytics",
+        description:
+          "Integrates vehicle crash telemetry, recall databases, and aviation safety incident repositories into modern cloud analytics pipelines for proactive hazard detection.",
+        start_date: "Nov 2022",
+        end_date: "Nov 2027"
+      }
+    ],
+    "Booz Allen Hamilton": [
+      {
+        contract_name: "USDOT Enterprise Zero-Trust Cybersecurity & Critical Transportation OT Defense",
+        description:
+          "Supports the USDOT CISO with zero-trust maturity implementation, continuous diagnostics, and cyber resilience across aviation, rail, maritime, and pipeline operational technology.",
+        start_date: "Apr 2022",
+        end_date: "Apr 2027"
+      },
+      {
+        contract_name: "FAA & NHTSA AI Safety Assurance & Autonomous Mobility Data Strategy",
+        description:
+          "Provides AI governance frameworks, sensor data modeling, and safety risk analytics for unmanned aircraft systems (UAS), advanced air mobility, and automated driving systems.",
+        start_date: "Jan 2023",
+        end_date: "Jan 2028"
+      }
+    ]
   }
 };
 
@@ -2546,7 +2821,10 @@ const TERRITORY_SUBAGENCY_HINTS: Record<string, string[]> = {
   "U.S. Department of Agriculture (USDA)": ["Department of Agriculture", "Forest Service", "Farm Service Agency", "Natural Resources Conservation", "Food and Nutrition Service", "Animal and Plant Health"],
   "U.S. Department of the Interior (DOI)": ["Department of the Interior", "Geological Survey", "Bureau of Land Management", "National Park Service", "Bureau of Reclamation", "Fish and Wildlife Service"],
   "Federal Communications Commission (FCC)": ["Federal Communications Commission"],
-  "Farm Credit Administration (FCA)": ["Farm Credit Administration"]
+  "Farm Credit Administration (FCA)": ["Farm Credit Administration"],
+  "Department of Justice": ["Department of Justice", "Federal Bureau of Investigation", "Drug Enforcement Administration", "Bureau of Prisons", "United States Marshals", "Bureau of Alcohol, Tobacco", "Office of Justice Programs", "Executive Office for United States Attorneys"],
+  "Federal Reserve Board": ["Federal Reserve"],
+  "Department of Transportation": ["Department of Transportation", "Federal Aviation Administration", "Federal Highway Administration", "Federal Motor Carrier Safety", "National Highway Traffic Safety", "Federal Transit Administration", "Federal Railroad Administration", "Maritime Administration", "Pipeline and Hazardous Materials"]
 };
 
 function formatAwardMonthYear(dateStr?: string | null): string {
@@ -2589,7 +2867,9 @@ export async function fetchUpdatedPrimeContractsMap(): Promise<
     { name: "Department of Agriculture", short: "USDA" },
     { name: "Department of the Interior", short: "DOI" },
     { name: "Federal Communications Commission", short: "FCC" },
-    { name: "Farm Credit Administration", short: "FCA" }
+    { name: "Farm Credit Administration", short: "FCA" },
+    { name: "Department of Justice", short: "DOJ" },
+    { name: "Department of Transportation", short: "DOT" }
   ];
 
   for (const agency of toptierAgencies) {

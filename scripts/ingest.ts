@@ -91,6 +91,22 @@ async function loadSources(): Promise<Source[]> {
       tier: 1,
       type: 'rss',
       is_active: true
+    },
+    {
+      id: 'source-doj-news',
+      name: 'DOJ News',
+      url: 'https://www.justice.gov/news/rss?m=1',
+      tier: 1,
+      type: 'rss',
+      is_active: true
+    },
+    {
+      id: 'source-fed-press',
+      name: 'Federal Reserve Press Releases',
+      url: 'https://www.federalreserve.gov/feeds/press_all.xml',
+      tier: 1,
+      type: 'rss',
+      is_active: true
     }
   ];
 
@@ -188,7 +204,9 @@ async function fetchSamGovApi(source: Source): Promise<Partial<Article>[]> {
     'https://sam.gov/api/prod/sgs/v1/search/?index=opp&page=0&mode=search&size=100&is_active=true&sort=-modifiedDate&q=%22Securities+and+Exchange%22+OR+FDIC+OR+NCUA+OR+CFPB',
     'https://sam.gov/api/prod/sgs/v1/search/?index=opp&page=0&mode=search&size=100&is_active=true&sort=-modifiedDate&q=GAO+OR+%22Government+Publishing%22+OR+%22Railroad+Retirement%22+OR+FMCS',
     'https://sam.gov/api/prod/sgs/v1/search/?index=opp&page=0&mode=search&size=100&is_active=true&sort=-modifiedDate&q=USDA+OR+%22Department+of+Agriculture%22+OR+%22Department+of+the+Interior%22',
-    'https://sam.gov/api/prod/sgs/v1/search/?index=opp&page=0&mode=search&size=100&is_active=true&sort=-modifiedDate&q=%22Federal+Communications+Commission%22+OR+FCC+OR+%22Farm+Credit+Administration%22'
+    'https://sam.gov/api/prod/sgs/v1/search/?index=opp&page=0&mode=search&size=100&is_active=true&sort=-modifiedDate&q=%22Federal+Communications+Commission%22+OR+FCC+OR+%22Farm+Credit+Administration%22',
+    'https://sam.gov/api/prod/sgs/v1/search/?index=opp&page=0&mode=search&size=100&is_active=true&sort=-modifiedDate&q=%22Department+of+Justice%22+OR+DOJ+OR+FBI+OR+DEA+OR+ATF',
+    'https://sam.gov/api/prod/sgs/v1/search/?index=opp&page=0&mode=search&size=100&is_active=true&sort=-modifiedDate&q=%22Federal+Reserve%22+OR+%22Department+of+Transportation%22+OR+FAA+OR+FHWA'
   ];
 
   const cutoff = new Date();
@@ -264,7 +282,12 @@ async function fetchSamGovApi(source: Source): Promise<Partial<Article>[]> {
           upper.includes('INTERIOR, DEPARTMENT OF') ||
           upper.includes('DEPARTMENT OF THE INTERIOR') ||
           upper.includes('FEDERAL COMMUNICATIONS COMMISSION') ||
-          upper.includes('FARM CREDIT ADMINISTRATION')
+          upper.includes('FARM CREDIT ADMINISTRATION') ||
+          upper.includes('JUSTICE, DEPARTMENT OF') ||
+          upper.includes('DEPARTMENT OF JUSTICE') ||
+          upper.includes('FEDERAL RESERVE') ||
+          upper.includes('TRANSPORTATION, DEPARTMENT OF') ||
+          upper.includes('DEPARTMENT OF TRANSPORTATION')
         );
       });
       if (!isTargetAgency) continue;
